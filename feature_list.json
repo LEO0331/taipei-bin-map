@@ -1,4 +1,11 @@
 {
+  "datasetDiscoveryReview": {
+    "reviewedAt": "2026-12-02 Asia/Taipei",
+    "comparisonBaseline": "2026-11-13 last recorded project update",
+    "scope": "Research only; no feature implementation, source adoption or feature-status changes. See progress.md 2026-12-02 entry.",
+    "recommendedRecentCandidate": "2e96506b-5a36-4afd-8d7b-1bea60486f46: Wednesday/Sunday food-waste points, CSV updated 2026-11-26; eight data rows; existing timed-point overlap review required.",
+    "verification": "Live official catalogue and small CSV inspection; sibling source/catalogue exclusions. No functional tests rerun."
+  },
   "documentationReview": {
     "reviewedAt": "2026-10-16 Asia/Taipei",
     "scope": "Documentation-only consistency audit; historical feature evidence below is dated milestone evidence, not a fresh test run or a guarantee that a feature remains exposed.",
@@ -7,6 +14,14 @@
     "remainingFollowUp": "Cooling map UI retains grid-cluster copy although current implementation shows at most 80 individual filtered points; documented, not changed in this docs-only task."
   },
   "features": [
+    {
+      "id": "feat-052",
+      "name": "Four-source public amenity and waste-data expansion",
+      "description": "Add refreshed Wednesday/Sunday food-waste points, outdoor sports facilities, recycling classification guidance and citywide monthly waste series through source-specific static pages, preserving existing map and policy behavior and linking overlapping records conservatively.",
+      "dependencies": ["feat-051"],
+      "status": "done",
+      "evidence": "2026-12-02: four live official snapshots archived/hash-verified and reproducibly converted to 8 food-waste, 422 sports, 11 recycling-guide and 346 monthly records with unique IDs. Existing 22-layer map and policy/shade inputs unchanged. Final 601 unit/component tests, TypeScript/production build, full 262 desktop/mobile E2E and eight production offline checks passed. Rendered layouts inspected; dates, source relationships, missing/zero values and daily units remain explicit. Earlier baseline/concurrent host timeouts and passing single-worker final verification are recorded in progress.md. No commit, push or deployment."
+    },
     {
       "id": "feat-051",
       "name": "Security hardening at data and publication boundaries",

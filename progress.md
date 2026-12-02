@@ -2,8 +2,35 @@
 
 ## Current State
 
-**Last Updated:** 2026-11-13 Asia/Taipei
-**Active Feature:** None — feat-051 verified locally, owner review pending
+**Last Updated:** 2026-12-02 Asia/Taipei
+**Active Feature:** None — feat-052 implemented and verified locally
+
+## 2026-12-02 — Commit and push handoff
+
+- User explicitly requested committing and pushing the completed expansion. Publish one feature commit on the current `codex/retire-travel-review-policy-sources-27-28` branch; no PR, merge or deployment requested.
+- Retain the completed 601 unit/component, 262 desktop/mobile E2E, eight offline checks and build evidence below. This follow-up changes delivery documentation only; checks are not unnecessarily rerun.
+- Mark archived original CSV/HTML as binary diffs, matching other evidence archives: official CRLF and source whitespace must remain byte-identical to their manifest hashes. Application/text files remain subject to whitespace checks.
+
+## 2026-12-02 — Four-source expansion implementation
+
+- User authorized all four researched additions, refreshing relevant sources and preserving existing behavior. Scope is one expansion feature, feat-052; source-specific pages avoid adding duplicate shared-map records or changing Bin Policy/Shade Equity inputs.
+- Baseline: Node 24.14.0 satisfies package engines; dependencies already present. 574 unit/component tests and production build passed. Initial restricted browser-server run stalled and was cancelled; unrestricted local-server run progressed normally. Its existing four-times-throttled mobile policy sensitivity test timed out before any implementation edits; final baseline summary and isolated verification follow.
+- Baseline final: 231/232 E2E passed; mobile throttled policy sensitivity measured 25,005 ms against 15,000 ms. An isolated single-worker rerun also failed at 18,928 ms. No policy code or performance threshold is changed by this expansion; this pre-existing host-sensitive limitation remains explicit.
+- Data audit: eight food-waste rows, 422 sports rows, 11 recycling rules, 346 monthly rows through October 2026. Exact-address food relation has conflicting official coordinates; pool relations also require provenance rather than automatic coordinate replacement. Monthly garbage daily averages must remain separate from monthly totals.
+- Implemented four lazy routes, shared service-navigation/Explorer entries, a related link from existing Recycling Analytics, bilingual source-specific filters, bounded maps, pagination, safe filtered CSV, loading/error/retry and separate source-date/quality disclosures. Existing district calculations, 22 shared-map layers, policy inputs/methods and shade gates remain unchanged.
+- Added bounded four-source acquisition, hash-bound original CSV/catalogue archives, CP950 decoding, deterministic conversion and conservative source relationships. Monthly browser data retains only the period and five waste raw fields; the full official CSV remains in the raw archive. Source snapshots regenerate byte-identically offline; all 8/422/11/346 IDs are unique. Review's normalized-coordinate duplicate-ID edge case was fixed with regression tests; repeated explicit weekday prefixes are also supported without guessing ranges.
+- Verification to date: 20 converter/source tests and seven component regressions; final single-worker full unit run passed all 601 tests/44 files and TypeScript/production build passed. Earlier concurrent run had three existing 5-second policy/governance fixture timeouts (598/601); no assertion or threshold was relaxed. Focused new browser suite passed 22/22 desktop/mobile; inspected rendered food/sports/guide and mobile monthly screenshots. Production offline new-source checks passed 2/2 and existing policy/shade checks passed 6/6. Full 262-case regression is running with one worker.
+- Updated package commands, service-worker v39 precache, bilingual READMEs, source guide and session handoff. No dependency, existing snapshot, commit, push or deployment changes. Remaining source limits: older sports CSV, source-listed hours only, related-coordinate disagreements and citywide/district non-comparability remain visible.
+- Final verification: all **262 desktop/mobile E2E passed** with one worker (6.8 minutes), including the unchanged four-times-throttled mobile sensitivity check (8.4 seconds). Combined completion evidence: 601 unit/component tests, TypeScript/production build, 262 full E2E, eight production offline checks, source hash/unique-ID and deterministic replay checks, protected-path diff, documentation links, JSON validity and whitespace checks passed. Independent review confirmed the duplicate-ID fix and no remaining actionable findings. No test threshold or policy logic changed. Feature complete; next action is owner review of the local diff.
+
+## 2026-12-02 — Read-only Taipei Open Data discovery
+
+- User requested research only, with no implementation. Compared candidates against the 2026-11-13 last recorded project update and sibling dashboard source catalogues. No application, source snapshot, dependency or feature-status changes.
+- Live official catalogue and four small CSV downloads were inspected in memory. Strongest recent addition: Wednesday/Sunday food-waste collection (`2e96506b-5a36-4afd-8d7b-1bea60486f46`), resource updated 2026-11-26, eight data rows with hours/coordinates. Review overlap against existing timed collection points before adoption.
+- Outdoor sports locations (`d540c002-9946-498b-bc88-1040db9e344f`) have 422 CSV data rows; metadata/coverage updated 2026-11-20, but resource remains dated 2025-08-15. Companion sports-fee CSV (`58c763a0-c534-49a4-a3d7-4e8fd9cb9ae3`) has ten data rows and resource date 2025-06-03; it contains fees, not structured opening hours despite its title. Recycling classification (`74643872-ee76-4727-bd02-d73b536eaad7`) has 11 data rows, resource date 2026-10-29, metadata date 2026-11-25. These are unused candidates, not confirmed newly published datasets.
+- Monthly environmental-cleanliness statistics (`b1e76617-9024-497a-af8b-27d711185eec`) catalogue updated 2026-11-27, coverage through October 2026; linked statistical payload not audited. Waste-volume series could complement existing district recycling analytics without adopting complaint analytics.
+- Excluded recycling-business registry (already in civic-groups dashboard), arts venues (existing sibling coverage), and safety/health/social-service datasets already represented elsewhere. Other shortlisted IDs were absent from scanned sibling source/docs; this is a local-checkout comparison, not a deployed-site guarantee.
+- Verification: direct HTTPS catalogue/CSV reads and local source inspection only. Tests/build/E2E/browser smoke not rerun because no runtime or data adoption occurred. Next step is owner selection, followed by source-quality and overlap review before implementation.
 
 ## 2026-11-13 — Security hardening
 

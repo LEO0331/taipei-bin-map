@@ -1,0 +1,72 @@
+{
+  "sources": [
+    {
+      "kind": "food-waste",
+      "title": "臺北市週三、週日廚餘專用限時收受點",
+      "datasetId": "2e96506b-5a36-4afd-8d7b-1bea60486f46",
+      "resourceId": "28a2ea94-a660-4e81-a9ac-56643a0981c7",
+      "datasetUrl": "https://data.taipei/dataset/detail?id=2e96506b-5a36-4afd-8d7b-1bea60486f46",
+      "downloadUrl": "https://data.taipei/api/dataset/2e96506b-5a36-4afd-8d7b-1bea60486f46/resource/28a2ea94-a660-4e81-a9ac-56643a0981c7/download",
+      "resourceUpdatedAt": "2026-11-26 09:29:02",
+      "metadataUpdatedAt": "2026-11-26 09:29:30",
+      "coverageStart": "2021-02-01",
+      "coverageEnd": "2026-11-26",
+      "fetchedAt": "2026-12-02T06:13:00.314Z",
+      "encoding": "UTF-8",
+      "sha256": "4b982d8f2697aab71aeab72fa943e7d413a54a87971d0a5e6eecfda8099fff35",
+      "filename": "food-waste-4b982d8f2697aab7.csv",
+      "bytes": 1060
+    },
+    {
+      "kind": "sports",
+      "title": "臺北市政府體育局所轄河濱及市區公園運動場地位置表",
+      "datasetId": "d540c002-9946-498b-bc88-1040db9e344f",
+      "resourceId": "e1545dd4-cc24-4c16-b81f-3fc2752d379b",
+      "datasetUrl": "https://data.taipei/dataset/detail?id=d540c002-9946-498b-bc88-1040db9e344f",
+      "downloadUrl": "https://data.taipei/api/dataset/d540c002-9946-498b-bc88-1040db9e344f/resource/e1545dd4-cc24-4c16-b81f-3fc2752d379b/download",
+      "resourceUpdatedAt": "2025-08-15 11:30:53",
+      "metadataUpdatedAt": "2026-11-20 16:44:48",
+      "coverageStart": "2023-12-25",
+      "coverageEnd": "2026-11-20",
+      "fetchedAt": "2026-12-02T06:13:00.698Z",
+      "encoding": "UTF-8",
+      "sha256": "0f656974efb8c75dbde32521ac6cdd63c3a918e07dabdda5f0399f61f544e9bc",
+      "filename": "sports-0f656974efb8c75d.csv",
+      "bytes": 25486
+    },
+    {
+      "kind": "recycling-guide",
+      "title": "臺北市資源回收分類方式",
+      "datasetId": "74643872-ee76-4727-bd02-d73b536eaad7",
+      "resourceId": "a4693269-1a96-4914-9c4d-cd7cfb3f3bce",
+      "datasetUrl": "https://data.taipei/dataset/detail?id=74643872-ee76-4727-bd02-d73b536eaad7",
+      "downloadUrl": "https://data.taipei/api/dataset/74643872-ee76-4727-bd02-d73b536eaad7/resource/a4693269-1a96-4914-9c4d-cd7cfb3f3bce/download",
+      "resourceUpdatedAt": "2026-10-29 10:10:28",
+      "metadataUpdatedAt": "2026-11-25 10:58:40",
+      "coverageStart": "2013-10-01",
+      "coverageEnd": "2026-10-29",
+      "fetchedAt": "2026-12-02T06:13:01.054Z",
+      "encoding": "Big5",
+      "sha256": "71d2a7bc17d71d2611a1274656f3bbb5a96339bb4b697ccfc8eddee06d850c04",
+      "filename": "recycling-guide-71d2a7bc17d71d26.csv",
+      "bytes": 2230
+    },
+    {
+      "kind": "monthly-waste",
+      "title": "臺北市環境清潔及公害污染陳情按月別",
+      "datasetId": "b1e76617-9024-497a-af8b-27d711185eec",
+      "resourceId": "044663d6-f585-433b-8e19-e39194cd3218",
+      "datasetUrl": "https://data.taipei/dataset/detail?id=b1e76617-9024-497a-af8b-27d711185eec",
+      "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8701&kind=21&type=0&funid=a04003901&cycle=1&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+      "resourceUpdatedAt": "2026-11-27 14:50:10",
+      "metadataUpdatedAt": "2026-11-27 14:51:27",
+      "coverageStart": "1998-01-01",
+      "coverageEnd": "2026-10-31",
+      "fetchedAt": "2026-12-02T06:13:01.713Z",
+      "encoding": "UTF-8",
+      "sha256": "3b59a95d06f2efd2bbacb551418455986efc235239bbad10f2f1d10883c61f8d",
+      "filename": "monthly-waste-3b59a95d06f2efd2.csv",
+      "bytes": 24875
+    }
+  ]
+}

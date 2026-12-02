@@ -1,0 +1,230 @@
+{
+  "source": {
+    "title": "臺北市週三、週日廚餘專用限時收受點",
+    "datasetId": "2e96506b-5a36-4afd-8d7b-1bea60486f46",
+    "resourceId": "28a2ea94-a660-4e81-a9ac-56643a0981c7",
+    "datasetUrl": "https://data.taipei/dataset/detail?id=2e96506b-5a36-4afd-8d7b-1bea60486f46",
+    "downloadUrl": "https://data.taipei/api/dataset/2e96506b-5a36-4afd-8d7b-1bea60486f46/resource/28a2ea94-a660-4e81-a9ac-56643a0981c7/download",
+    "resourceUpdatedAt": "2026-11-26 09:29:02",
+    "metadataUpdatedAt": "2026-11-26 09:29:30",
+    "coverageStart": "2021-02-01",
+    "coverageEnd": "2026-11-26",
+    "fetchedAt": "2026-12-02T06:13:00.314Z",
+    "encoding": "UTF-8",
+    "sha256": "4b982d8f2697aab71aeab72fa943e7d413a54a87971d0a5e6eecfda8099fff35"
+  },
+  "records": [
+    {
+      "id": "food-waste-4e1e6f292d8cf124",
+      "districtName": "大安區",
+      "teamName": "臥龍分隊",
+      "address": "臺北市大安區和平東路3段308巷34號對面",
+      "hoursRaw": "18:00-21:00",
+      "note": "黎孝公園前",
+      "collectionDays": [
+        3,
+        7
+      ],
+      "longitude": 121.5557966,
+      "latitude": 25.01975539,
+      "relatedTimedPointIds": [],
+      "relatedLocationConflict": false,
+      "sourceFields": {
+        "行政區": "大安區",
+        "分隊": "臥龍分隊",
+        "地址": "臺北市大安區和平東路3段308巷34號對面",
+        "時間": "18:00-21:00",
+        "備註": "黎孝公園前",
+        "經度": "121.5557966",
+        "緯度": "25.01975539"
+      }
+    },
+    {
+      "id": "food-waste-2863a8db11f15157",
+      "districtName": "中正區",
+      "teamName": "公館分隊",
+      "address": "臺北市中正區師大路臨241號",
+      "hoursRaw": "6:00 ~ 17:00",
+      "note": "客家文化主題公園對面",
+      "collectionDays": [
+        3,
+        7
+      ],
+      "longitude": 121.5232304,
+      "latitude": 25.02047576,
+      "relatedTimedPointIds": [
+        "timed_collection_point-0018"
+      ],
+      "relatedLocationConflict": true,
+      "sourceFields": {
+        "行政區": "中正區",
+        "分隊": "公館分隊",
+        "地址": "臺北市中正區師大路臨241號",
+        "時間": "6:00 ~ 17:00",
+        "備註": " 客家文化主題公園對面 ",
+        "經度": "121.5232304",
+        "緯度": "25.02047576"
+      }
+    },
+    {
+      "id": "food-waste-193ff00489be2a04",
+      "districtName": "內湖區",
+      "teamName": "文德分隊",
+      "address": "臺北市內湖區潭美街成美橋下",
+      "hoursRaw": "18:00～21:00",
+      "note": "",
+      "collectionDays": [
+        3,
+        7
+      ],
+      "longitude": 121.582454,
+      "latitude": 25.05473,
+      "relatedTimedPointIds": [],
+      "relatedLocationConflict": false,
+      "sourceFields": {
+        "行政區": "內湖區",
+        "分隊": "文德分隊",
+        "地址": "臺北市內湖區潭美街成美橋下",
+        "時間": "18:00～21:00",
+        "備註": "",
+        "經度": "121.582454",
+        "緯度": "25.05473"
+      }
+    },
+    {
+      "id": "food-waste-b19a6c51cdf9e03e",
+      "districtName": "北投區",
+      "teamName": "石牌分隊",
+      "address": "臺北市北投區石牌路1段39巷126號對面",
+      "hoursRaw": "18:00～21:00",
+      "note": "石牌公園",
+      "collectionDays": [
+        3,
+        7
+      ],
+      "longitude": 121.5094926,
+      "latitude": 25.11728129,
+      "relatedTimedPointIds": [],
+      "relatedLocationConflict": false,
+      "sourceFields": {
+        "行政區": "北投區",
+        "分隊": "石牌分隊",
+        "地址": "臺北市北投區石牌路1段39巷126號對面",
+        "時間": "18:00～21:00",
+        "備註": "石牌公園",
+        "經度": "121.5094926",
+        "緯度": "25.11728129"
+      }
+    },
+    {
+      "id": "food-waste-e734d486e849cc27",
+      "districtName": "信義區",
+      "teamName": "三張犁分隊",
+      "address": "臺北市信義區松隆路36號",
+      "hoursRaw": "18:00～21:00",
+      "note": "松興超市前",
+      "collectionDays": [
+        3,
+        7
+      ],
+      "longitude": 121.567473,
+      "latitude": 25.043361,
+      "relatedTimedPointIds": [],
+      "relatedLocationConflict": false,
+      "sourceFields": {
+        "行政區": "信義區",
+        "分隊": "三張犁分隊",
+        "地址": "臺北市信義區松隆路36號",
+        "時間": "18:00～21:00",
+        "備註": "松興超市前",
+        "經度": "121.567473",
+        "緯度": "25.043361"
+      }
+    },
+    {
+      "id": "food-waste-c95bf8089a500e64",
+      "districtName": "信義區",
+      "teamName": "六張犁分隊",
+      "address": "臺北市信義區崇德街206巷1號",
+      "hoursRaw": "18:00～21:00",
+      "note": "",
+      "collectionDays": [
+        3,
+        7
+      ],
+      "longitude": 121.558413,
+      "latitude": 25.023232,
+      "relatedTimedPointIds": [],
+      "relatedLocationConflict": false,
+      "sourceFields": {
+        "行政區": "信義區",
+        "分隊": "六張犁分隊",
+        "地址": "臺北市信義區崇德街206巷1號",
+        "時間": "18:00～21:00",
+        "備註": "",
+        "經度": "121.558413",
+        "緯度": "25.023232"
+      }
+    },
+    {
+      "id": "food-waste-8b04da580cd0c3a6",
+      "districtName": "信義區",
+      "teamName": "吳興分隊",
+      "address": "臺北市信義區莊敬路239巷10號左前方2公尺",
+      "hoursRaw": "18:00～21:00",
+      "note": "信義國小公告欄前育成社會福利基金會舊衣回收箱旁",
+      "collectionDays": [
+        3,
+        7
+      ],
+      "longitude": 121.5612507,
+      "latitude": 25.0310508,
+      "relatedTimedPointIds": [],
+      "relatedLocationConflict": false,
+      "sourceFields": {
+        "行政區": "信義區",
+        "分隊": "吳興分隊",
+        "地址": "臺北市信義區莊敬路239巷10號左前方2公尺",
+        "時間": "18:00～21:00",
+        "備註": "信義國小公告欄前育成社會福利基金會舊衣回收箱旁",
+        "經度": "121.5612507",
+        "緯度": "25.0310508"
+      }
+    },
+    {
+      "id": "food-waste-e95f50622cf508f6",
+      "districtName": "信義區",
+      "teamName": "福德分隊",
+      "address": "臺北市信義區福德街20號對面(松山家商2號門前)",
+      "hoursRaw": "18:00～21:00",
+      "note": "",
+      "collectionDays": [
+        3,
+        7
+      ],
+      "longitude": 121.579411,
+      "latitude": 25.0363183,
+      "relatedTimedPointIds": [],
+      "relatedLocationConflict": false,
+      "sourceFields": {
+        "行政區": "信義區",
+        "分隊": "福德分隊",
+        "地址": "臺北市信義區福德街20號對面(松山家商2號門前)",
+        "時間": "18:00～21:00",
+        "備註": "",
+        "經度": "121.579411",
+        "緯度": "25.0363183"
+      }
+    }
+  ],
+  "quality": {
+    "sourceRows": 8,
+    "records": 8,
+    "duplicateRows": 0,
+    "invalidCoordinateRows": 0,
+    "missingRequiredRows": 0,
+    "relatedExistingRows": 1,
+    "conflictingRows": 1,
+    "missingMetricValues": 0
+  }
+}

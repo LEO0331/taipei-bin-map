@@ -16,7 +16,7 @@
 
 ## 公共服務探索
 
-點選頁首的 **探索公共服務**，即可按四個主題瀏覽十一個既有服務。探索工具以對話框開啟；預設仍是原地圖與服務目錄。可使用 HTML **清單**或視覺化**主題圖**、依主題篩選，或輸入中英文服務名稱搜尋。選取服務可先閱讀簡介，按 **開啟模組**才會前往既有連結。
+點選頁首的 **探索公共服務**，即可按四個主題瀏覽十五個服務。探索工具以對話框開啟；預設仍是原地圖與服務目錄。可使用 HTML **清單**或視覺化**主題圖**、依主題篩選，或輸入中英文服務名稱搜尋。選取服務可先閱讀簡介，按 **開啟模組**才會前往既有連結。
 
 按 **Esc** 或選擇 **關閉探索**，可回到原頁並保留地圖篩選及縮放狀態。探索工具不新增資料請求，也不變更研究方法。鍵盤操作、驗證限制及 Portfolio 元件的 MIT 授權來源，詳見[整合與驗證說明](docs/civic-explorer-phase-2.md)。
 
@@ -52,6 +52,10 @@ flowchart LR
 
 | 路由 | 模組 | 使用界線 |
 | --- | --- | --- |
+| `#/food-waste-collection` | 廚餘專用收受點 | 週三、週日服務與來源記載時間；關聯既有收受點，不覆寫衝突座標。 |
+| `#/outdoor-sports` | 戶外運動場地 | 官方河濱及市區公園場地盤點，不代表即時可用或預約成功。 |
+| `#/recycling-guide` | 回收分類指南 | 官方分類、品項說明及收運日，不保證各站接受所有品項。 |
+| `#/monthly-waste` | 全市廢棄物月報 | 與行政區回收統計分開；每日平均量不加總為月度總量。 |
 | `#/bin-policy` | 清潔箱配置決策支援 | 模式 A 保留交通等權覆蓋；模式 B 分析類別平衡政策優先、明示權重、缺漏與敏感度；兩者皆不核准設置位置。 |
 | `#/shade-equity` | 樹蔭公平與都市熱環境決策分析 | 登錄樹木不等於樹冠，樹穴不等於空穴。可查官方盤點與空間證據；量測與可比較性門檻未通過，不產生排名。 |
 | `#/cooling-comfort-spots` | 臺北市涼適點 | 設施、開放時間與設備是來源快照，不代表即時可用或緊急避難所。 |
@@ -64,6 +68,8 @@ flowchart LR
 | `#/recycling-analytics` | 資源回收統計 | 行政區回收量不代表回收率、效率或環保表現。 |
 
 ## 資料使用原則
+
+四項新增來源的路由、更新指令、去重關聯及使用界線，詳見[公共設施與廢棄物資料擴充](docs/amenity-expansion.md)。
 
 ### 樹蔭公平 v1.0：具明確停止門檻的盤點查核
 
@@ -126,6 +132,8 @@ npm run data:convert:unused-medicine-collection-stations
 npm run data:convert:industrial-waste-reuse-operators
 npm run data:convert:certified-bathhouses
 npm run data:convert:recycling-analytics
+npm run data:fetch:amenity-expansion
+npm run data:convert:amenity-expansion
 npm run data:convert:bin-policy -- data/raw/bin-policy/v1-14c24bcdbade
 npm run data:reconcile:bins
 npm run data:monitor:bin-policy -- test-results/bin-policy-monitor

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'taipei-public-amenities-map-v38';
+const CACHE_NAME = 'taipei-public-amenities-map-v39';
 const APP_SHELL = [
   '/index.html',
   '/manifest.webmanifest',
@@ -64,6 +64,10 @@ const APP_SHELL = [
   '/data/certified-bathhouses/summary.json',
   '/data/recycling-analytics/records.json',
   '/data/recycling-analytics/summary.json',
+  '/data/amenity-expansion/food-waste.json',
+  '/data/amenity-expansion/sports.json',
+  '/data/amenity-expansion/recycling-guide.json',
+  '/data/amenity-expansion/monthly-waste.json',
   '/data/public-amenities-summary.json',
   '/data/conversion-report.json',
 ];

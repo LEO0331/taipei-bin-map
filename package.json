@@ -7,6 +7,9 @@
     "node": "^20.19.0 || >=22.12.0"
   },
   "scripts": {
+    "data:fetch:amenity-expansion": "tsx scripts/fetchAmenityExpansion.ts",
+    "data:convert:amenity-expansion": "tsx scripts/convertAmenityExpansion.ts",
+    "test:amenity-preview": "playwright test --config=tests/preview/amenity-expansion.config.cjs",
     "data:fetch:shade-equity": "tsx scripts/fetchShadeEquitySources.ts",
     "data:audit:shade-equity": "tsx scripts/auditShadeEquitySources.ts",
     "data:convert:shade-equity": "tsx scripts/buildShadeEquitySnapshot.ts",

@@ -12,8 +12,12 @@ const themes: readonly Theme[] = [
     ['school-sports', 'public-school-sports-venues', { zh: '公立學校運動場地', en: 'Public School Sports Venues' }, { zh: '查閱校園開放與預約資訊；不代表場地已可預約。', en: 'Review published campus access and booking information, not confirmed availability.' }],
     ['cooling-spots', 'cooling-comfort-spots', { zh: '臺北涼適點', en: 'Taipei Cooling & Comfort Spots' }, { zh: '依資料記載的設施條件尋找涼適場所，不代表即時開放。', en: 'Find cooling locations by listed amenities, without live opening information.' }],
     ['swimming-pools', 'swimming-pools', { zh: '游泳池查詢', en: 'Swimming Pool Finder' }, { zh: '查找名錄中的游泳池、位置與聯絡方式。', en: 'Find listed swimming pools, locations, and contact details.' }],
+    ['outdoor-sports', 'outdoor-sports', { zh: '戶外運動場地', en: 'Outdoor Sports' }, { zh: '查找官方河濱與市區公園運動場地；不代表即時可用或已預約。', en: 'Find official outdoor sports listings, without live availability or confirmed booking.' }],
   ] },
   { id: 'environment', label: { zh: '環境與資源循環', en: 'Environment & Resource Circulation' }, color: '#336a39', destinations: [
+    ['food-waste', 'food-waste-collection', { zh: '廚餘專用收受點', en: 'Food-waste Collection' }, { zh: '查找週三、週日廚餘專用收受點與來源記載時間。', en: 'Find Wednesday/Sunday food-waste collection points and published hours.' }],
+    ['recycling-guide', 'recycling-guide', { zh: '回收分類指南', en: 'Recycling Guide' }, { zh: '依官方分類說明查詢回收物與收運日。', en: 'Search official recycling classifications and collection days.' }],
+    ['monthly-waste', 'monthly-waste', { zh: '全市廢棄物月報', en: 'Citywide Waste Trends' }, { zh: '查閱全市月度垃圾與回收量，與行政區統計分開。', en: 'Review citywide waste-volume series separately from district statistics.' }],
     ['bulky-waste', 'bulky-waste-collection-booking', { zh: '大型廢棄物清運', en: 'Bulky Waste Collection' }, { zh: '查閱大型廢棄物清運的聯絡方式與預約資訊。', en: 'Look up bulky waste collection contacts and booking information.' }],
     ['industrial-reuse', 'industrial-waste-reuse-operators', { zh: '工業廢棄物再利用', en: 'Industrial Waste Reuse' }, { zh: '查閱公開名錄中的事業廢棄物再利用機構與登記資訊。', en: 'Browse listed industrial waste reuse operators and registration information.' }],
     ['recycling-analytics', 'recycling-analytics', { zh: '資源回收統計', en: 'Recycling Analytics' }, { zh: '比較行政區與期間的回收量；回收量不等於回收率。', en: 'Compare recorded recycling volumes by district and period, not recycling rates.' }],
