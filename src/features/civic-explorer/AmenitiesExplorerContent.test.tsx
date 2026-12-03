@@ -5,7 +5,7 @@ import AmenitiesExplorerContent from './AmenitiesExplorerContent';
 describe('Civic Explorer content', () => {
   it('offers a native link for every service in the default list', () => {
     render(<AmenitiesExplorerContent language="en" />);
-    expect(within(screen.getByRole('region', { name: 'Service list' })).getAllByRole('link')).toHaveLength(11);
+    expect(within(screen.getByRole('region', { name: 'Service list' })).getAllByRole('link')).toHaveLength(15);
   });
 
   it('finds a service by its Chinese name in the English interface', () => {
@@ -17,7 +17,7 @@ describe('Civic Explorer content', () => {
   it('announces an empty search result', () => {
     render(<AmenitiesExplorerContent language="en" />);
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'not-a-service' } });
-    expect(screen.getByRole('status')).toHaveTextContent('Showing 0 of 11 services');
+    expect(screen.getByRole('status')).toHaveTextContent('Showing 0 of 15 services');
   });
 
   it('resets the filtered list to all destinations', () => {
@@ -25,7 +25,7 @@ describe('Civic Explorer content', () => {
     fireEvent.change(screen.getByRole('combobox', { name: 'Topic' }), { target: { value: 'policy' } });
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'shade' } });
     fireEvent.click(screen.getByRole('button', { name: /^Reset/ }));
-    expect(screen.getAllByRole('link')).toHaveLength(11);
+    expect(screen.getAllByRole('link')).toHaveLength(15);
   });
 
   it('presents the selected service detail without navigating', () => {

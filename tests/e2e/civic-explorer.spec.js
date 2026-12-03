@@ -12,6 +12,10 @@ const destinations = [
   ['#/certified-bathhouses', '衛生認證浴室', 'button', '尋找認證浴室'],
   ['#/bin-policy', '清潔箱配置決策支援', 'heading', '清潔箱配置決策支援'],
   ['#/shade-equity', '樹蔭公平研究', 'heading', '樹蔭公平與都市熱環境決策分析'],
+  ['#/food-waste-collection', '廚餘專用收受點', 'heading', '廚餘專用收受點'],
+  ['#/outdoor-sports', '戶外運動場地', 'heading', '戶外運動場地'],
+  ['#/recycling-guide', '回收分類指南', 'heading', '回收分類指南'],
+  ['#/monthly-waste', '全市廢棄物月報', 'heading', '全市廢棄物月報'],
 ];
 
 const entry = (page, english = false) => page.getByRole('button', {
@@ -258,7 +262,7 @@ test('updates the list and live result status when search has no matches', async
   await expect(surface.locator('.civic-list').getByRole('link')).toHaveCount(0);
   await surface.getByRole('button', { name: '重設', exact: true }).click();
   await expect(search).toHaveValue('');
-  await expect(surface.locator('.civic-list').getByRole('link')).toHaveCount(11);
+  await expect(surface.locator('.civic-list').getByRole('link')).toHaveCount(15);
 });
 
 test('limits the semantic list to the selected topic', async ({ page }) => {
@@ -284,7 +288,7 @@ test('switches from the topic scene back to the complete HTML list', async ({ pa
   if (isMobile) await list.tap();
   else await list.click();
   await expect(list).toHaveAttribute('aria-pressed', 'true');
-  await expect(surface.locator('.civic-list').getByRole('link')).toHaveCount(11);
+  await expect(surface.locator('.civic-list').getByRole('link')).toHaveCount(15);
 });
 
 test('retains the English document language across Explorer navigation', async ({ page }) => {

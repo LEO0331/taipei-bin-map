@@ -1,0 +1,7294 @@
+{
+  "source": {
+    "title": "臺北市環境清潔及公害污染陳情按月別",
+    "datasetId": "b1e76617-9024-497a-af8b-27d711185eec",
+    "resourceId": "044663d6-f585-433b-8e19-e39194cd3218",
+    "datasetUrl": "https://data.taipei/dataset/detail?id=b1e76617-9024-497a-af8b-27d711185eec",
+    "downloadUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8701&kind=21&type=0&funid=a04003901&cycle=1&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+    "resourceUpdatedAt": "2026-11-27 14:50:10",
+    "metadataUpdatedAt": "2026-11-27 14:51:27",
+    "coverageStart": "1998-01-01",
+    "coverageEnd": "2026-10-31",
+    "fetchedAt": "2026-12-02T06:13:01.713Z",
+    "encoding": "UTF-8",
+    "sha256": "3b59a95d06f2efd2bbacb551418455986efc235239bbad10f2f1d10883c61f8d"
+  },
+  "records": [
+    {
+      "id": "monthly-waste-1998-01",
+      "year": 1998,
+      "month": 1,
+      "periodRaw": "87年 1月",
+      "metrics": {
+        "garbageTons": 113472,
+        "dailyGarbageTons": 3660,
+        "recyclingTons": 2005,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 1月",
+        "一般垃圾/全月清運量[公噸]": "113472",
+        "一般垃圾/每日清運量[公噸]": "3660",
+        "資源回收量[公噸]": "2005",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-02",
+      "year": 1998,
+      "month": 2,
+      "periodRaw": "87年 2月",
+      "metrics": {
+        "garbageTons": 104114,
+        "dailyGarbageTons": 3718,
+        "recyclingTons": 2005,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 2月",
+        "一般垃圾/全月清運量[公噸]": "104114",
+        "一般垃圾/每日清運量[公噸]": "3718",
+        "資源回收量[公噸]": "2005",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-03",
+      "year": 1998,
+      "month": 3,
+      "periodRaw": "87年 3月",
+      "metrics": {
+        "garbageTons": 106218,
+        "dailyGarbageTons": 3426,
+        "recyclingTons": 1901,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 3月",
+        "一般垃圾/全月清運量[公噸]": "106218",
+        "一般垃圾/每日清運量[公噸]": "3426",
+        "資源回收量[公噸]": "1901",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-04",
+      "year": 1998,
+      "month": 4,
+      "periodRaw": "87年 4月",
+      "metrics": {
+        "garbageTons": 114616,
+        "dailyGarbageTons": 3821,
+        "recyclingTons": 2111,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 4月",
+        "一般垃圾/全月清運量[公噸]": "114616",
+        "一般垃圾/每日清運量[公噸]": "3821",
+        "資源回收量[公噸]": "2111",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-05",
+      "year": 1998,
+      "month": 5,
+      "periodRaw": "87年 5月",
+      "metrics": {
+        "garbageTons": 200328,
+        "dailyGarbageTons": 6462,
+        "recyclingTons": 1998,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 5月",
+        "一般垃圾/全月清運量[公噸]": "200328",
+        "一般垃圾/每日清運量[公噸]": "6462",
+        "資源回收量[公噸]": "1998",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-06",
+      "year": 1998,
+      "month": 6,
+      "periodRaw": "87年 6月",
+      "metrics": {
+        "garbageTons": 163728,
+        "dailyGarbageTons": 5458,
+        "recyclingTons": 2200,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 6月",
+        "一般垃圾/全月清運量[公噸]": "163728",
+        "一般垃圾/每日清運量[公噸]": "5458",
+        "資源回收量[公噸]": "2200",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-07",
+      "year": 1998,
+      "month": 7,
+      "periodRaw": "87年 7月",
+      "metrics": {
+        "garbageTons": 106893,
+        "dailyGarbageTons": 3448,
+        "recyclingTons": 2387,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 7月",
+        "一般垃圾/全月清運量[公噸]": "106893",
+        "一般垃圾/每日清運量[公噸]": "3448",
+        "資源回收量[公噸]": "2387",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-08",
+      "year": 1998,
+      "month": 8,
+      "periodRaw": "87年 8月",
+      "metrics": {
+        "garbageTons": 208739,
+        "dailyGarbageTons": 6734,
+        "recyclingTons": 2143,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 8月",
+        "一般垃圾/全月清運量[公噸]": "208739",
+        "一般垃圾/每日清運量[公噸]": "6734",
+        "資源回收量[公噸]": "2143",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-09",
+      "year": 1998,
+      "month": 9,
+      "periodRaw": "87年 9月",
+      "metrics": {
+        "garbageTons": 109574,
+        "dailyGarbageTons": 3652,
+        "recyclingTons": 2092,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 9月",
+        "一般垃圾/全月清運量[公噸]": "109574",
+        "一般垃圾/每日清運量[公噸]": "3652",
+        "資源回收量[公噸]": "2092",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-10",
+      "year": 1998,
+      "month": 10,
+      "periodRaw": "87年 10月",
+      "metrics": {
+        "garbageTons": 118597,
+        "dailyGarbageTons": 3826,
+        "recyclingTons": 2152,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 10月",
+        "一般垃圾/全月清運量[公噸]": "118597",
+        "一般垃圾/每日清運量[公噸]": "3826",
+        "資源回收量[公噸]": "2152",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-11",
+      "year": 1998,
+      "month": 11,
+      "periodRaw": "87年 11月",
+      "metrics": {
+        "garbageTons": 101510,
+        "dailyGarbageTons": 3384,
+        "recyclingTons": 2027,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 11月",
+        "一般垃圾/全月清運量[公噸]": "101510",
+        "一般垃圾/每日清運量[公噸]": "3384",
+        "資源回收量[公噸]": "2027",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1998-12",
+      "year": 1998,
+      "month": 12,
+      "periodRaw": "87年 12月",
+      "metrics": {
+        "garbageTons": 105855,
+        "dailyGarbageTons": 3415,
+        "recyclingTons": 2205,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "87年 12月",
+        "一般垃圾/全月清運量[公噸]": "105855",
+        "一般垃圾/每日清運量[公噸]": "3415",
+        "資源回收量[公噸]": "2205",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-01",
+      "year": 1999,
+      "month": 1,
+      "periodRaw": "88年 1月",
+      "metrics": {
+        "garbageTons": 109637,
+        "dailyGarbageTons": 3537,
+        "recyclingTons": 2255,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 1月",
+        "一般垃圾/全月清運量[公噸]": "109637",
+        "一般垃圾/每日清運量[公噸]": "3537",
+        "資源回收量[公噸]": "2255",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-02",
+      "year": 1999,
+      "month": 2,
+      "periodRaw": "88年 2月",
+      "metrics": {
+        "garbageTons": 106523,
+        "dailyGarbageTons": 3804,
+        "recyclingTons": 2281,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 2月",
+        "一般垃圾/全月清運量[公噸]": "106523",
+        "一般垃圾/每日清運量[公噸]": "3804",
+        "資源回收量[公噸]": "2281",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-03",
+      "year": 1999,
+      "month": 3,
+      "periodRaw": "88年 3月",
+      "metrics": {
+        "garbageTons": 115810,
+        "dailyGarbageTons": 3736,
+        "recyclingTons": 2117,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 3月",
+        "一般垃圾/全月清運量[公噸]": "115810",
+        "一般垃圾/每日清運量[公噸]": "3736",
+        "資源回收量[公噸]": "2117",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-04",
+      "year": 1999,
+      "month": 4,
+      "periodRaw": "88年 4月",
+      "metrics": {
+        "garbageTons": 107740,
+        "dailyGarbageTons": 3591,
+        "recyclingTons": 2132,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 4月",
+        "一般垃圾/全月清運量[公噸]": "107740",
+        "一般垃圾/每日清運量[公噸]": "3591",
+        "資源回收量[公噸]": "2132",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-05",
+      "year": 1999,
+      "month": 5,
+      "periodRaw": "88年 5月",
+      "metrics": {
+        "garbageTons": 121782,
+        "dailyGarbageTons": 3928,
+        "recyclingTons": 2100,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 5月",
+        "一般垃圾/全月清運量[公噸]": "121782",
+        "一般垃圾/每日清運量[公噸]": "3928",
+        "資源回收量[公噸]": "2100",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-06",
+      "year": 1999,
+      "month": 6,
+      "periodRaw": "88年 6月",
+      "metrics": {
+        "garbageTons": 123873,
+        "dailyGarbageTons": 4129,
+        "recyclingTons": 2274,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 6月",
+        "一般垃圾/全月清運量[公噸]": "123873",
+        "一般垃圾/每日清運量[公噸]": "4129",
+        "資源回收量[公噸]": "2274",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-07",
+      "year": 1999,
+      "month": 7,
+      "periodRaw": "88年 7月",
+      "metrics": {
+        "garbageTons": 133381,
+        "dailyGarbageTons": 4303,
+        "recyclingTons": 2459,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 7月",
+        "一般垃圾/全月清運量[公噸]": "133381",
+        "一般垃圾/每日清運量[公噸]": "4303",
+        "資源回收量[公噸]": "2459",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-08",
+      "year": 1999,
+      "month": 8,
+      "periodRaw": "88年 8月",
+      "metrics": {
+        "garbageTons": 124556,
+        "dailyGarbageTons": 4018,
+        "recyclingTons": 2301,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 8月",
+        "一般垃圾/全月清運量[公噸]": "124556",
+        "一般垃圾/每日清運量[公噸]": "4018",
+        "資源回收量[公噸]": "2301",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-09",
+      "year": 1999,
+      "month": 9,
+      "periodRaw": "88年 9月",
+      "metrics": {
+        "garbageTons": 114958,
+        "dailyGarbageTons": 3832,
+        "recyclingTons": 2256,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 9月",
+        "一般垃圾/全月清運量[公噸]": "114958",
+        "一般垃圾/每日清運量[公噸]": "3832",
+        "資源回收量[公噸]": "2256",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-10",
+      "year": 1999,
+      "month": 10,
+      "periodRaw": "88年 10月",
+      "metrics": {
+        "garbageTons": 117424,
+        "dailyGarbageTons": 3788,
+        "recyclingTons": 2123,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 10月",
+        "一般垃圾/全月清運量[公噸]": "117424",
+        "一般垃圾/每日清運量[公噸]": "3788",
+        "資源回收量[公噸]": "2123",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-11",
+      "year": 1999,
+      "month": 11,
+      "periodRaw": "88年 11月",
+      "metrics": {
+        "garbageTons": 114412,
+        "dailyGarbageTons": 3814,
+        "recyclingTons": 2074,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 11月",
+        "一般垃圾/全月清運量[公噸]": "114412",
+        "一般垃圾/每日清運量[公噸]": "3814",
+        "資源回收量[公噸]": "2074",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-1999-12",
+      "year": 1999,
+      "month": 12,
+      "periodRaw": "88年 12月",
+      "metrics": {
+        "garbageTons": 116670,
+        "dailyGarbageTons": 3764,
+        "recyclingTons": 2110,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "88年 12月",
+        "一般垃圾/全月清運量[公噸]": "116670",
+        "一般垃圾/每日清運量[公噸]": "3764",
+        "資源回收量[公噸]": "2110",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-01",
+      "year": 2000,
+      "month": 1,
+      "periodRaw": "89年 1月",
+      "metrics": {
+        "garbageTons": 93953,
+        "dailyGarbageTons": 3031,
+        "recyclingTons": 2642,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 1月",
+        "一般垃圾/全月清運量[公噸]": "93953",
+        "一般垃圾/每日清運量[公噸]": "3031",
+        "資源回收量[公噸]": "2642",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-02",
+      "year": 2000,
+      "month": 2,
+      "periodRaw": "89年 2月",
+      "metrics": {
+        "garbageTons": 108308,
+        "dailyGarbageTons": 3735,
+        "recyclingTons": 1991,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 2月",
+        "一般垃圾/全月清運量[公噸]": "108308",
+        "一般垃圾/每日清運量[公噸]": "3735",
+        "資源回收量[公噸]": "1991",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-03",
+      "year": 2000,
+      "month": 3,
+      "periodRaw": "89年 3月",
+      "metrics": {
+        "garbageTons": 107650,
+        "dailyGarbageTons": 3473,
+        "recyclingTons": 2210,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 3月",
+        "一般垃圾/全月清運量[公噸]": "107650",
+        "一般垃圾/每日清運量[公噸]": "3473",
+        "資源回收量[公噸]": "2210",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-04",
+      "year": 2000,
+      "month": 4,
+      "periodRaw": "89年 4月",
+      "metrics": {
+        "garbageTons": 122563,
+        "dailyGarbageTons": 4085,
+        "recyclingTons": 2063,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 4月",
+        "一般垃圾/全月清運量[公噸]": "122563",
+        "一般垃圾/每日清運量[公噸]": "4085",
+        "資源回收量[公噸]": "2063",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-05",
+      "year": 2000,
+      "month": 5,
+      "periodRaw": "89年 5月",
+      "metrics": {
+        "garbageTons": 135959,
+        "dailyGarbageTons": 4386,
+        "recyclingTons": 2550,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 5月",
+        "一般垃圾/全月清運量[公噸]": "135959",
+        "一般垃圾/每日清運量[公噸]": "4386",
+        "資源回收量[公噸]": "2550",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-06",
+      "year": 2000,
+      "month": 6,
+      "periodRaw": "89年 6月",
+      "metrics": {
+        "garbageTons": 145945,
+        "dailyGarbageTons": 4865,
+        "recyclingTons": 4239,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 6月",
+        "一般垃圾/全月清運量[公噸]": "145945",
+        "一般垃圾/每日清運量[公噸]": "4865",
+        "資源回收量[公噸]": "4239",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-07",
+      "year": 2000,
+      "month": 7,
+      "periodRaw": "89年 7月",
+      "metrics": {
+        "garbageTons": 95757,
+        "dailyGarbageTons": 3089,
+        "recyclingTons": 6541,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 7月",
+        "一般垃圾/全月清運量[公噸]": "95757",
+        "一般垃圾/每日清運量[公噸]": "3089",
+        "資源回收量[公噸]": "6541",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-08",
+      "year": 2000,
+      "month": 8,
+      "periodRaw": "89年 8月",
+      "metrics": {
+        "garbageTons": 101081,
+        "dailyGarbageTons": 3261,
+        "recyclingTons": 6546,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 8月",
+        "一般垃圾/全月清運量[公噸]": "101081",
+        "一般垃圾/每日清運量[公噸]": "3261",
+        "資源回收量[公噸]": "6546",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-09",
+      "year": 2000,
+      "month": 9,
+      "periodRaw": "89年 9月",
+      "metrics": {
+        "garbageTons": 91830,
+        "dailyGarbageTons": 3061,
+        "recyclingTons": 6364,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 9月",
+        "一般垃圾/全月清運量[公噸]": "91830",
+        "一般垃圾/每日清運量[公噸]": "3061",
+        "資源回收量[公噸]": "6364",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-10",
+      "year": 2000,
+      "month": 10,
+      "periodRaw": "89年 10月",
+      "metrics": {
+        "garbageTons": 87893,
+        "dailyGarbageTons": 2835,
+        "recyclingTons": 5639,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 10月",
+        "一般垃圾/全月清運量[公噸]": "87893",
+        "一般垃圾/每日清運量[公噸]": "2835",
+        "資源回收量[公噸]": "5639",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-11",
+      "year": 2000,
+      "month": 11,
+      "periodRaw": "89年 11月",
+      "metrics": {
+        "garbageTons": 95230,
+        "dailyGarbageTons": 3174,
+        "recyclingTons": 5594,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 11月",
+        "一般垃圾/全月清運量[公噸]": "95230",
+        "一般垃圾/每日清運量[公噸]": "3174",
+        "資源回收量[公噸]": "5594",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2000-12",
+      "year": 2000,
+      "month": 12,
+      "periodRaw": "89年 12月",
+      "metrics": {
+        "garbageTons": 85718,
+        "dailyGarbageTons": 2765,
+        "recyclingTons": 5660,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "89年 12月",
+        "一般垃圾/全月清運量[公噸]": "85718",
+        "一般垃圾/每日清運量[公噸]": "2765",
+        "資源回收量[公噸]": "5660",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-01",
+      "year": 2001,
+      "month": 1,
+      "periodRaw": "90年 1月",
+      "metrics": {
+        "garbageTons": 90653,
+        "dailyGarbageTons": 2924,
+        "recyclingTons": 5159,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 1月",
+        "一般垃圾/全月清運量[公噸]": "90653",
+        "一般垃圾/每日清運量[公噸]": "2924",
+        "資源回收量[公噸]": "5159",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-02",
+      "year": 2001,
+      "month": 2,
+      "periodRaw": "90年 2月",
+      "metrics": {
+        "garbageTons": 60061,
+        "dailyGarbageTons": 2145,
+        "recyclingTons": 3971,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 2月",
+        "一般垃圾/全月清運量[公噸]": "60061",
+        "一般垃圾/每日清運量[公噸]": "2145",
+        "資源回收量[公噸]": "3971",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-03",
+      "year": 2001,
+      "month": 3,
+      "periodRaw": "90年 3月",
+      "metrics": {
+        "garbageTons": 65702,
+        "dailyGarbageTons": 2119,
+        "recyclingTons": 4496,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 3月",
+        "一般垃圾/全月清運量[公噸]": "65702",
+        "一般垃圾/每日清運量[公噸]": "2119",
+        "資源回收量[公噸]": "4496",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-04",
+      "year": 2001,
+      "month": 4,
+      "periodRaw": "90年 4月",
+      "metrics": {
+        "garbageTons": 63698,
+        "dailyGarbageTons": 2123,
+        "recyclingTons": 4396,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 4月",
+        "一般垃圾/全月清運量[公噸]": "63698",
+        "一般垃圾/每日清運量[公噸]": "2123",
+        "資源回收量[公噸]": "4396",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-05",
+      "year": 2001,
+      "month": 5,
+      "periodRaw": "90年 5月",
+      "metrics": {
+        "garbageTons": 69131,
+        "dailyGarbageTons": 2230,
+        "recyclingTons": 4826,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 5月",
+        "一般垃圾/全月清運量[公噸]": "69131",
+        "一般垃圾/每日清運量[公噸]": "2230",
+        "資源回收量[公噸]": "4826",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-06",
+      "year": 2001,
+      "month": 6,
+      "periodRaw": "90年 6月",
+      "metrics": {
+        "garbageTons": 66286,
+        "dailyGarbageTons": 2210,
+        "recyclingTons": 4871,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 6月",
+        "一般垃圾/全月清運量[公噸]": "66286",
+        "一般垃圾/每日清運量[公噸]": "2210",
+        "資源回收量[公噸]": "4871",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-07",
+      "year": 2001,
+      "month": 7,
+      "periodRaw": "90年 7月",
+      "metrics": {
+        "garbageTons": 65245,
+        "dailyGarbageTons": 2105,
+        "recyclingTons": 4934,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 7月",
+        "一般垃圾/全月清運量[公噸]": "65245",
+        "一般垃圾/每日清運量[公噸]": "2105",
+        "資源回收量[公噸]": "4934",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-08",
+      "year": 2001,
+      "month": 8,
+      "periodRaw": "90年 8月",
+      "metrics": {
+        "garbageTons": 62687,
+        "dailyGarbageTons": 2022,
+        "recyclingTons": 4903,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 8月",
+        "一般垃圾/全月清運量[公噸]": "62687",
+        "一般垃圾/每日清運量[公噸]": "2022",
+        "資源回收量[公噸]": "4903",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-09",
+      "year": 2001,
+      "month": 9,
+      "periodRaw": "90年 9月",
+      "metrics": {
+        "garbageTons": 184477,
+        "dailyGarbageTons": 6149,
+        "recyclingTons": 3263,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 9月",
+        "一般垃圾/全月清運量[公噸]": "184477",
+        "一般垃圾/每日清運量[公噸]": "6149",
+        "資源回收量[公噸]": "3263",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-10",
+      "year": 2001,
+      "month": 10,
+      "periodRaw": "90年 10月",
+      "metrics": {
+        "garbageTons": 124260,
+        "dailyGarbageTons": 4008,
+        "recyclingTons": 4862,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 10月",
+        "一般垃圾/全月清運量[公噸]": "124260",
+        "一般垃圾/每日清運量[公噸]": "4008",
+        "資源回收量[公噸]": "4862",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-11",
+      "year": 2001,
+      "month": 11,
+      "periodRaw": "90年 11月",
+      "metrics": {
+        "garbageTons": 84061,
+        "dailyGarbageTons": 2802,
+        "recyclingTons": 4319,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 11月",
+        "一般垃圾/全月清運量[公噸]": "84061",
+        "一般垃圾/每日清運量[公噸]": "2802",
+        "資源回收量[公噸]": "4319",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2001-12",
+      "year": 2001,
+      "month": 12,
+      "periodRaw": "90年 12月",
+      "metrics": {
+        "garbageTons": 58052,
+        "dailyGarbageTons": 1873,
+        "recyclingTons": 4371,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "90年 12月",
+        "一般垃圾/全月清運量[公噸]": "58052",
+        "一般垃圾/每日清運量[公噸]": "1873",
+        "資源回收量[公噸]": "4371",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-01",
+      "year": 2002,
+      "month": 1,
+      "periodRaw": "91年 1月",
+      "metrics": {
+        "garbageTons": 69385,
+        "dailyGarbageTons": 2238,
+        "recyclingTons": 19776,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 1月",
+        "一般垃圾/全月清運量[公噸]": "69385",
+        "一般垃圾/每日清運量[公噸]": "2238",
+        "資源回收量[公噸]": "19776",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-02",
+      "year": 2002,
+      "month": 2,
+      "periodRaw": "91年 2月",
+      "metrics": {
+        "garbageTons": 61272,
+        "dailyGarbageTons": 2188,
+        "recyclingTons": 15431,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 2月",
+        "一般垃圾/全月清運量[公噸]": "61272",
+        "一般垃圾/每日清運量[公噸]": "2188",
+        "資源回收量[公噸]": "15431",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-03",
+      "year": 2002,
+      "month": 3,
+      "periodRaw": "91年 3月",
+      "metrics": {
+        "garbageTons": 60644,
+        "dailyGarbageTons": 1956,
+        "recyclingTons": 17073,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 3月",
+        "一般垃圾/全月清運量[公噸]": "60644",
+        "一般垃圾/每日清運量[公噸]": "1956",
+        "資源回收量[公噸]": "17073",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-04",
+      "year": 2002,
+      "month": 4,
+      "periodRaw": "91年 4月",
+      "metrics": {
+        "garbageTons": 63332,
+        "dailyGarbageTons": 2111,
+        "recyclingTons": 19912,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 4月",
+        "一般垃圾/全月清運量[公噸]": "63332",
+        "一般垃圾/每日清運量[公噸]": "2111",
+        "資源回收量[公噸]": "19912",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-05",
+      "year": 2002,
+      "month": 5,
+      "periodRaw": "91年 5月",
+      "metrics": {
+        "garbageTons": 64258,
+        "dailyGarbageTons": 2073,
+        "recyclingTons": 20007,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 5月",
+        "一般垃圾/全月清運量[公噸]": "64258",
+        "一般垃圾/每日清運量[公噸]": "2073",
+        "資源回收量[公噸]": "20007",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-06",
+      "year": 2002,
+      "month": 6,
+      "periodRaw": "91年 6月",
+      "metrics": {
+        "garbageTons": 59368,
+        "dailyGarbageTons": 1979,
+        "recyclingTons": 19470,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 6月",
+        "一般垃圾/全月清運量[公噸]": "59368",
+        "一般垃圾/每日清運量[公噸]": "1979",
+        "資源回收量[公噸]": "19470",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-07",
+      "year": 2002,
+      "month": 7,
+      "periodRaw": "91年 7月",
+      "metrics": {
+        "garbageTons": 62897,
+        "dailyGarbageTons": 2029,
+        "recyclingTons": 19921,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 7月",
+        "一般垃圾/全月清運量[公噸]": "62897",
+        "一般垃圾/每日清運量[公噸]": "2029",
+        "資源回收量[公噸]": "19921",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-08",
+      "year": 2002,
+      "month": 8,
+      "periodRaw": "91年 8月",
+      "metrics": {
+        "garbageTons": 62250,
+        "dailyGarbageTons": 2008,
+        "recyclingTons": 20102,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 8月",
+        "一般垃圾/全月清運量[公噸]": "62250",
+        "一般垃圾/每日清運量[公噸]": "2008",
+        "資源回收量[公噸]": "20102",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-09",
+      "year": 2002,
+      "month": 9,
+      "periodRaw": "91年 9月",
+      "metrics": {
+        "garbageTons": 56823,
+        "dailyGarbageTons": 1894,
+        "recyclingTons": 19482,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 9月",
+        "一般垃圾/全月清運量[公噸]": "56823",
+        "一般垃圾/每日清運量[公噸]": "1894",
+        "資源回收量[公噸]": "19482",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-10",
+      "year": 2002,
+      "month": 10,
+      "periodRaw": "91年 10月",
+      "metrics": {
+        "garbageTons": 75033,
+        "dailyGarbageTons": 2420,
+        "recyclingTons": 19662,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 10月",
+        "一般垃圾/全月清運量[公噸]": "75033",
+        "一般垃圾/每日清運量[公噸]": "2420",
+        "資源回收量[公噸]": "19662",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-11",
+      "year": 2002,
+      "month": 11,
+      "periodRaw": "91年 11月",
+      "metrics": {
+        "garbageTons": 51850,
+        "dailyGarbageTons": 1728,
+        "recyclingTons": 18913,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 11月",
+        "一般垃圾/全月清運量[公噸]": "51850",
+        "一般垃圾/每日清運量[公噸]": "1728",
+        "資源回收量[公噸]": "18913",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2002-12",
+      "year": 2002,
+      "month": 12,
+      "periodRaw": "91年 12月",
+      "metrics": {
+        "garbageTons": 54779,
+        "dailyGarbageTons": 1767,
+        "recyclingTons": 19204,
+        "foodWasteTons": 0,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "91年 12月",
+        "一般垃圾/全月清運量[公噸]": "54779",
+        "一般垃圾/每日清運量[公噸]": "1767",
+        "資源回收量[公噸]": "19204",
+        "廚餘回收再利用量[公噸]": "0",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-01",
+      "year": 2003,
+      "month": 1,
+      "periodRaw": "92年 1月",
+      "metrics": {
+        "garbageTons": 71286,
+        "dailyGarbageTons": 2300,
+        "recyclingTons": 20982,
+        "foodWasteTons": 257,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 1月",
+        "一般垃圾/全月清運量[公噸]": "71286",
+        "一般垃圾/每日清運量[公噸]": "2300",
+        "資源回收量[公噸]": "20982",
+        "廚餘回收再利用量[公噸]": "257",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-02",
+      "year": 2003,
+      "month": 2,
+      "periodRaw": "92年 2月",
+      "metrics": {
+        "garbageTons": 45389,
+        "dailyGarbageTons": 1621,
+        "recyclingTons": 14750,
+        "foodWasteTons": 290,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 2月",
+        "一般垃圾/全月清運量[公噸]": "45389",
+        "一般垃圾/每日清運量[公噸]": "1621",
+        "資源回收量[公噸]": "14750",
+        "廚餘回收再利用量[公噸]": "290",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-03",
+      "year": 2003,
+      "month": 3,
+      "periodRaw": "92年 3月",
+      "metrics": {
+        "garbageTons": 53253,
+        "dailyGarbageTons": 1718,
+        "recyclingTons": 18678,
+        "foodWasteTons": 447,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 3月",
+        "一般垃圾/全月清運量[公噸]": "53253",
+        "一般垃圾/每日清運量[公噸]": "1718",
+        "資源回收量[公噸]": "18678",
+        "廚餘回收再利用量[公噸]": "447",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-04",
+      "year": 2003,
+      "month": 4,
+      "periodRaw": "92年 4月",
+      "metrics": {
+        "garbageTons": 54414,
+        "dailyGarbageTons": 1814,
+        "recyclingTons": 19553,
+        "foodWasteTons": 601,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 4月",
+        "一般垃圾/全月清運量[公噸]": "54414",
+        "一般垃圾/每日清運量[公噸]": "1814",
+        "資源回收量[公噸]": "19553",
+        "廚餘回收再利用量[公噸]": "601",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-05",
+      "year": 2003,
+      "month": 5,
+      "periodRaw": "92年 5月",
+      "metrics": {
+        "garbageTons": 57675,
+        "dailyGarbageTons": 1860,
+        "recyclingTons": 18873,
+        "foodWasteTons": 433,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 5月",
+        "一般垃圾/全月清運量[公噸]": "57675",
+        "一般垃圾/每日清運量[公噸]": "1860",
+        "資源回收量[公噸]": "18873",
+        "廚餘回收再利用量[公噸]": "433",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-06",
+      "year": 2003,
+      "month": 6,
+      "periodRaw": "92年 6月",
+      "metrics": {
+        "garbageTons": 55049,
+        "dailyGarbageTons": 1835,
+        "recyclingTons": 20144,
+        "foodWasteTons": 60,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 6月",
+        "一般垃圾/全月清運量[公噸]": "55049",
+        "一般垃圾/每日清運量[公噸]": "1835",
+        "資源回收量[公噸]": "20144",
+        "廚餘回收再利用量[公噸]": "60",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-07",
+      "year": 2003,
+      "month": 7,
+      "periodRaw": "92年 7月",
+      "metrics": {
+        "garbageTons": 58292,
+        "dailyGarbageTons": 1880,
+        "recyclingTons": 20198,
+        "foodWasteTons": 135,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 7月",
+        "一般垃圾/全月清運量[公噸]": "58292",
+        "一般垃圾/每日清運量[公噸]": "1880",
+        "資源回收量[公噸]": "20198",
+        "廚餘回收再利用量[公噸]": "135",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-08",
+      "year": 2003,
+      "month": 8,
+      "periodRaw": "92年 8月",
+      "metrics": {
+        "garbageTons": 53730,
+        "dailyGarbageTons": 1733,
+        "recyclingTons": 21372,
+        "foodWasteTons": 60,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 8月",
+        "一般垃圾/全月清運量[公噸]": "53730",
+        "一般垃圾/每日清運量[公噸]": "1733",
+        "資源回收量[公噸]": "21372",
+        "廚餘回收再利用量[公噸]": "60",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-09",
+      "year": 2003,
+      "month": 9,
+      "periodRaw": "92年 9月",
+      "metrics": {
+        "garbageTons": 58324,
+        "dailyGarbageTons": 1944,
+        "recyclingTons": 20625,
+        "foodWasteTons": 83,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 9月",
+        "一般垃圾/全月清運量[公噸]": "58324",
+        "一般垃圾/每日清運量[公噸]": "1944",
+        "資源回收量[公噸]": "20625",
+        "廚餘回收再利用量[公噸]": "83",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-10",
+      "year": 2003,
+      "month": 10,
+      "periodRaw": "92年 10月",
+      "metrics": {
+        "garbageTons": 52845,
+        "dailyGarbageTons": 1705,
+        "recyclingTons": 21278,
+        "foodWasteTons": 332,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 10月",
+        "一般垃圾/全月清運量[公噸]": "52845",
+        "一般垃圾/每日清運量[公噸]": "1705",
+        "資源回收量[公噸]": "21278",
+        "廚餘回收再利用量[公噸]": "332",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-11",
+      "year": 2003,
+      "month": 11,
+      "periodRaw": "92年 11月",
+      "metrics": {
+        "garbageTons": 50126,
+        "dailyGarbageTons": 1671,
+        "recyclingTons": 21027,
+        "foodWasteTons": 673,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 11月",
+        "一般垃圾/全月清運量[公噸]": "50126",
+        "一般垃圾/每日清運量[公噸]": "1671",
+        "資源回收量[公噸]": "21027",
+        "廚餘回收再利用量[公噸]": "673",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2003-12",
+      "year": 2003,
+      "month": 12,
+      "periodRaw": "92年 12月",
+      "metrics": {
+        "garbageTons": 51093,
+        "dailyGarbageTons": 1648,
+        "recyclingTons": 21380,
+        "foodWasteTons": 1318,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "92年 12月",
+        "一般垃圾/全月清運量[公噸]": "51093",
+        "一般垃圾/每日清運量[公噸]": "1648",
+        "資源回收量[公噸]": "21380",
+        "廚餘回收再利用量[公噸]": "1318",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-01",
+      "year": 2004,
+      "month": 1,
+      "periodRaw": "93年 1月",
+      "metrics": {
+        "garbageTons": 59331,
+        "dailyGarbageTons": 1914,
+        "recyclingTons": 23534,
+        "foodWasteTons": 3058,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 1月",
+        "一般垃圾/全月清運量[公噸]": "59331",
+        "一般垃圾/每日清運量[公噸]": "1914",
+        "資源回收量[公噸]": "23534",
+        "廚餘回收再利用量[公噸]": "3058",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-02",
+      "year": 2004,
+      "month": 2,
+      "periodRaw": "93年 2月",
+      "metrics": {
+        "garbageTons": 44825,
+        "dailyGarbageTons": 1546,
+        "recyclingTons": 20853,
+        "foodWasteTons": 3059,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 2月",
+        "一般垃圾/全月清運量[公噸]": "44825",
+        "一般垃圾/每日清運量[公噸]": "1546",
+        "資源回收量[公噸]": "20853",
+        "廚餘回收再利用量[公噸]": "3059",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-03",
+      "year": 2004,
+      "month": 3,
+      "periodRaw": "93年 3月",
+      "metrics": {
+        "garbageTons": 47027,
+        "dailyGarbageTons": 1517,
+        "recyclingTons": 21322,
+        "foodWasteTons": 3183,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 3月",
+        "一般垃圾/全月清運量[公噸]": "47027",
+        "一般垃圾/每日清運量[公噸]": "1517",
+        "資源回收量[公噸]": "21322",
+        "廚餘回收再利用量[公噸]": "3183",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-04",
+      "year": 2004,
+      "month": 4,
+      "periodRaw": "93年 4月",
+      "metrics": {
+        "garbageTons": 47524,
+        "dailyGarbageTons": 1584,
+        "recyclingTons": 21144,
+        "foodWasteTons": 3217,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 4月",
+        "一般垃圾/全月清運量[公噸]": "47524",
+        "一般垃圾/每日清運量[公噸]": "1584",
+        "資源回收量[公噸]": "21144",
+        "廚餘回收再利用量[公噸]": "3217",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-05",
+      "year": 2004,
+      "month": 5,
+      "periodRaw": "93年 5月",
+      "metrics": {
+        "garbageTons": 51070,
+        "dailyGarbageTons": 1647,
+        "recyclingTons": 22449,
+        "foodWasteTons": 3999,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 5月",
+        "一般垃圾/全月清運量[公噸]": "51070",
+        "一般垃圾/每日清運量[公噸]": "1647",
+        "資源回收量[公噸]": "22449",
+        "廚餘回收再利用量[公噸]": "3999",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-06",
+      "year": 2004,
+      "month": 6,
+      "periodRaw": "93年 6月",
+      "metrics": {
+        "garbageTons": 49255,
+        "dailyGarbageTons": 1642,
+        "recyclingTons": 25518,
+        "foodWasteTons": 4213,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 6月",
+        "一般垃圾/全月清運量[公噸]": "49255",
+        "一般垃圾/每日清運量[公噸]": "1642",
+        "資源回收量[公噸]": "25518",
+        "廚餘回收再利用量[公噸]": "4213",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-07",
+      "year": 2004,
+      "month": 7,
+      "periodRaw": "93年 7月",
+      "metrics": {
+        "garbageTons": 48934,
+        "dailyGarbageTons": 1579,
+        "recyclingTons": 23986,
+        "foodWasteTons": 4050,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 7月",
+        "一般垃圾/全月清運量[公噸]": "48934",
+        "一般垃圾/每日清運量[公噸]": "1579",
+        "資源回收量[公噸]": "23986",
+        "廚餘回收再利用量[公噸]": "4050",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-08",
+      "year": 2004,
+      "month": 8,
+      "periodRaw": "93年 8月",
+      "metrics": {
+        "garbageTons": 51251,
+        "dailyGarbageTons": 1653,
+        "recyclingTons": 23220,
+        "foodWasteTons": 3380,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 8月",
+        "一般垃圾/全月清運量[公噸]": "51251",
+        "一般垃圾/每日清運量[公噸]": "1653",
+        "資源回收量[公噸]": "23220",
+        "廚餘回收再利用量[公噸]": "3380",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-09",
+      "year": 2004,
+      "month": 9,
+      "periodRaw": "93年 9月",
+      "metrics": {
+        "garbageTons": 50068,
+        "dailyGarbageTons": 1669,
+        "recyclingTons": 25127,
+        "foodWasteTons": 3255,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 9月",
+        "一般垃圾/全月清運量[公噸]": "50068",
+        "一般垃圾/每日清運量[公噸]": "1669",
+        "資源回收量[公噸]": "25127",
+        "廚餘回收再利用量[公噸]": "3255",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-10",
+      "year": 2004,
+      "month": 10,
+      "periodRaw": "93年 10月",
+      "metrics": {
+        "garbageTons": 46583,
+        "dailyGarbageTons": 1503,
+        "recyclingTons": 22247,
+        "foodWasteTons": 3162,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 10月",
+        "一般垃圾/全月清運量[公噸]": "46583",
+        "一般垃圾/每日清運量[公噸]": "1503",
+        "資源回收量[公噸]": "22247",
+        "廚餘回收再利用量[公噸]": "3162",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-11",
+      "year": 2004,
+      "month": 11,
+      "periodRaw": "93年 11月",
+      "metrics": {
+        "garbageTons": 48658,
+        "dailyGarbageTons": 1622,
+        "recyclingTons": 23069,
+        "foodWasteTons": 3629,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 11月",
+        "一般垃圾/全月清運量[公噸]": "48658",
+        "一般垃圾/每日清運量[公噸]": "1622",
+        "資源回收量[公噸]": "23069",
+        "廚餘回收再利用量[公噸]": "3629",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2004-12",
+      "year": 2004,
+      "month": 12,
+      "periodRaw": "93年 12月",
+      "metrics": {
+        "garbageTons": 47939,
+        "dailyGarbageTons": 1546,
+        "recyclingTons": 22454,
+        "foodWasteTons": 3905,
+        "bulkyWasteTons": 0
+      },
+      "sourceFields": {
+        "統計期": "93年 12月",
+        "一般垃圾/全月清運量[公噸]": "47939",
+        "一般垃圾/每日清運量[公噸]": "1546",
+        "資源回收量[公噸]": "22454",
+        "廚餘回收再利用量[公噸]": "3905",
+        "巨大垃圾回收再利用量[公噸]": "0"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-01",
+      "year": 2005,
+      "month": 1,
+      "periodRaw": "94年 1月",
+      "metrics": {
+        "garbageTons": 54121,
+        "dailyGarbageTons": 1746,
+        "recyclingTons": 26219,
+        "foodWasteTons": 5707,
+        "bulkyWasteTons": 1059
+      },
+      "sourceFields": {
+        "統計期": "94年 1月",
+        "一般垃圾/全月清運量[公噸]": "54121",
+        "一般垃圾/每日清運量[公噸]": "1746",
+        "資源回收量[公噸]": "26219",
+        "廚餘回收再利用量[公噸]": "5707",
+        "巨大垃圾回收再利用量[公噸]": "1059"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-02",
+      "year": 2005,
+      "month": 2,
+      "periodRaw": "94年 2月",
+      "metrics": {
+        "garbageTons": 46314,
+        "dailyGarbageTons": 1654,
+        "recyclingTons": 23574,
+        "foodWasteTons": 4886,
+        "bulkyWasteTons": 447
+      },
+      "sourceFields": {
+        "統計期": "94年 2月",
+        "一般垃圾/全月清運量[公噸]": "46314",
+        "一般垃圾/每日清運量[公噸]": "1654",
+        "資源回收量[公噸]": "23574",
+        "廚餘回收再利用量[公噸]": "4886",
+        "巨大垃圾回收再利用量[公噸]": "447"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-03",
+      "year": 2005,
+      "month": 3,
+      "periodRaw": "94年 3月",
+      "metrics": {
+        "garbageTons": 48265,
+        "dailyGarbageTons": 1557,
+        "recyclingTons": 28601,
+        "foodWasteTons": 5577,
+        "bulkyWasteTons": 331
+      },
+      "sourceFields": {
+        "統計期": "94年 3月",
+        "一般垃圾/全月清運量[公噸]": "48265",
+        "一般垃圾/每日清運量[公噸]": "1557",
+        "資源回收量[公噸]": "28601",
+        "廚餘回收再利用量[公噸]": "5577",
+        "巨大垃圾回收再利用量[公噸]": "331"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-04",
+      "year": 2005,
+      "month": 4,
+      "periodRaw": "94年 4月",
+      "metrics": {
+        "garbageTons": 44528,
+        "dailyGarbageTons": 1484,
+        "recyclingTons": 28437,
+        "foodWasteTons": 7173,
+        "bulkyWasteTons": 397
+      },
+      "sourceFields": {
+        "統計期": "94年 4月",
+        "一般垃圾/全月清運量[公噸]": "44528",
+        "一般垃圾/每日清運量[公噸]": "1484",
+        "資源回收量[公噸]": "28437",
+        "廚餘回收再利用量[公噸]": "7173",
+        "巨大垃圾回收再利用量[公噸]": "397"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-05",
+      "year": 2005,
+      "month": 5,
+      "periodRaw": "94年 5月",
+      "metrics": {
+        "garbageTons": 47277,
+        "dailyGarbageTons": 1525,
+        "recyclingTons": 27503,
+        "foodWasteTons": 7383,
+        "bulkyWasteTons": 375
+      },
+      "sourceFields": {
+        "統計期": "94年 5月",
+        "一般垃圾/全月清運量[公噸]": "47277",
+        "一般垃圾/每日清運量[公噸]": "1525",
+        "資源回收量[公噸]": "27503",
+        "廚餘回收再利用量[公噸]": "7383",
+        "巨大垃圾回收再利用量[公噸]": "375"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-06",
+      "year": 2005,
+      "month": 6,
+      "periodRaw": "94年 6月",
+      "metrics": {
+        "garbageTons": 47242,
+        "dailyGarbageTons": 1575,
+        "recyclingTons": 28057,
+        "foodWasteTons": 6471,
+        "bulkyWasteTons": 292
+      },
+      "sourceFields": {
+        "統計期": "94年 6月",
+        "一般垃圾/全月清運量[公噸]": "47242",
+        "一般垃圾/每日清運量[公噸]": "1575",
+        "資源回收量[公噸]": "28057",
+        "廚餘回收再利用量[公噸]": "6471",
+        "巨大垃圾回收再利用量[公噸]": "292"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-07",
+      "year": 2005,
+      "month": 7,
+      "periodRaw": "94年 7月",
+      "metrics": {
+        "garbageTons": 48026,
+        "dailyGarbageTons": 1549,
+        "recyclingTons": 27668,
+        "foodWasteTons": 6042,
+        "bulkyWasteTons": 422
+      },
+      "sourceFields": {
+        "統計期": "94年 7月",
+        "一般垃圾/全月清運量[公噸]": "48026",
+        "一般垃圾/每日清運量[公噸]": "1549",
+        "資源回收量[公噸]": "27668",
+        "廚餘回收再利用量[公噸]": "6042",
+        "巨大垃圾回收再利用量[公噸]": "422"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-08",
+      "year": 2005,
+      "month": 8,
+      "periodRaw": "94年 8月",
+      "metrics": {
+        "garbageTons": 46729,
+        "dailyGarbageTons": 1507,
+        "recyclingTons": 27658,
+        "foodWasteTons": 5292,
+        "bulkyWasteTons": 472
+      },
+      "sourceFields": {
+        "統計期": "94年 8月",
+        "一般垃圾/全月清運量[公噸]": "46729",
+        "一般垃圾/每日清運量[公噸]": "1507",
+        "資源回收量[公噸]": "27658",
+        "廚餘回收再利用量[公噸]": "5292",
+        "巨大垃圾回收再利用量[公噸]": "472"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-09",
+      "year": 2005,
+      "month": 9,
+      "periodRaw": "94年 9月",
+      "metrics": {
+        "garbageTons": 46724,
+        "dailyGarbageTons": 1557,
+        "recyclingTons": 27534,
+        "foodWasteTons": 5242,
+        "bulkyWasteTons": 690
+      },
+      "sourceFields": {
+        "統計期": "94年 9月",
+        "一般垃圾/全月清運量[公噸]": "46724",
+        "一般垃圾/每日清運量[公噸]": "1557",
+        "資源回收量[公噸]": "27534",
+        "廚餘回收再利用量[公噸]": "5242",
+        "巨大垃圾回收再利用量[公噸]": "690"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-10",
+      "year": 2005,
+      "month": 10,
+      "periodRaw": "94年 10月",
+      "metrics": {
+        "garbageTons": 43537,
+        "dailyGarbageTons": 1404,
+        "recyclingTons": 27448,
+        "foodWasteTons": 5606,
+        "bulkyWasteTons": 551
+      },
+      "sourceFields": {
+        "統計期": "94年 10月",
+        "一般垃圾/全月清運量[公噸]": "43537",
+        "一般垃圾/每日清運量[公噸]": "1404",
+        "資源回收量[公噸]": "27448",
+        "廚餘回收再利用量[公噸]": "5606",
+        "巨大垃圾回收再利用量[公噸]": "551"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-11",
+      "year": 2005,
+      "month": 11,
+      "periodRaw": "94年 11月",
+      "metrics": {
+        "garbageTons": 42119,
+        "dailyGarbageTons": 1404,
+        "recyclingTons": 27385,
+        "foodWasteTons": 5013,
+        "bulkyWasteTons": 448
+      },
+      "sourceFields": {
+        "統計期": "94年 11月",
+        "一般垃圾/全月清運量[公噸]": "42119",
+        "一般垃圾/每日清運量[公噸]": "1404",
+        "資源回收量[公噸]": "27385",
+        "廚餘回收再利用量[公噸]": "5013",
+        "巨大垃圾回收再利用量[公噸]": "448"
+      }
+    },
+    {
+      "id": "monthly-waste-2005-12",
+      "year": 2005,
+      "month": 12,
+      "periodRaw": "94年 12月",
+      "metrics": {
+        "garbageTons": 44888,
+        "dailyGarbageTons": 1448,
+        "recyclingTons": 27354,
+        "foodWasteTons": 5204,
+        "bulkyWasteTons": 335
+      },
+      "sourceFields": {
+        "統計期": "94年 12月",
+        "一般垃圾/全月清運量[公噸]": "44888",
+        "一般垃圾/每日清運量[公噸]": "1448",
+        "資源回收量[公噸]": "27354",
+        "廚餘回收再利用量[公噸]": "5204",
+        "巨大垃圾回收再利用量[公噸]": "335"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-01",
+      "year": 2006,
+      "month": 1,
+      "periodRaw": "95年 1月",
+      "metrics": {
+        "garbageTons": 55019,
+        "dailyGarbageTons": 1775,
+        "recyclingTons": 28797,
+        "foodWasteTons": 4419,
+        "bulkyWasteTons": 1126
+      },
+      "sourceFields": {
+        "統計期": "95年 1月",
+        "一般垃圾/全月清運量[公噸]": "55019",
+        "一般垃圾/每日清運量[公噸]": "1775",
+        "資源回收量[公噸]": "28797",
+        "廚餘回收再利用量[公噸]": "4419",
+        "巨大垃圾回收再利用量[公噸]": "1126"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-02",
+      "year": 2006,
+      "month": 2,
+      "periodRaw": "95年 2月",
+      "metrics": {
+        "garbageTons": 40690,
+        "dailyGarbageTons": 1453,
+        "recyclingTons": 23718,
+        "foodWasteTons": 5251,
+        "bulkyWasteTons": 260
+      },
+      "sourceFields": {
+        "統計期": "95年 2月",
+        "一般垃圾/全月清運量[公噸]": "40690",
+        "一般垃圾/每日清運量[公噸]": "1453",
+        "資源回收量[公噸]": "23718",
+        "廚餘回收再利用量[公噸]": "5251",
+        "巨大垃圾回收再利用量[公噸]": "260"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-03",
+      "year": 2006,
+      "month": 3,
+      "periodRaw": "95年 3月",
+      "metrics": {
+        "garbageTons": 44184,
+        "dailyGarbageTons": 1425,
+        "recyclingTons": 26303,
+        "foodWasteTons": 5794,
+        "bulkyWasteTons": 730
+      },
+      "sourceFields": {
+        "統計期": "95年 3月",
+        "一般垃圾/全月清運量[公噸]": "44184",
+        "一般垃圾/每日清運量[公噸]": "1425",
+        "資源回收量[公噸]": "26303",
+        "廚餘回收再利用量[公噸]": "5794",
+        "巨大垃圾回收再利用量[公噸]": "730"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-04",
+      "year": 2006,
+      "month": 4,
+      "periodRaw": "95年 4月",
+      "metrics": {
+        "garbageTons": 40454,
+        "dailyGarbageTons": 1348,
+        "recyclingTons": 25487,
+        "foodWasteTons": 6288,
+        "bulkyWasteTons": 440
+      },
+      "sourceFields": {
+        "統計期": "95年 4月",
+        "一般垃圾/全月清運量[公噸]": "40454",
+        "一般垃圾/每日清運量[公噸]": "1348",
+        "資源回收量[公噸]": "25487",
+        "廚餘回收再利用量[公噸]": "6288",
+        "巨大垃圾回收再利用量[公噸]": "440"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-05",
+      "year": 2006,
+      "month": 5,
+      "periodRaw": "95年 5月",
+      "metrics": {
+        "garbageTons": 45215,
+        "dailyGarbageTons": 1459,
+        "recyclingTons": 29616,
+        "foodWasteTons": 6452,
+        "bulkyWasteTons": 1102
+      },
+      "sourceFields": {
+        "統計期": "95年 5月",
+        "一般垃圾/全月清運量[公噸]": "45215",
+        "一般垃圾/每日清運量[公噸]": "1459",
+        "資源回收量[公噸]": "29616",
+        "廚餘回收再利用量[公噸]": "6452",
+        "巨大垃圾回收再利用量[公噸]": "1102"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-06",
+      "year": 2006,
+      "month": 6,
+      "periodRaw": "95年 6月",
+      "metrics": {
+        "garbageTons": 43570,
+        "dailyGarbageTons": 1452,
+        "recyclingTons": 30456,
+        "foodWasteTons": 6233,
+        "bulkyWasteTons": 1481
+      },
+      "sourceFields": {
+        "統計期": "95年 6月",
+        "一般垃圾/全月清運量[公噸]": "43570",
+        "一般垃圾/每日清運量[公噸]": "1452",
+        "資源回收量[公噸]": "30456",
+        "廚餘回收再利用量[公噸]": "6233",
+        "巨大垃圾回收再利用量[公噸]": "1481"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-07",
+      "year": 2006,
+      "month": 7,
+      "periodRaw": "95年 7月",
+      "metrics": {
+        "garbageTons": 45826,
+        "dailyGarbageTons": 1478,
+        "recyclingTons": 32531,
+        "foodWasteTons": 6167,
+        "bulkyWasteTons": 235
+      },
+      "sourceFields": {
+        "統計期": "95年 7月",
+        "一般垃圾/全月清運量[公噸]": "45826",
+        "一般垃圾/每日清運量[公噸]": "1478",
+        "資源回收量[公噸]": "32531",
+        "廚餘回收再利用量[公噸]": "6167",
+        "巨大垃圾回收再利用量[公噸]": "235"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-08",
+      "year": 2006,
+      "month": 8,
+      "periodRaw": "95年 8月",
+      "metrics": {
+        "garbageTons": 45448,
+        "dailyGarbageTons": 1466,
+        "recyclingTons": 31245,
+        "foodWasteTons": 6149,
+        "bulkyWasteTons": 506
+      },
+      "sourceFields": {
+        "統計期": "95年 8月",
+        "一般垃圾/全月清運量[公噸]": "45448",
+        "一般垃圾/每日清運量[公噸]": "1466",
+        "資源回收量[公噸]": "31245",
+        "廚餘回收再利用量[公噸]": "6149",
+        "巨大垃圾回收再利用量[公噸]": "506"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-09",
+      "year": 2006,
+      "month": 9,
+      "periodRaw": "95年 9月",
+      "metrics": {
+        "garbageTons": 42143,
+        "dailyGarbageTons": 1405,
+        "recyclingTons": 28215,
+        "foodWasteTons": 6526,
+        "bulkyWasteTons": 822
+      },
+      "sourceFields": {
+        "統計期": "95年 9月",
+        "一般垃圾/全月清運量[公噸]": "42143",
+        "一般垃圾/每日清運量[公噸]": "1405",
+        "資源回收量[公噸]": "28215",
+        "廚餘回收再利用量[公噸]": "6526",
+        "巨大垃圾回收再利用量[公噸]": "822"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-10",
+      "year": 2006,
+      "month": 10,
+      "periodRaw": "95年 10月",
+      "metrics": {
+        "garbageTons": 42930,
+        "dailyGarbageTons": 1385,
+        "recyclingTons": 28702,
+        "foodWasteTons": 7212,
+        "bulkyWasteTons": 1081
+      },
+      "sourceFields": {
+        "統計期": "95年 10月",
+        "一般垃圾/全月清運量[公噸]": "42930",
+        "一般垃圾/每日清運量[公噸]": "1385",
+        "資源回收量[公噸]": "28702",
+        "廚餘回收再利用量[公噸]": "7212",
+        "巨大垃圾回收再利用量[公噸]": "1081"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-11",
+      "year": 2006,
+      "month": 11,
+      "periodRaw": "95年 11月",
+      "metrics": {
+        "garbageTons": 42213,
+        "dailyGarbageTons": 1407,
+        "recyclingTons": 28232,
+        "foodWasteTons": 7218,
+        "bulkyWasteTons": 1432
+      },
+      "sourceFields": {
+        "統計期": "95年 11月",
+        "一般垃圾/全月清運量[公噸]": "42213",
+        "一般垃圾/每日清運量[公噸]": "1407",
+        "資源回收量[公噸]": "28232",
+        "廚餘回收再利用量[公噸]": "7218",
+        "巨大垃圾回收再利用量[公噸]": "1432"
+      }
+    },
+    {
+      "id": "monthly-waste-2006-12",
+      "year": 2006,
+      "month": 12,
+      "periodRaw": "95年 12月",
+      "metrics": {
+        "garbageTons": 43040,
+        "dailyGarbageTons": 1388,
+        "recyclingTons": 28786,
+        "foodWasteTons": 6880,
+        "bulkyWasteTons": 1099
+      },
+      "sourceFields": {
+        "統計期": "95年 12月",
+        "一般垃圾/全月清運量[公噸]": "43040",
+        "一般垃圾/每日清運量[公噸]": "1388",
+        "資源回收量[公噸]": "28786",
+        "廚餘回收再利用量[公噸]": "6880",
+        "巨大垃圾回收再利用量[公噸]": "1099"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-01",
+      "year": 2007,
+      "month": 1,
+      "periodRaw": "96年 1月",
+      "metrics": {
+        "garbageTons": 47030,
+        "dailyGarbageTons": 1517,
+        "recyclingTons": 30958,
+        "foodWasteTons": 6503,
+        "bulkyWasteTons": 1272
+      },
+      "sourceFields": {
+        "統計期": "96年 1月",
+        "一般垃圾/全月清運量[公噸]": "47030",
+        "一般垃圾/每日清運量[公噸]": "1517",
+        "資源回收量[公噸]": "30958",
+        "廚餘回收再利用量[公噸]": "6503",
+        "巨大垃圾回收再利用量[公噸]": "1272"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-02",
+      "year": 2007,
+      "month": 2,
+      "periodRaw": "96年 2月",
+      "metrics": {
+        "garbageTons": 46946,
+        "dailyGarbageTons": 1677,
+        "recyclingTons": 28490,
+        "foodWasteTons": 6395,
+        "bulkyWasteTons": 941
+      },
+      "sourceFields": {
+        "統計期": "96年 2月",
+        "一般垃圾/全月清運量[公噸]": "46946",
+        "一般垃圾/每日清運量[公噸]": "1677",
+        "資源回收量[公噸]": "28490",
+        "廚餘回收再利用量[公噸]": "6395",
+        "巨大垃圾回收再利用量[公噸]": "941"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-03",
+      "year": 2007,
+      "month": 3,
+      "periodRaw": "96年 3月",
+      "metrics": {
+        "garbageTons": 46770,
+        "dailyGarbageTons": 1509,
+        "recyclingTons": 28486,
+        "foodWasteTons": 7248,
+        "bulkyWasteTons": 641
+      },
+      "sourceFields": {
+        "統計期": "96年 3月",
+        "一般垃圾/全月清運量[公噸]": "46770",
+        "一般垃圾/每日清運量[公噸]": "1509",
+        "資源回收量[公噸]": "28486",
+        "廚餘回收再利用量[公噸]": "7248",
+        "巨大垃圾回收再利用量[公噸]": "641"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-04",
+      "year": 2007,
+      "month": 4,
+      "periodRaw": "96年 4月",
+      "metrics": {
+        "garbageTons": 42052,
+        "dailyGarbageTons": 1402,
+        "recyclingTons": 28417,
+        "foodWasteTons": 5856,
+        "bulkyWasteTons": 715
+      },
+      "sourceFields": {
+        "統計期": "96年 4月",
+        "一般垃圾/全月清運量[公噸]": "42052",
+        "一般垃圾/每日清運量[公噸]": "1402",
+        "資源回收量[公噸]": "28417",
+        "廚餘回收再利用量[公噸]": "5856",
+        "巨大垃圾回收再利用量[公噸]": "715"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-05",
+      "year": 2007,
+      "month": 5,
+      "periodRaw": "96年 5月",
+      "metrics": {
+        "garbageTons": 44013,
+        "dailyGarbageTons": 1420,
+        "recyclingTons": 29266,
+        "foodWasteTons": 6886,
+        "bulkyWasteTons": 840
+      },
+      "sourceFields": {
+        "統計期": "96年 5月",
+        "一般垃圾/全月清運量[公噸]": "44013",
+        "一般垃圾/每日清運量[公噸]": "1420",
+        "資源回收量[公噸]": "29266",
+        "廚餘回收再利用量[公噸]": "6886",
+        "巨大垃圾回收再利用量[公噸]": "840"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-06",
+      "year": 2007,
+      "month": 6,
+      "periodRaw": "96年 6月",
+      "metrics": {
+        "garbageTons": 42616,
+        "dailyGarbageTons": 1421,
+        "recyclingTons": 33960,
+        "foodWasteTons": 7181,
+        "bulkyWasteTons": 809
+      },
+      "sourceFields": {
+        "統計期": "96年 6月",
+        "一般垃圾/全月清運量[公噸]": "42616",
+        "一般垃圾/每日清運量[公噸]": "1421",
+        "資源回收量[公噸]": "33960",
+        "廚餘回收再利用量[公噸]": "7181",
+        "巨大垃圾回收再利用量[公噸]": "809"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-07",
+      "year": 2007,
+      "month": 7,
+      "periodRaw": "96年 7月",
+      "metrics": {
+        "garbageTons": 42333,
+        "dailyGarbageTons": 1366,
+        "recyclingTons": 34818,
+        "foodWasteTons": 6829,
+        "bulkyWasteTons": 976
+      },
+      "sourceFields": {
+        "統計期": "96年 7月",
+        "一般垃圾/全月清運量[公噸]": "42333",
+        "一般垃圾/每日清運量[公噸]": "1366",
+        "資源回收量[公噸]": "34818",
+        "廚餘回收再利用量[公噸]": "6829",
+        "巨大垃圾回收再利用量[公噸]": "976"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-08",
+      "year": 2007,
+      "month": 8,
+      "periodRaw": "96年 8月",
+      "metrics": {
+        "garbageTons": 44002,
+        "dailyGarbageTons": 1419,
+        "recyclingTons": 35811,
+        "foodWasteTons": 7034,
+        "bulkyWasteTons": 934
+      },
+      "sourceFields": {
+        "統計期": "96年 8月",
+        "一般垃圾/全月清運量[公噸]": "44002",
+        "一般垃圾/每日清運量[公噸]": "1419",
+        "資源回收量[公噸]": "35811",
+        "廚餘回收再利用量[公噸]": "7034",
+        "巨大垃圾回收再利用量[公噸]": "934"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-09",
+      "year": 2007,
+      "month": 9,
+      "periodRaw": "96年 9月",
+      "metrics": {
+        "garbageTons": 40328,
+        "dailyGarbageTons": 1344,
+        "recyclingTons": 33464,
+        "foodWasteTons": 6122,
+        "bulkyWasteTons": 687
+      },
+      "sourceFields": {
+        "統計期": "96年 9月",
+        "一般垃圾/全月清運量[公噸]": "40328",
+        "一般垃圾/每日清運量[公噸]": "1344",
+        "資源回收量[公噸]": "33464",
+        "廚餘回收再利用量[公噸]": "6122",
+        "巨大垃圾回收再利用量[公噸]": "687"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-10",
+      "year": 2007,
+      "month": 10,
+      "periodRaw": "96年 10月",
+      "metrics": {
+        "garbageTons": 47376,
+        "dailyGarbageTons": 1528,
+        "recyclingTons": 34753,
+        "foodWasteTons": 6077,
+        "bulkyWasteTons": 88
+      },
+      "sourceFields": {
+        "統計期": "96年 10月",
+        "一般垃圾/全月清運量[公噸]": "47376",
+        "一般垃圾/每日清運量[公噸]": "1528",
+        "資源回收量[公噸]": "34753",
+        "廚餘回收再利用量[公噸]": "6077",
+        "巨大垃圾回收再利用量[公噸]": "88"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-11",
+      "year": 2007,
+      "month": 11,
+      "periodRaw": "96年 11月",
+      "metrics": {
+        "garbageTons": 41187,
+        "dailyGarbageTons": 1373,
+        "recyclingTons": 34665,
+        "foodWasteTons": 5937,
+        "bulkyWasteTons": 84
+      },
+      "sourceFields": {
+        "統計期": "96年 11月",
+        "一般垃圾/全月清運量[公噸]": "41187",
+        "一般垃圾/每日清運量[公噸]": "1373",
+        "資源回收量[公噸]": "34665",
+        "廚餘回收再利用量[公噸]": "5937",
+        "巨大垃圾回收再利用量[公噸]": "84"
+      }
+    },
+    {
+      "id": "monthly-waste-2007-12",
+      "year": 2007,
+      "month": 12,
+      "periodRaw": "96年 12月",
+      "metrics": {
+        "garbageTons": 40903,
+        "dailyGarbageTons": 1319,
+        "recyclingTons": 35000,
+        "foodWasteTons": 6611,
+        "bulkyWasteTons": 105
+      },
+      "sourceFields": {
+        "統計期": "96年 12月",
+        "一般垃圾/全月清運量[公噸]": "40903",
+        "一般垃圾/每日清運量[公噸]": "1319",
+        "資源回收量[公噸]": "35000",
+        "廚餘回收再利用量[公噸]": "6611",
+        "巨大垃圾回收再利用量[公噸]": "105"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-01",
+      "year": 2008,
+      "month": 1,
+      "periodRaw": "97年 1月",
+      "metrics": {
+        "garbageTons": 41709,
+        "dailyGarbageTons": 1345,
+        "recyclingTons": 38948,
+        "foodWasteTons": 6084,
+        "bulkyWasteTons": 66
+      },
+      "sourceFields": {
+        "統計期": "97年 1月",
+        "一般垃圾/全月清運量[公噸]": "41709",
+        "一般垃圾/每日清運量[公噸]": "1345",
+        "資源回收量[公噸]": "38948",
+        "廚餘回收再利用量[公噸]": "6084",
+        "巨大垃圾回收再利用量[公噸]": "66"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-02",
+      "year": 2008,
+      "month": 2,
+      "periodRaw": "97年 2月",
+      "metrics": {
+        "garbageTons": 35575,
+        "dailyGarbageTons": 1227,
+        "recyclingTons": 33267,
+        "foodWasteTons": 5389,
+        "bulkyWasteTons": 62
+      },
+      "sourceFields": {
+        "統計期": "97年 2月",
+        "一般垃圾/全月清運量[公噸]": "35575",
+        "一般垃圾/每日清運量[公噸]": "1227",
+        "資源回收量[公噸]": "33267",
+        "廚餘回收再利用量[公噸]": "5389",
+        "巨大垃圾回收再利用量[公噸]": "62"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-03",
+      "year": 2008,
+      "month": 3,
+      "periodRaw": "97年 3月",
+      "metrics": {
+        "garbageTons": 32102,
+        "dailyGarbageTons": 1036,
+        "recyclingTons": 33208,
+        "foodWasteTons": 5739,
+        "bulkyWasteTons": 63
+      },
+      "sourceFields": {
+        "統計期": "97年 3月",
+        "一般垃圾/全月清運量[公噸]": "32102",
+        "一般垃圾/每日清運量[公噸]": "1036",
+        "資源回收量[公噸]": "33208",
+        "廚餘回收再利用量[公噸]": "5739",
+        "巨大垃圾回收再利用量[公噸]": "63"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-04",
+      "year": 2008,
+      "month": 4,
+      "periodRaw": "97年 4月",
+      "metrics": {
+        "garbageTons": 31478,
+        "dailyGarbageTons": 1049,
+        "recyclingTons": 31418,
+        "foodWasteTons": 6338,
+        "bulkyWasteTons": 76
+      },
+      "sourceFields": {
+        "統計期": "97年 4月",
+        "一般垃圾/全月清運量[公噸]": "31478",
+        "一般垃圾/每日清運量[公噸]": "1049",
+        "資源回收量[公噸]": "31418",
+        "廚餘回收再利用量[公噸]": "6338",
+        "巨大垃圾回收再利用量[公噸]": "76"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-05",
+      "year": 2008,
+      "month": 5,
+      "periodRaw": "97年 5月",
+      "metrics": {
+        "garbageTons": 33442,
+        "dailyGarbageTons": 1079,
+        "recyclingTons": 31768,
+        "foodWasteTons": 8192,
+        "bulkyWasteTons": 92
+      },
+      "sourceFields": {
+        "統計期": "97年 5月",
+        "一般垃圾/全月清運量[公噸]": "33442",
+        "一般垃圾/每日清運量[公噸]": "1079",
+        "資源回收量[公噸]": "31768",
+        "廚餘回收再利用量[公噸]": "8192",
+        "巨大垃圾回收再利用量[公噸]": "92"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-06",
+      "year": 2008,
+      "month": 6,
+      "periodRaw": "97年 6月",
+      "metrics": {
+        "garbageTons": 32390,
+        "dailyGarbageTons": 1080,
+        "recyclingTons": 30574,
+        "foodWasteTons": 7512,
+        "bulkyWasteTons": 55
+      },
+      "sourceFields": {
+        "統計期": "97年 6月",
+        "一般垃圾/全月清運量[公噸]": "32390",
+        "一般垃圾/每日清運量[公噸]": "1080",
+        "資源回收量[公噸]": "30574",
+        "廚餘回收再利用量[公噸]": "7512",
+        "巨大垃圾回收再利用量[公噸]": "55"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-07",
+      "year": 2008,
+      "month": 7,
+      "periodRaw": "97年 7月",
+      "metrics": {
+        "garbageTons": 33138,
+        "dailyGarbageTons": 1069,
+        "recyclingTons": 30659,
+        "foodWasteTons": 6893,
+        "bulkyWasteTons": 74
+      },
+      "sourceFields": {
+        "統計期": "97年 7月",
+        "一般垃圾/全月清運量[公噸]": "33138",
+        "一般垃圾/每日清運量[公噸]": "1069",
+        "資源回收量[公噸]": "30659",
+        "廚餘回收再利用量[公噸]": "6893",
+        "巨大垃圾回收再利用量[公噸]": "74"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-08",
+      "year": 2008,
+      "month": 8,
+      "periodRaw": "97年 8月",
+      "metrics": {
+        "garbageTons": 30968,
+        "dailyGarbageTons": 999,
+        "recyclingTons": 31542,
+        "foodWasteTons": 6354,
+        "bulkyWasteTons": 86
+      },
+      "sourceFields": {
+        "統計期": "97年 8月",
+        "一般垃圾/全月清運量[公噸]": "30968",
+        "一般垃圾/每日清運量[公噸]": "999",
+        "資源回收量[公噸]": "31542",
+        "廚餘回收再利用量[公噸]": "6354",
+        "巨大垃圾回收再利用量[公噸]": "86"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-09",
+      "year": 2008,
+      "month": 9,
+      "periodRaw": "97年 9月",
+      "metrics": {
+        "garbageTons": 35075,
+        "dailyGarbageTons": 1169,
+        "recyclingTons": 31463,
+        "foodWasteTons": 6580,
+        "bulkyWasteTons": 94
+      },
+      "sourceFields": {
+        "統計期": "97年 9月",
+        "一般垃圾/全月清運量[公噸]": "35075",
+        "一般垃圾/每日清運量[公噸]": "1169",
+        "資源回收量[公噸]": "31463",
+        "廚餘回收再利用量[公噸]": "6580",
+        "巨大垃圾回收再利用量[公噸]": "94"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-10",
+      "year": 2008,
+      "month": 10,
+      "periodRaw": "97年 10月",
+      "metrics": {
+        "garbageTons": 33093,
+        "dailyGarbageTons": 1068,
+        "recyclingTons": 34016,
+        "foodWasteTons": 6380,
+        "bulkyWasteTons": 180
+      },
+      "sourceFields": {
+        "統計期": "97年 10月",
+        "一般垃圾/全月清運量[公噸]": "33093",
+        "一般垃圾/每日清運量[公噸]": "1068",
+        "資源回收量[公噸]": "34016",
+        "廚餘回收再利用量[公噸]": "6380",
+        "巨大垃圾回收再利用量[公噸]": "180"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-11",
+      "year": 2008,
+      "month": 11,
+      "periodRaw": "97年 11月",
+      "metrics": {
+        "garbageTons": 30029,
+        "dailyGarbageTons": 1001,
+        "recyclingTons": 30694,
+        "foodWasteTons": 5726,
+        "bulkyWasteTons": 28
+      },
+      "sourceFields": {
+        "統計期": "97年 11月",
+        "一般垃圾/全月清運量[公噸]": "30029",
+        "一般垃圾/每日清運量[公噸]": "1001",
+        "資源回收量[公噸]": "30694",
+        "廚餘回收再利用量[公噸]": "5726",
+        "巨大垃圾回收再利用量[公噸]": "28"
+      }
+    },
+    {
+      "id": "monthly-waste-2008-12",
+      "year": 2008,
+      "month": 12,
+      "periodRaw": "97年 12月",
+      "metrics": {
+        "garbageTons": 32381,
+        "dailyGarbageTons": 1045,
+        "recyclingTons": 29758,
+        "foodWasteTons": 6329,
+        "bulkyWasteTons": 50
+      },
+      "sourceFields": {
+        "統計期": "97年 12月",
+        "一般垃圾/全月清運量[公噸]": "32381",
+        "一般垃圾/每日清運量[公噸]": "1045",
+        "資源回收量[公噸]": "29758",
+        "廚餘回收再利用量[公噸]": "6329",
+        "巨大垃圾回收再利用量[公噸]": "50"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-01",
+      "year": 2009,
+      "month": 1,
+      "periodRaw": "98年 1月",
+      "metrics": {
+        "garbageTons": 41376,
+        "dailyGarbageTons": 1335,
+        "recyclingTons": 36071,
+        "foodWasteTons": 6352,
+        "bulkyWasteTons": 89
+      },
+      "sourceFields": {
+        "統計期": "98年 1月",
+        "一般垃圾/全月清運量[公噸]": "41376",
+        "一般垃圾/每日清運量[公噸]": "1335",
+        "資源回收量[公噸]": "36071",
+        "廚餘回收再利用量[公噸]": "6352",
+        "巨大垃圾回收再利用量[公噸]": "89"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-02",
+      "year": 2009,
+      "month": 2,
+      "periodRaw": "98年 2月",
+      "metrics": {
+        "garbageTons": 29837,
+        "dailyGarbageTons": 1066,
+        "recyclingTons": 26998,
+        "foodWasteTons": 6577,
+        "bulkyWasteTons": 101
+      },
+      "sourceFields": {
+        "統計期": "98年 2月",
+        "一般垃圾/全月清運量[公噸]": "29837",
+        "一般垃圾/每日清運量[公噸]": "1066",
+        "資源回收量[公噸]": "26998",
+        "廚餘回收再利用量[公噸]": "6577",
+        "巨大垃圾回收再利用量[公噸]": "101"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-03",
+      "year": 2009,
+      "month": 3,
+      "periodRaw": "98年 3月",
+      "metrics": {
+        "garbageTons": 31104,
+        "dailyGarbageTons": 1003,
+        "recyclingTons": 25594,
+        "foodWasteTons": 6585,
+        "bulkyWasteTons": 201
+      },
+      "sourceFields": {
+        "統計期": "98年 3月",
+        "一般垃圾/全月清運量[公噸]": "31104",
+        "一般垃圾/每日清運量[公噸]": "1003",
+        "資源回收量[公噸]": "25594",
+        "廚餘回收再利用量[公噸]": "6585",
+        "巨大垃圾回收再利用量[公噸]": "201"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-04",
+      "year": 2009,
+      "month": 4,
+      "periodRaw": "98年 4月",
+      "metrics": {
+        "garbageTons": 29925,
+        "dailyGarbageTons": 998,
+        "recyclingTons": 29855,
+        "foodWasteTons": 6825,
+        "bulkyWasteTons": 102
+      },
+      "sourceFields": {
+        "統計期": "98年 4月",
+        "一般垃圾/全月清運量[公噸]": "29925",
+        "一般垃圾/每日清運量[公噸]": "998",
+        "資源回收量[公噸]": "29855",
+        "廚餘回收再利用量[公噸]": "6825",
+        "巨大垃圾回收再利用量[公噸]": "102"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-05",
+      "year": 2009,
+      "month": 5,
+      "periodRaw": "98年 5月",
+      "metrics": {
+        "garbageTons": 31561,
+        "dailyGarbageTons": 1018,
+        "recyclingTons": 30360,
+        "foodWasteTons": 7203,
+        "bulkyWasteTons": 127
+      },
+      "sourceFields": {
+        "統計期": "98年 5月",
+        "一般垃圾/全月清運量[公噸]": "31561",
+        "一般垃圾/每日清運量[公噸]": "1018",
+        "資源回收量[公噸]": "30360",
+        "廚餘回收再利用量[公噸]": "7203",
+        "巨大垃圾回收再利用量[公噸]": "127"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-06",
+      "year": 2009,
+      "month": 6,
+      "periodRaw": "98年 6月",
+      "metrics": {
+        "garbageTons": 33380,
+        "dailyGarbageTons": 1113,
+        "recyclingTons": 30590,
+        "foodWasteTons": 7726,
+        "bulkyWasteTons": 98
+      },
+      "sourceFields": {
+        "統計期": "98年 6月",
+        "一般垃圾/全月清運量[公噸]": "33380",
+        "一般垃圾/每日清運量[公噸]": "1113",
+        "資源回收量[公噸]": "30590",
+        "廚餘回收再利用量[公噸]": "7726",
+        "巨大垃圾回收再利用量[公噸]": "98"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-07",
+      "year": 2009,
+      "month": 7,
+      "periodRaw": "98年 7月",
+      "metrics": {
+        "garbageTons": 33192,
+        "dailyGarbageTons": 1071,
+        "recyclingTons": 31025,
+        "foodWasteTons": 7339,
+        "bulkyWasteTons": 79
+      },
+      "sourceFields": {
+        "統計期": "98年 7月",
+        "一般垃圾/全月清運量[公噸]": "33192",
+        "一般垃圾/每日清運量[公噸]": "1071",
+        "資源回收量[公噸]": "31025",
+        "廚餘回收再利用量[公噸]": "7339",
+        "巨大垃圾回收再利用量[公噸]": "79"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-08",
+      "year": 2009,
+      "month": 8,
+      "periodRaw": "98年 8月",
+      "metrics": {
+        "garbageTons": 32862,
+        "dailyGarbageTons": 1060,
+        "recyclingTons": 30677,
+        "foodWasteTons": 6287,
+        "bulkyWasteTons": 74
+      },
+      "sourceFields": {
+        "統計期": "98年 8月",
+        "一般垃圾/全月清運量[公噸]": "32862",
+        "一般垃圾/每日清運量[公噸]": "1060",
+        "資源回收量[公噸]": "30677",
+        "廚餘回收再利用量[公噸]": "6287",
+        "巨大垃圾回收再利用量[公噸]": "74"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-09",
+      "year": 2009,
+      "month": 9,
+      "periodRaw": "98年 9月",
+      "metrics": {
+        "garbageTons": 30112,
+        "dailyGarbageTons": 1004,
+        "recyclingTons": 31757,
+        "foodWasteTons": 5984,
+        "bulkyWasteTons": 55
+      },
+      "sourceFields": {
+        "統計期": "98年 9月",
+        "一般垃圾/全月清運量[公噸]": "30112",
+        "一般垃圾/每日清運量[公噸]": "1004",
+        "資源回收量[公噸]": "31757",
+        "廚餘回收再利用量[公噸]": "5984",
+        "巨大垃圾回收再利用量[公噸]": "55"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-10",
+      "year": 2009,
+      "month": 10,
+      "periodRaw": "98年 10月",
+      "metrics": {
+        "garbageTons": 33084,
+        "dailyGarbageTons": 1067,
+        "recyclingTons": 32845,
+        "foodWasteTons": 6995,
+        "bulkyWasteTons": 124
+      },
+      "sourceFields": {
+        "統計期": "98年 10月",
+        "一般垃圾/全月清運量[公噸]": "33084",
+        "一般垃圾/每日清運量[公噸]": "1067",
+        "資源回收量[公噸]": "32845",
+        "廚餘回收再利用量[公噸]": "6995",
+        "巨大垃圾回收再利用量[公噸]": "124"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-11",
+      "year": 2009,
+      "month": 11,
+      "periodRaw": "98年 11月",
+      "metrics": {
+        "garbageTons": 30835,
+        "dailyGarbageTons": 1028,
+        "recyclingTons": 32771,
+        "foodWasteTons": 6744,
+        "bulkyWasteTons": 98
+      },
+      "sourceFields": {
+        "統計期": "98年 11月",
+        "一般垃圾/全月清運量[公噸]": "30835",
+        "一般垃圾/每日清運量[公噸]": "1028",
+        "資源回收量[公噸]": "32771",
+        "廚餘回收再利用量[公噸]": "6744",
+        "巨大垃圾回收再利用量[公噸]": "98"
+      }
+    },
+    {
+      "id": "monthly-waste-2009-12",
+      "year": 2009,
+      "month": 12,
+      "periodRaw": "98年 12月",
+      "metrics": {
+        "garbageTons": 31324,
+        "dailyGarbageTons": 1010,
+        "recyclingTons": 32667,
+        "foodWasteTons": 6694,
+        "bulkyWasteTons": 114
+      },
+      "sourceFields": {
+        "統計期": "98年 12月",
+        "一般垃圾/全月清運量[公噸]": "31324",
+        "一般垃圾/每日清運量[公噸]": "1010",
+        "資源回收量[公噸]": "32667",
+        "廚餘回收再利用量[公噸]": "6694",
+        "巨大垃圾回收再利用量[公噸]": "114"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-01",
+      "year": 2010,
+      "month": 1,
+      "periodRaw": "99年 1月",
+      "metrics": {
+        "garbageTons": 34744,
+        "dailyGarbageTons": 1121,
+        "recyclingTons": 37202,
+        "foodWasteTons": 6451,
+        "bulkyWasteTons": 122
+      },
+      "sourceFields": {
+        "統計期": "99年 1月",
+        "一般垃圾/全月清運量[公噸]": "34744",
+        "一般垃圾/每日清運量[公噸]": "1121",
+        "資源回收量[公噸]": "37202",
+        "廚餘回收再利用量[公噸]": "6451",
+        "巨大垃圾回收再利用量[公噸]": "122"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-02",
+      "year": 2010,
+      "month": 2,
+      "periodRaw": "99年 2月",
+      "metrics": {
+        "garbageTons": 35067,
+        "dailyGarbageTons": 1252,
+        "recyclingTons": 34898,
+        "foodWasteTons": 5985,
+        "bulkyWasteTons": 82
+      },
+      "sourceFields": {
+        "統計期": "99年 2月",
+        "一般垃圾/全月清運量[公噸]": "35067",
+        "一般垃圾/每日清運量[公噸]": "1252",
+        "資源回收量[公噸]": "34898",
+        "廚餘回收再利用量[公噸]": "5985",
+        "巨大垃圾回收再利用量[公噸]": "82"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-03",
+      "year": 2010,
+      "month": 3,
+      "periodRaw": "99年 3月",
+      "metrics": {
+        "garbageTons": 31649,
+        "dailyGarbageTons": 1021,
+        "recyclingTons": 35436,
+        "foodWasteTons": 6736,
+        "bulkyWasteTons": 103
+      },
+      "sourceFields": {
+        "統計期": "99年 3月",
+        "一般垃圾/全月清運量[公噸]": "31649",
+        "一般垃圾/每日清運量[公噸]": "1021",
+        "資源回收量[公噸]": "35436",
+        "廚餘回收再利用量[公噸]": "6736",
+        "巨大垃圾回收再利用量[公噸]": "103"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-04",
+      "year": 2010,
+      "month": 4,
+      "periodRaw": "99年 4月",
+      "metrics": {
+        "garbageTons": 30268,
+        "dailyGarbageTons": 1009,
+        "recyclingTons": 36537,
+        "foodWasteTons": 6867,
+        "bulkyWasteTons": 91
+      },
+      "sourceFields": {
+        "統計期": "99年 4月",
+        "一般垃圾/全月清運量[公噸]": "30268",
+        "一般垃圾/每日清運量[公噸]": "1009",
+        "資源回收量[公噸]": "36537",
+        "廚餘回收再利用量[公噸]": "6867",
+        "巨大垃圾回收再利用量[公噸]": "91"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-05",
+      "year": 2010,
+      "month": 5,
+      "periodRaw": "99年 5月",
+      "metrics": {
+        "garbageTons": 32406,
+        "dailyGarbageTons": 1045,
+        "recyclingTons": 37560,
+        "foodWasteTons": 7662,
+        "bulkyWasteTons": 81
+      },
+      "sourceFields": {
+        "統計期": "99年 5月",
+        "一般垃圾/全月清運量[公噸]": "32406",
+        "一般垃圾/每日清運量[公噸]": "1045",
+        "資源回收量[公噸]": "37560",
+        "廚餘回收再利用量[公噸]": "7662",
+        "巨大垃圾回收再利用量[公噸]": "81"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-06",
+      "year": 2010,
+      "month": 6,
+      "periodRaw": "99年 6月",
+      "metrics": {
+        "garbageTons": 32408,
+        "dailyGarbageTons": 1080,
+        "recyclingTons": 37894,
+        "foodWasteTons": 7574,
+        "bulkyWasteTons": 87
+      },
+      "sourceFields": {
+        "統計期": "99年 6月",
+        "一般垃圾/全月清運量[公噸]": "32408",
+        "一般垃圾/每日清運量[公噸]": "1080",
+        "資源回收量[公噸]": "37894",
+        "廚餘回收再利用量[公噸]": "7574",
+        "巨大垃圾回收再利用量[公噸]": "87"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-07",
+      "year": 2010,
+      "month": 7,
+      "periodRaw": "99年 7月",
+      "metrics": {
+        "garbageTons": 33504,
+        "dailyGarbageTons": 1081,
+        "recyclingTons": 38787,
+        "foodWasteTons": 7750,
+        "bulkyWasteTons": 81
+      },
+      "sourceFields": {
+        "統計期": "99年 7月",
+        "一般垃圾/全月清運量[公噸]": "33504",
+        "一般垃圾/每日清運量[公噸]": "1081",
+        "資源回收量[公噸]": "38787",
+        "廚餘回收再利用量[公噸]": "7750",
+        "巨大垃圾回收再利用量[公噸]": "81"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-08",
+      "year": 2010,
+      "month": 8,
+      "periodRaw": "99年 8月",
+      "metrics": {
+        "garbageTons": 31791,
+        "dailyGarbageTons": 1026,
+        "recyclingTons": 38424,
+        "foodWasteTons": 7317,
+        "bulkyWasteTons": 116
+      },
+      "sourceFields": {
+        "統計期": "99年 8月",
+        "一般垃圾/全月清運量[公噸]": "31791",
+        "一般垃圾/每日清運量[公噸]": "1026",
+        "資源回收量[公噸]": "38424",
+        "廚餘回收再利用量[公噸]": "7317",
+        "巨大垃圾回收再利用量[公噸]": "116"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-09",
+      "year": 2010,
+      "month": 9,
+      "periodRaw": "99年 9月",
+      "metrics": {
+        "garbageTons": 33128,
+        "dailyGarbageTons": 1104,
+        "recyclingTons": 38619,
+        "foodWasteTons": 7167,
+        "bulkyWasteTons": 103
+      },
+      "sourceFields": {
+        "統計期": "99年 9月",
+        "一般垃圾/全月清運量[公噸]": "33128",
+        "一般垃圾/每日清運量[公噸]": "1104",
+        "資源回收量[公噸]": "38619",
+        "廚餘回收再利用量[公噸]": "7167",
+        "巨大垃圾回收再利用量[公噸]": "103"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-10",
+      "year": 2010,
+      "month": 10,
+      "periodRaw": "99年 10月",
+      "metrics": {
+        "garbageTons": 31203,
+        "dailyGarbageTons": 1007,
+        "recyclingTons": 38860,
+        "foodWasteTons": 6891,
+        "bulkyWasteTons": 166
+      },
+      "sourceFields": {
+        "統計期": "99年 10月",
+        "一般垃圾/全月清運量[公噸]": "31203",
+        "一般垃圾/每日清運量[公噸]": "1007",
+        "資源回收量[公噸]": "38860",
+        "廚餘回收再利用量[公噸]": "6891",
+        "巨大垃圾回收再利用量[公噸]": "166"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-11",
+      "year": 2010,
+      "month": 11,
+      "periodRaw": "99年 11月",
+      "metrics": {
+        "garbageTons": 32329,
+        "dailyGarbageTons": 1078,
+        "recyclingTons": 39445,
+        "foodWasteTons": 6727,
+        "bulkyWasteTons": 130
+      },
+      "sourceFields": {
+        "統計期": "99年 11月",
+        "一般垃圾/全月清運量[公噸]": "32329",
+        "一般垃圾/每日清運量[公噸]": "1078",
+        "資源回收量[公噸]": "39445",
+        "廚餘回收再利用量[公噸]": "6727",
+        "巨大垃圾回收再利用量[公噸]": "130"
+      }
+    },
+    {
+      "id": "monthly-waste-2010-12",
+      "year": 2010,
+      "month": 12,
+      "periodRaw": "99年 12月",
+      "metrics": {
+        "garbageTons": 32242,
+        "dailyGarbageTons": 1040,
+        "recyclingTons": 39360,
+        "foodWasteTons": 6702,
+        "bulkyWasteTons": 129
+      },
+      "sourceFields": {
+        "統計期": "99年 12月",
+        "一般垃圾/全月清運量[公噸]": "32242",
+        "一般垃圾/每日清運量[公噸]": "1040",
+        "資源回收量[公噸]": "39360",
+        "廚餘回收再利用量[公噸]": "6702",
+        "巨大垃圾回收再利用量[公噸]": "129"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-01",
+      "year": 2011,
+      "month": 1,
+      "periodRaw": "100年 1月",
+      "metrics": {
+        "garbageTons": 37233,
+        "dailyGarbageTons": 1201,
+        "recyclingTons": 39134,
+        "foodWasteTons": 7040,
+        "bulkyWasteTons": 1484
+      },
+      "sourceFields": {
+        "統計期": "100年 1月",
+        "一般垃圾/全月清運量[公噸]": "37233",
+        "一般垃圾/每日清運量[公噸]": "1201",
+        "資源回收量[公噸]": "39134",
+        "廚餘回收再利用量[公噸]": "7040",
+        "巨大垃圾回收再利用量[公噸]": "1484"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-02",
+      "year": 2011,
+      "month": 2,
+      "periodRaw": "100年 2月",
+      "metrics": {
+        "garbageTons": 29576,
+        "dailyGarbageTons": 1056,
+        "recyclingTons": 33272,
+        "foodWasteTons": 6068,
+        "bulkyWasteTons": 641
+      },
+      "sourceFields": {
+        "統計期": "100年 2月",
+        "一般垃圾/全月清運量[公噸]": "29576",
+        "一般垃圾/每日清運量[公噸]": "1056",
+        "資源回收量[公噸]": "33272",
+        "廚餘回收再利用量[公噸]": "6068",
+        "巨大垃圾回收再利用量[公噸]": "641"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-03",
+      "year": 2011,
+      "month": 3,
+      "periodRaw": "100年 3月",
+      "metrics": {
+        "garbageTons": 30170,
+        "dailyGarbageTons": 973,
+        "recyclingTons": 35164,
+        "foodWasteTons": 6737,
+        "bulkyWasteTons": 1030
+      },
+      "sourceFields": {
+        "統計期": "100年 3月",
+        "一般垃圾/全月清運量[公噸]": "30170",
+        "一般垃圾/每日清運量[公噸]": "973",
+        "資源回收量[公噸]": "35164",
+        "廚餘回收再利用量[公噸]": "6737",
+        "巨大垃圾回收再利用量[公噸]": "1030"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-04",
+      "year": 2011,
+      "month": 4,
+      "periodRaw": "100年 4月",
+      "metrics": {
+        "garbageTons": 29606,
+        "dailyGarbageTons": 987,
+        "recyclingTons": 41728,
+        "foodWasteTons": 7154,
+        "bulkyWasteTons": 977
+      },
+      "sourceFields": {
+        "統計期": "100年 4月",
+        "一般垃圾/全月清運量[公噸]": "29606",
+        "一般垃圾/每日清運量[公噸]": "987",
+        "資源回收量[公噸]": "41728",
+        "廚餘回收再利用量[公噸]": "7154",
+        "巨大垃圾回收再利用量[公噸]": "977"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-05",
+      "year": 2011,
+      "month": 5,
+      "periodRaw": "100年 5月",
+      "metrics": {
+        "garbageTons": 32155,
+        "dailyGarbageTons": 1037,
+        "recyclingTons": 40368,
+        "foodWasteTons": 7709,
+        "bulkyWasteTons": 1123
+      },
+      "sourceFields": {
+        "統計期": "100年 5月",
+        "一般垃圾/全月清運量[公噸]": "32155",
+        "一般垃圾/每日清運量[公噸]": "1037",
+        "資源回收量[公噸]": "40368",
+        "廚餘回收再利用量[公噸]": "7709",
+        "巨大垃圾回收再利用量[公噸]": "1123"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-06",
+      "year": 2011,
+      "month": 6,
+      "periodRaw": "100年 6月",
+      "metrics": {
+        "garbageTons": 31799,
+        "dailyGarbageTons": 1060,
+        "recyclingTons": 40690,
+        "foodWasteTons": 8084,
+        "bulkyWasteTons": 1192
+      },
+      "sourceFields": {
+        "統計期": "100年 6月",
+        "一般垃圾/全月清運量[公噸]": "31799",
+        "一般垃圾/每日清運量[公噸]": "1060",
+        "資源回收量[公噸]": "40690",
+        "廚餘回收再利用量[公噸]": "8084",
+        "巨大垃圾回收再利用量[公噸]": "1192"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-07",
+      "year": 2011,
+      "month": 7,
+      "periodRaw": "100年 7月",
+      "metrics": {
+        "garbageTons": 31765,
+        "dailyGarbageTons": 1025,
+        "recyclingTons": 40748,
+        "foodWasteTons": 7974,
+        "bulkyWasteTons": 1388
+      },
+      "sourceFields": {
+        "統計期": "100年 7月",
+        "一般垃圾/全月清運量[公噸]": "31765",
+        "一般垃圾/每日清運量[公噸]": "1025",
+        "資源回收量[公噸]": "40748",
+        "廚餘回收再利用量[公噸]": "7974",
+        "巨大垃圾回收再利用量[公噸]": "1388"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-08",
+      "year": 2011,
+      "month": 8,
+      "periodRaw": "100年 8月",
+      "metrics": {
+        "garbageTons": 32312,
+        "dailyGarbageTons": 1042,
+        "recyclingTons": 40385,
+        "foodWasteTons": 7666,
+        "bulkyWasteTons": 1250
+      },
+      "sourceFields": {
+        "統計期": "100年 8月",
+        "一般垃圾/全月清運量[公噸]": "32312",
+        "一般垃圾/每日清運量[公噸]": "1042",
+        "資源回收量[公噸]": "40385",
+        "廚餘回收再利用量[公噸]": "7666",
+        "巨大垃圾回收再利用量[公噸]": "1250"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-09",
+      "year": 2011,
+      "month": 9,
+      "periodRaw": "100年 9月",
+      "metrics": {
+        "garbageTons": 30879,
+        "dailyGarbageTons": 1029,
+        "recyclingTons": 41143,
+        "foodWasteTons": 7485,
+        "bulkyWasteTons": 1347
+      },
+      "sourceFields": {
+        "統計期": "100年 9月",
+        "一般垃圾/全月清運量[公噸]": "30879",
+        "一般垃圾/每日清運量[公噸]": "1029",
+        "資源回收量[公噸]": "41143",
+        "廚餘回收再利用量[公噸]": "7485",
+        "巨大垃圾回收再利用量[公噸]": "1347"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-10",
+      "year": 2011,
+      "month": 10,
+      "periodRaw": "100年 10月",
+      "metrics": {
+        "garbageTons": 31073,
+        "dailyGarbageTons": 1002,
+        "recyclingTons": 41158,
+        "foodWasteTons": 7737,
+        "bulkyWasteTons": 1289
+      },
+      "sourceFields": {
+        "統計期": "100年 10月",
+        "一般垃圾/全月清運量[公噸]": "31073",
+        "一般垃圾/每日清運量[公噸]": "1002",
+        "資源回收量[公噸]": "41158",
+        "廚餘回收再利用量[公噸]": "7737",
+        "巨大垃圾回收再利用量[公噸]": "1289"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-11",
+      "year": 2011,
+      "month": 11,
+      "periodRaw": "100年 11月",
+      "metrics": {
+        "garbageTons": 29684,
+        "dailyGarbageTons": 989,
+        "recyclingTons": 41105,
+        "foodWasteTons": 7500,
+        "bulkyWasteTons": 1173
+      },
+      "sourceFields": {
+        "統計期": "100年 11月",
+        "一般垃圾/全月清運量[公噸]": "29684",
+        "一般垃圾/每日清運量[公噸]": "989",
+        "資源回收量[公噸]": "41105",
+        "廚餘回收再利用量[公噸]": "7500",
+        "巨大垃圾回收再利用量[公噸]": "1173"
+      }
+    },
+    {
+      "id": "monthly-waste-2011-12",
+      "year": 2011,
+      "month": 12,
+      "periodRaw": "100年 12月",
+      "metrics": {
+        "garbageTons": 32337,
+        "dailyGarbageTons": 1043,
+        "recyclingTons": 42695,
+        "foodWasteTons": 7461,
+        "bulkyWasteTons": 1336
+      },
+      "sourceFields": {
+        "統計期": "100年 12月",
+        "一般垃圾/全月清運量[公噸]": "32337",
+        "一般垃圾/每日清運量[公噸]": "1043",
+        "資源回收量[公噸]": "42695",
+        "廚餘回收再利用量[公噸]": "7461",
+        "巨大垃圾回收再利用量[公噸]": "1336"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-01",
+      "year": 2012,
+      "month": 1,
+      "periodRaw": "101年 1月",
+      "metrics": {
+        "garbageTons": 25227,
+        "dailyGarbageTons": 814,
+        "recyclingTons": 42477,
+        "foodWasteTons": 7312,
+        "bulkyWasteTons": 1230
+      },
+      "sourceFields": {
+        "統計期": "101年 1月",
+        "一般垃圾/全月清運量[公噸]": "25227",
+        "一般垃圾/每日清運量[公噸]": "814",
+        "資源回收量[公噸]": "42477",
+        "廚餘回收再利用量[公噸]": "7312",
+        "巨大垃圾回收再利用量[公噸]": "1230"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-02",
+      "year": 2012,
+      "month": 2,
+      "periodRaw": "101年 2月",
+      "metrics": {
+        "garbageTons": 20266,
+        "dailyGarbageTons": 699,
+        "recyclingTons": 38731,
+        "foodWasteTons": 6703,
+        "bulkyWasteTons": 944
+      },
+      "sourceFields": {
+        "統計期": "101年 2月",
+        "一般垃圾/全月清運量[公噸]": "20266",
+        "一般垃圾/每日清運量[公噸]": "699",
+        "資源回收量[公噸]": "38731",
+        "廚餘回收再利用量[公噸]": "6703",
+        "巨大垃圾回收再利用量[公噸]": "944"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-03",
+      "year": 2012,
+      "month": 3,
+      "periodRaw": "101年 3月",
+      "metrics": {
+        "garbageTons": 23183,
+        "dailyGarbageTons": 748,
+        "recyclingTons": 39491,
+        "foodWasteTons": 7572,
+        "bulkyWasteTons": 1230
+      },
+      "sourceFields": {
+        "統計期": "101年 3月",
+        "一般垃圾/全月清運量[公噸]": "23183",
+        "一般垃圾/每日清運量[公噸]": "748",
+        "資源回收量[公噸]": "39491",
+        "廚餘回收再利用量[公噸]": "7572",
+        "巨大垃圾回收再利用量[公噸]": "1230"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-04",
+      "year": 2012,
+      "month": 4,
+      "periodRaw": "101年 4月",
+      "metrics": {
+        "garbageTons": 19589,
+        "dailyGarbageTons": 653,
+        "recyclingTons": 39690,
+        "foodWasteTons": 7481,
+        "bulkyWasteTons": 1113
+      },
+      "sourceFields": {
+        "統計期": "101年 4月",
+        "一般垃圾/全月清運量[公噸]": "19589",
+        "一般垃圾/每日清運量[公噸]": "653",
+        "資源回收量[公噸]": "39690",
+        "廚餘回收再利用量[公噸]": "7481",
+        "巨大垃圾回收再利用量[公噸]": "1113"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-05",
+      "year": 2012,
+      "month": 5,
+      "periodRaw": "101年 5月",
+      "metrics": {
+        "garbageTons": 21027,
+        "dailyGarbageTons": 678,
+        "recyclingTons": 39456,
+        "foodWasteTons": 8151,
+        "bulkyWasteTons": 1245
+      },
+      "sourceFields": {
+        "統計期": "101年 5月",
+        "一般垃圾/全月清運量[公噸]": "21027",
+        "一般垃圾/每日清運量[公噸]": "678",
+        "資源回收量[公噸]": "39456",
+        "廚餘回收再利用量[公噸]": "8151",
+        "巨大垃圾回收再利用量[公噸]": "1245"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-06",
+      "year": 2012,
+      "month": 6,
+      "periodRaw": "101年 6月",
+      "metrics": {
+        "garbageTons": 23792,
+        "dailyGarbageTons": 793,
+        "recyclingTons": 39906,
+        "foodWasteTons": 8126,
+        "bulkyWasteTons": 1323
+      },
+      "sourceFields": {
+        "統計期": "101年 6月",
+        "一般垃圾/全月清運量[公噸]": "23792",
+        "一般垃圾/每日清運量[公噸]": "793",
+        "資源回收量[公噸]": "39906",
+        "廚餘回收再利用量[公噸]": "8126",
+        "巨大垃圾回收再利用量[公噸]": "1323"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-07",
+      "year": 2012,
+      "month": 7,
+      "periodRaw": "101年 7月",
+      "metrics": {
+        "garbageTons": 22325,
+        "dailyGarbageTons": 720,
+        "recyclingTons": 40000,
+        "foodWasteTons": 7442,
+        "bulkyWasteTons": 1545
+      },
+      "sourceFields": {
+        "統計期": "101年 7月",
+        "一般垃圾/全月清運量[公噸]": "22325",
+        "一般垃圾/每日清運量[公噸]": "720",
+        "資源回收量[公噸]": "40000",
+        "廚餘回收再利用量[公噸]": "7442",
+        "巨大垃圾回收再利用量[公噸]": "1545"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-08",
+      "year": 2012,
+      "month": 8,
+      "periodRaw": "101年 8月",
+      "metrics": {
+        "garbageTons": 21854,
+        "dailyGarbageTons": 705,
+        "recyclingTons": 39672,
+        "foodWasteTons": 7118,
+        "bulkyWasteTons": 1470
+      },
+      "sourceFields": {
+        "統計期": "101年 8月",
+        "一般垃圾/全月清運量[公噸]": "21854",
+        "一般垃圾/每日清運量[公噸]": "705",
+        "資源回收量[公噸]": "39672",
+        "廚餘回收再利用量[公噸]": "7118",
+        "巨大垃圾回收再利用量[公噸]": "1470"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-09",
+      "year": 2012,
+      "month": 9,
+      "periodRaw": "101年 9月",
+      "metrics": {
+        "garbageTons": 20154,
+        "dailyGarbageTons": 672,
+        "recyclingTons": 39784,
+        "foodWasteTons": 6774,
+        "bulkyWasteTons": 2011
+      },
+      "sourceFields": {
+        "統計期": "101年 9月",
+        "一般垃圾/全月清運量[公噸]": "20154",
+        "一般垃圾/每日清運量[公噸]": "672",
+        "資源回收量[公噸]": "39784",
+        "廚餘回收再利用量[公噸]": "6774",
+        "巨大垃圾回收再利用量[公噸]": "2011"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-10",
+      "year": 2012,
+      "month": 10,
+      "periodRaw": "101年 10月",
+      "metrics": {
+        "garbageTons": 21694,
+        "dailyGarbageTons": 700,
+        "recyclingTons": 40038,
+        "foodWasteTons": 7261,
+        "bulkyWasteTons": 1108
+      },
+      "sourceFields": {
+        "統計期": "101年 10月",
+        "一般垃圾/全月清運量[公噸]": "21694",
+        "一般垃圾/每日清運量[公噸]": "700",
+        "資源回收量[公噸]": "40038",
+        "廚餘回收再利用量[公噸]": "7261",
+        "巨大垃圾回收再利用量[公噸]": "1108"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-11",
+      "year": 2012,
+      "month": 11,
+      "periodRaw": "101年 11月",
+      "metrics": {
+        "garbageTons": 21910,
+        "dailyGarbageTons": 730,
+        "recyclingTons": 39479,
+        "foodWasteTons": 7225,
+        "bulkyWasteTons": 1008
+      },
+      "sourceFields": {
+        "統計期": "101年 11月",
+        "一般垃圾/全月清運量[公噸]": "21910",
+        "一般垃圾/每日清運量[公噸]": "730",
+        "資源回收量[公噸]": "39479",
+        "廚餘回收再利用量[公噸]": "7225",
+        "巨大垃圾回收再利用量[公噸]": "1008"
+      }
+    },
+    {
+      "id": "monthly-waste-2012-12",
+      "year": 2012,
+      "month": 12,
+      "periodRaw": "101年 12月",
+      "metrics": {
+        "garbageTons": 20504,
+        "dailyGarbageTons": 661,
+        "recyclingTons": 39904,
+        "foodWasteTons": 6903,
+        "bulkyWasteTons": 1252
+      },
+      "sourceFields": {
+        "統計期": "101年 12月",
+        "一般垃圾/全月清運量[公噸]": "20504",
+        "一般垃圾/每日清運量[公噸]": "661",
+        "資源回收量[公噸]": "39904",
+        "廚餘回收再利用量[公噸]": "6903",
+        "巨大垃圾回收再利用量[公噸]": "1252"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-01",
+      "year": 2013,
+      "month": 1,
+      "periodRaw": "102年 1月",
+      "metrics": {
+        "garbageTons": 22751,
+        "dailyGarbageTons": 734,
+        "recyclingTons": 40299,
+        "foodWasteTons": 6768,
+        "bulkyWasteTons": 1491
+      },
+      "sourceFields": {
+        "統計期": "102年 1月",
+        "一般垃圾/全月清運量[公噸]": "22751",
+        "一般垃圾/每日清運量[公噸]": "734",
+        "資源回收量[公噸]": "40299",
+        "廚餘回收再利用量[公噸]": "6768",
+        "巨大垃圾回收再利用量[公噸]": "1491"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-02",
+      "year": 2013,
+      "month": 2,
+      "periodRaw": "102年 2月",
+      "metrics": {
+        "garbageTons": 22138,
+        "dailyGarbageTons": 791,
+        "recyclingTons": 38309,
+        "foodWasteTons": 6306,
+        "bulkyWasteTons": 932
+      },
+      "sourceFields": {
+        "統計期": "102年 2月",
+        "一般垃圾/全月清運量[公噸]": "22138",
+        "一般垃圾/每日清運量[公噸]": "791",
+        "資源回收量[公噸]": "38309",
+        "廚餘回收再利用量[公噸]": "6306",
+        "巨大垃圾回收再利用量[公噸]": "932"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-03",
+      "year": 2013,
+      "month": 3,
+      "periodRaw": "102年 3月",
+      "metrics": {
+        "garbageTons": 21603,
+        "dailyGarbageTons": 697,
+        "recyclingTons": 38394,
+        "foodWasteTons": 6789,
+        "bulkyWasteTons": 1100
+      },
+      "sourceFields": {
+        "統計期": "102年 3月",
+        "一般垃圾/全月清運量[公噸]": "21603",
+        "一般垃圾/每日清運量[公噸]": "697",
+        "資源回收量[公噸]": "38394",
+        "廚餘回收再利用量[公噸]": "6789",
+        "巨大垃圾回收再利用量[公噸]": "1100"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-04",
+      "year": 2013,
+      "month": 4,
+      "periodRaw": "102年 4月",
+      "metrics": {
+        "garbageTons": 20886,
+        "dailyGarbageTons": 696,
+        "recyclingTons": 38876,
+        "foodWasteTons": 6990,
+        "bulkyWasteTons": 1130
+      },
+      "sourceFields": {
+        "統計期": "102年 4月",
+        "一般垃圾/全月清運量[公噸]": "20886",
+        "一般垃圾/每日清運量[公噸]": "696",
+        "資源回收量[公噸]": "38876",
+        "廚餘回收再利用量[公噸]": "6990",
+        "巨大垃圾回收再利用量[公噸]": "1130"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-05",
+      "year": 2013,
+      "month": 5,
+      "periodRaw": "102年 5月",
+      "metrics": {
+        "garbageTons": 20394,
+        "dailyGarbageTons": 658,
+        "recyclingTons": 37553,
+        "foodWasteTons": 7452,
+        "bulkyWasteTons": 1384
+      },
+      "sourceFields": {
+        "統計期": "102年 5月",
+        "一般垃圾/全月清運量[公噸]": "20394",
+        "一般垃圾/每日清運量[公噸]": "658",
+        "資源回收量[公噸]": "37553",
+        "廚餘回收再利用量[公噸]": "7452",
+        "巨大垃圾回收再利用量[公噸]": "1384"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-06",
+      "year": 2013,
+      "month": 6,
+      "periodRaw": "102年 6月",
+      "metrics": {
+        "garbageTons": 22873,
+        "dailyGarbageTons": 762,
+        "recyclingTons": 39182,
+        "foodWasteTons": 7082,
+        "bulkyWasteTons": 1322
+      },
+      "sourceFields": {
+        "統計期": "102年 6月",
+        "一般垃圾/全月清運量[公噸]": "22873",
+        "一般垃圾/每日清運量[公噸]": "762",
+        "資源回收量[公噸]": "39182",
+        "廚餘回收再利用量[公噸]": "7082",
+        "巨大垃圾回收再利用量[公噸]": "1322"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-07",
+      "year": 2013,
+      "month": 7,
+      "periodRaw": "102年 7月",
+      "metrics": {
+        "garbageTons": 23942,
+        "dailyGarbageTons": 772,
+        "recyclingTons": 40070,
+        "foodWasteTons": 7316,
+        "bulkyWasteTons": 1863
+      },
+      "sourceFields": {
+        "統計期": "102年 7月",
+        "一般垃圾/全月清運量[公噸]": "23942",
+        "一般垃圾/每日清運量[公噸]": "772",
+        "資源回收量[公噸]": "40070",
+        "廚餘回收再利用量[公噸]": "7316",
+        "巨大垃圾回收再利用量[公噸]": "1863"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-08",
+      "year": 2013,
+      "month": 8,
+      "periodRaw": "102年 8月",
+      "metrics": {
+        "garbageTons": 23521,
+        "dailyGarbageTons": 759,
+        "recyclingTons": 39963,
+        "foodWasteTons": 7108,
+        "bulkyWasteTons": 1545
+      },
+      "sourceFields": {
+        "統計期": "102年 8月",
+        "一般垃圾/全月清運量[公噸]": "23521",
+        "一般垃圾/每日清運量[公噸]": "759",
+        "資源回收量[公噸]": "39963",
+        "廚餘回收再利用量[公噸]": "7108",
+        "巨大垃圾回收再利用量[公噸]": "1545"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-09",
+      "year": 2013,
+      "month": 9,
+      "periodRaw": "102年 9月",
+      "metrics": {
+        "garbageTons": 21215,
+        "dailyGarbageTons": 707,
+        "recyclingTons": 37304,
+        "foodWasteTons": 6130,
+        "bulkyWasteTons": 1506
+      },
+      "sourceFields": {
+        "統計期": "102年 9月",
+        "一般垃圾/全月清運量[公噸]": "21215",
+        "一般垃圾/每日清運量[公噸]": "707",
+        "資源回收量[公噸]": "37304",
+        "廚餘回收再利用量[公噸]": "6130",
+        "巨大垃圾回收再利用量[公噸]": "1506"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-10",
+      "year": 2013,
+      "month": 10,
+      "periodRaw": "102年 10月",
+      "metrics": {
+        "garbageTons": 22394,
+        "dailyGarbageTons": 722,
+        "recyclingTons": 40244,
+        "foodWasteTons": 6293,
+        "bulkyWasteTons": 1506
+      },
+      "sourceFields": {
+        "統計期": "102年 10月",
+        "一般垃圾/全月清運量[公噸]": "22394",
+        "一般垃圾/每日清運量[公噸]": "722",
+        "資源回收量[公噸]": "40244",
+        "廚餘回收再利用量[公噸]": "6293",
+        "巨大垃圾回收再利用量[公噸]": "1506"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-11",
+      "year": 2013,
+      "month": 11,
+      "periodRaw": "102年 11月",
+      "metrics": {
+        "garbageTons": 22423,
+        "dailyGarbageTons": 747,
+        "recyclingTons": 38121,
+        "foodWasteTons": 6399,
+        "bulkyWasteTons": 1073
+      },
+      "sourceFields": {
+        "統計期": "102年 11月",
+        "一般垃圾/全月清運量[公噸]": "22423",
+        "一般垃圾/每日清運量[公噸]": "747",
+        "資源回收量[公噸]": "38121",
+        "廚餘回收再利用量[公噸]": "6399",
+        "巨大垃圾回收再利用量[公噸]": "1073"
+      }
+    },
+    {
+      "id": "monthly-waste-2013-12",
+      "year": 2013,
+      "month": 12,
+      "periodRaw": "102年 12月",
+      "metrics": {
+        "garbageTons": 23110,
+        "dailyGarbageTons": 745,
+        "recyclingTons": 38133,
+        "foodWasteTons": 6330,
+        "bulkyWasteTons": 1159
+      },
+      "sourceFields": {
+        "統計期": "102年 12月",
+        "一般垃圾/全月清運量[公噸]": "23110",
+        "一般垃圾/每日清運量[公噸]": "745",
+        "資源回收量[公噸]": "38133",
+        "廚餘回收再利用量[公噸]": "6330",
+        "巨大垃圾回收再利用量[公噸]": "1159"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-01",
+      "year": 2014,
+      "month": 1,
+      "periodRaw": "103年 1月",
+      "metrics": {
+        "garbageTons": 26069,
+        "dailyGarbageTons": 841,
+        "recyclingTons": 40222,
+        "foodWasteTons": 6647,
+        "bulkyWasteTons": 1538
+      },
+      "sourceFields": {
+        "統計期": "103年 1月",
+        "一般垃圾/全月清運量[公噸]": "26069",
+        "一般垃圾/每日清運量[公噸]": "841",
+        "資源回收量[公噸]": "40222",
+        "廚餘回收再利用量[公噸]": "6647",
+        "巨大垃圾回收再利用量[公噸]": "1538"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-02",
+      "year": 2014,
+      "month": 2,
+      "periodRaw": "103年 2月",
+      "metrics": {
+        "garbageTons": 20547,
+        "dailyGarbageTons": 734,
+        "recyclingTons": 37967,
+        "foodWasteTons": 5901,
+        "bulkyWasteTons": 704
+      },
+      "sourceFields": {
+        "統計期": "103年 2月",
+        "一般垃圾/全月清運量[公噸]": "20547",
+        "一般垃圾/每日清運量[公噸]": "734",
+        "資源回收量[公噸]": "37967",
+        "廚餘回收再利用量[公噸]": "5901",
+        "巨大垃圾回收再利用量[公噸]": "704"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-03",
+      "year": 2014,
+      "month": 3,
+      "periodRaw": "103年 3月",
+      "metrics": {
+        "garbageTons": 21318,
+        "dailyGarbageTons": 688,
+        "recyclingTons": 37149,
+        "foodWasteTons": 6187,
+        "bulkyWasteTons": 1018
+      },
+      "sourceFields": {
+        "統計期": "103年 3月",
+        "一般垃圾/全月清運量[公噸]": "21318",
+        "一般垃圾/每日清運量[公噸]": "688",
+        "資源回收量[公噸]": "37149",
+        "廚餘回收再利用量[公噸]": "6187",
+        "巨大垃圾回收再利用量[公噸]": "1018"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-04",
+      "year": 2014,
+      "month": 4,
+      "periodRaw": "103年 4月",
+      "metrics": {
+        "garbageTons": 20213,
+        "dailyGarbageTons": 674,
+        "recyclingTons": 36125,
+        "foodWasteTons": 6205,
+        "bulkyWasteTons": 1008
+      },
+      "sourceFields": {
+        "統計期": "103年 4月",
+        "一般垃圾/全月清運量[公噸]": "20213",
+        "一般垃圾/每日清運量[公噸]": "674",
+        "資源回收量[公噸]": "36125",
+        "廚餘回收再利用量[公噸]": "6205",
+        "巨大垃圾回收再利用量[公噸]": "1008"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-05",
+      "year": 2014,
+      "month": 5,
+      "periodRaw": "103年 5月",
+      "metrics": {
+        "garbageTons": 23853,
+        "dailyGarbageTons": 769,
+        "recyclingTons": 38582,
+        "foodWasteTons": 7045,
+        "bulkyWasteTons": 1165
+      },
+      "sourceFields": {
+        "統計期": "103年 5月",
+        "一般垃圾/全月清運量[公噸]": "23853",
+        "一般垃圾/每日清運量[公噸]": "769",
+        "資源回收量[公噸]": "38582",
+        "廚餘回收再利用量[公噸]": "7045",
+        "巨大垃圾回收再利用量[公噸]": "1165"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-06",
+      "year": 2014,
+      "month": 6,
+      "periodRaw": "103年 6月",
+      "metrics": {
+        "garbageTons": 23843,
+        "dailyGarbageTons": 795,
+        "recyclingTons": 39860,
+        "foodWasteTons": 6975,
+        "bulkyWasteTons": 1391
+      },
+      "sourceFields": {
+        "統計期": "103年 6月",
+        "一般垃圾/全月清運量[公噸]": "23843",
+        "一般垃圾/每日清運量[公噸]": "795",
+        "資源回收量[公噸]": "39860",
+        "廚餘回收再利用量[公噸]": "6975",
+        "巨大垃圾回收再利用量[公噸]": "1391"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-07",
+      "year": 2014,
+      "month": 7,
+      "periodRaw": "103年 7月",
+      "metrics": {
+        "garbageTons": 24379,
+        "dailyGarbageTons": 786,
+        "recyclingTons": 42315,
+        "foodWasteTons": 7079,
+        "bulkyWasteTons": 1702
+      },
+      "sourceFields": {
+        "統計期": "103年 7月",
+        "一般垃圾/全月清運量[公噸]": "24379",
+        "一般垃圾/每日清運量[公噸]": "786",
+        "資源回收量[公噸]": "42315",
+        "廚餘回收再利用量[公噸]": "7079",
+        "巨大垃圾回收再利用量[公噸]": "1702"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-08",
+      "year": 2014,
+      "month": 8,
+      "periodRaw": "103年 8月",
+      "metrics": {
+        "garbageTons": 23303,
+        "dailyGarbageTons": 752,
+        "recyclingTons": 40464,
+        "foodWasteTons": 6601,
+        "bulkyWasteTons": 1159
+      },
+      "sourceFields": {
+        "統計期": "103年 8月",
+        "一般垃圾/全月清運量[公噸]": "23303",
+        "一般垃圾/每日清運量[公噸]": "752",
+        "資源回收量[公噸]": "40464",
+        "廚餘回收再利用量[公噸]": "6601",
+        "巨大垃圾回收再利用量[公噸]": "1159"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-09",
+      "year": 2014,
+      "month": 9,
+      "periodRaw": "103年 9月",
+      "metrics": {
+        "garbageTons": 23219,
+        "dailyGarbageTons": 774,
+        "recyclingTons": 41441,
+        "foodWasteTons": 6668,
+        "bulkyWasteTons": 1351
+      },
+      "sourceFields": {
+        "統計期": "103年 9月",
+        "一般垃圾/全月清運量[公噸]": "23219",
+        "一般垃圾/每日清運量[公噸]": "774",
+        "資源回收量[公噸]": "41441",
+        "廚餘回收再利用量[公噸]": "6668",
+        "巨大垃圾回收再利用量[公噸]": "1351"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-10",
+      "year": 2014,
+      "month": 10,
+      "periodRaw": "103年 10月",
+      "metrics": {
+        "garbageTons": 22684,
+        "dailyGarbageTons": 732,
+        "recyclingTons": 41106,
+        "foodWasteTons": 6321,
+        "bulkyWasteTons": 1323
+      },
+      "sourceFields": {
+        "統計期": "103年 10月",
+        "一般垃圾/全月清運量[公噸]": "22684",
+        "一般垃圾/每日清運量[公噸]": "732",
+        "資源回收量[公噸]": "41106",
+        "廚餘回收再利用量[公噸]": "6321",
+        "巨大垃圾回收再利用量[公噸]": "1323"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-11",
+      "year": 2014,
+      "month": 11,
+      "periodRaw": "103年 11月",
+      "metrics": {
+        "garbageTons": 21806,
+        "dailyGarbageTons": 727,
+        "recyclingTons": 38436,
+        "foodWasteTons": 6117,
+        "bulkyWasteTons": 963
+      },
+      "sourceFields": {
+        "統計期": "103年 11月",
+        "一般垃圾/全月清運量[公噸]": "21806",
+        "一般垃圾/每日清運量[公噸]": "727",
+        "資源回收量[公噸]": "38436",
+        "廚餘回收再利用量[公噸]": "6117",
+        "巨大垃圾回收再利用量[公噸]": "963"
+      }
+    },
+    {
+      "id": "monthly-waste-2014-12",
+      "year": 2014,
+      "month": 12,
+      "periodRaw": "103年 12月",
+      "metrics": {
+        "garbageTons": 22932,
+        "dailyGarbageTons": 740,
+        "recyclingTons": 40267,
+        "foodWasteTons": 6078,
+        "bulkyWasteTons": 1311
+      },
+      "sourceFields": {
+        "統計期": "103年 12月",
+        "一般垃圾/全月清運量[公噸]": "22932",
+        "一般垃圾/每日清運量[公噸]": "740",
+        "資源回收量[公噸]": "40267",
+        "廚餘回收再利用量[公噸]": "6078",
+        "巨大垃圾回收再利用量[公噸]": "1311"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-01",
+      "year": 2015,
+      "month": 1,
+      "periodRaw": "104年 1月",
+      "metrics": {
+        "garbageTons": 23593,
+        "dailyGarbageTons": 761,
+        "recyclingTons": 41652,
+        "foodWasteTons": 6193,
+        "bulkyWasteTons": 1354
+      },
+      "sourceFields": {
+        "統計期": "104年 1月",
+        "一般垃圾/全月清運量[公噸]": "23593",
+        "一般垃圾/每日清運量[公噸]": "761",
+        "資源回收量[公噸]": "41652",
+        "廚餘回收再利用量[公噸]": "6193",
+        "巨大垃圾回收再利用量[公噸]": "1354"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-02",
+      "year": 2015,
+      "month": 2,
+      "periodRaw": "104年 2月",
+      "metrics": {
+        "garbageTons": 23600,
+        "dailyGarbageTons": 843,
+        "recyclingTons": 41109,
+        "foodWasteTons": 5873,
+        "bulkyWasteTons": 1167
+      },
+      "sourceFields": {
+        "統計期": "104年 2月",
+        "一般垃圾/全月清運量[公噸]": "23600",
+        "一般垃圾/每日清運量[公噸]": "843",
+        "資源回收量[公噸]": "41109",
+        "廚餘回收再利用量[公噸]": "5873",
+        "巨大垃圾回收再利用量[公噸]": "1167"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-03",
+      "year": 2015,
+      "month": 3,
+      "periodRaw": "104年 3月",
+      "metrics": {
+        "garbageTons": 21973,
+        "dailyGarbageTons": 709,
+        "recyclingTons": 39713,
+        "foodWasteTons": 6489,
+        "bulkyWasteTons": 1069
+      },
+      "sourceFields": {
+        "統計期": "104年 3月",
+        "一般垃圾/全月清運量[公噸]": "21973",
+        "一般垃圾/每日清運量[公噸]": "709",
+        "資源回收量[公噸]": "39713",
+        "廚餘回收再利用量[公噸]": "6489",
+        "巨大垃圾回收再利用量[公噸]": "1069"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-04",
+      "year": 2015,
+      "month": 4,
+      "periodRaw": "104年 4月",
+      "metrics": {
+        "garbageTons": 21137,
+        "dailyGarbageTons": 705,
+        "recyclingTons": 38420,
+        "foodWasteTons": 6364,
+        "bulkyWasteTons": 1163
+      },
+      "sourceFields": {
+        "統計期": "104年 4月",
+        "一般垃圾/全月清運量[公噸]": "21137",
+        "一般垃圾/每日清運量[公噸]": "705",
+        "資源回收量[公噸]": "38420",
+        "廚餘回收再利用量[公噸]": "6364",
+        "巨大垃圾回收再利用量[公噸]": "1163"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-05",
+      "year": 2015,
+      "month": 5,
+      "periodRaw": "104年 5月",
+      "metrics": {
+        "garbageTons": 23816,
+        "dailyGarbageTons": 768,
+        "recyclingTons": 39649,
+        "foodWasteTons": 6927,
+        "bulkyWasteTons": 856
+      },
+      "sourceFields": {
+        "統計期": "104年 5月",
+        "一般垃圾/全月清運量[公噸]": "23816",
+        "一般垃圾/每日清運量[公噸]": "768",
+        "資源回收量[公噸]": "39649",
+        "廚餘回收再利用量[公噸]": "6927",
+        "巨大垃圾回收再利用量[公噸]": "856"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-06",
+      "year": 2015,
+      "month": 6,
+      "periodRaw": "104年 6月",
+      "metrics": {
+        "garbageTons": 24965,
+        "dailyGarbageTons": 832,
+        "recyclingTons": 40450,
+        "foodWasteTons": 7220,
+        "bulkyWasteTons": 916
+      },
+      "sourceFields": {
+        "統計期": "104年 6月",
+        "一般垃圾/全月清運量[公噸]": "24965",
+        "一般垃圾/每日清運量[公噸]": "832",
+        "資源回收量[公噸]": "40450",
+        "廚餘回收再利用量[公噸]": "7220",
+        "巨大垃圾回收再利用量[公噸]": "916"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-07",
+      "year": 2015,
+      "month": 7,
+      "periodRaw": "104年 7月",
+      "metrics": {
+        "garbageTons": 23840,
+        "dailyGarbageTons": 769,
+        "recyclingTons": 41000,
+        "foodWasteTons": 6861,
+        "bulkyWasteTons": 1105
+      },
+      "sourceFields": {
+        "統計期": "104年 7月",
+        "一般垃圾/全月清運量[公噸]": "23840",
+        "一般垃圾/每日清運量[公噸]": "769",
+        "資源回收量[公噸]": "41000",
+        "廚餘回收再利用量[公噸]": "6861",
+        "巨大垃圾回收再利用量[公噸]": "1105"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-08",
+      "year": 2015,
+      "month": 8,
+      "periodRaw": "104年 8月",
+      "metrics": {
+        "garbageTons": 28247,
+        "dailyGarbageTons": 911,
+        "recyclingTons": 45722,
+        "foodWasteTons": 6215,
+        "bulkyWasteTons": 1977
+      },
+      "sourceFields": {
+        "統計期": "104年 8月",
+        "一般垃圾/全月清運量[公噸]": "28247",
+        "一般垃圾/每日清運量[公噸]": "911",
+        "資源回收量[公噸]": "45722",
+        "廚餘回收再利用量[公噸]": "6215",
+        "巨大垃圾回收再利用量[公噸]": "1977"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-09",
+      "year": 2015,
+      "month": 9,
+      "periodRaw": "104年 9月",
+      "metrics": {
+        "garbageTons": 21957,
+        "dailyGarbageTons": 732,
+        "recyclingTons": 39654,
+        "foodWasteTons": 5395,
+        "bulkyWasteTons": 2068
+      },
+      "sourceFields": {
+        "統計期": "104年 9月",
+        "一般垃圾/全月清運量[公噸]": "21957",
+        "一般垃圾/每日清運量[公噸]": "732",
+        "資源回收量[公噸]": "39654",
+        "廚餘回收再利用量[公噸]": "5395",
+        "巨大垃圾回收再利用量[公噸]": "2068"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-10",
+      "year": 2015,
+      "month": 10,
+      "periodRaw": "104年 10月",
+      "metrics": {
+        "garbageTons": 23895,
+        "dailyGarbageTons": 771,
+        "recyclingTons": 39980,
+        "foodWasteTons": 5768,
+        "bulkyWasteTons": 1317
+      },
+      "sourceFields": {
+        "統計期": "104年 10月",
+        "一般垃圾/全月清運量[公噸]": "23895",
+        "一般垃圾/每日清運量[公噸]": "771",
+        "資源回收量[公噸]": "39980",
+        "廚餘回收再利用量[公噸]": "5768",
+        "巨大垃圾回收再利用量[公噸]": "1317"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-11",
+      "year": 2015,
+      "month": 11,
+      "periodRaw": "104年 11月",
+      "metrics": {
+        "garbageTons": 22361,
+        "dailyGarbageTons": 745,
+        "recyclingTons": 39170,
+        "foodWasteTons": 5507,
+        "bulkyWasteTons": 1030
+      },
+      "sourceFields": {
+        "統計期": "104年 11月",
+        "一般垃圾/全月清運量[公噸]": "22361",
+        "一般垃圾/每日清運量[公噸]": "745",
+        "資源回收量[公噸]": "39170",
+        "廚餘回收再利用量[公噸]": "5507",
+        "巨大垃圾回收再利用量[公噸]": "1030"
+      }
+    },
+    {
+      "id": "monthly-waste-2015-12",
+      "year": 2015,
+      "month": 12,
+      "periodRaw": "104年 12月",
+      "metrics": {
+        "garbageTons": 23373,
+        "dailyGarbageTons": 754,
+        "recyclingTons": 38458,
+        "foodWasteTons": 5810,
+        "bulkyWasteTons": 1054
+      },
+      "sourceFields": {
+        "統計期": "104年 12月",
+        "一般垃圾/全月清運量[公噸]": "23373",
+        "一般垃圾/每日清運量[公噸]": "754",
+        "資源回收量[公噸]": "38458",
+        "廚餘回收再利用量[公噸]": "5810",
+        "巨大垃圾回收再利用量[公噸]": "1054"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-01",
+      "year": 2016,
+      "month": 1,
+      "periodRaw": "105年 1月",
+      "metrics": {
+        "garbageTons": 22694,
+        "dailyGarbageTons": 732,
+        "recyclingTons": 41084,
+        "foodWasteTons": 5778,
+        "bulkyWasteTons": 1148
+      },
+      "sourceFields": {
+        "統計期": "105年 1月",
+        "一般垃圾/全月清運量[公噸]": "22694",
+        "一般垃圾/每日清運量[公噸]": "732",
+        "資源回收量[公噸]": "41084",
+        "廚餘回收再利用量[公噸]": "5778",
+        "巨大垃圾回收再利用量[公噸]": "1148"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-02",
+      "year": 2016,
+      "month": 2,
+      "periodRaw": "105年 2月",
+      "metrics": {
+        "garbageTons": 23400,
+        "dailyGarbageTons": 807,
+        "recyclingTons": 39189,
+        "foodWasteTons": 5274,
+        "bulkyWasteTons": 753
+      },
+      "sourceFields": {
+        "統計期": "105年 2月",
+        "一般垃圾/全月清運量[公噸]": "23400",
+        "一般垃圾/每日清運量[公噸]": "807",
+        "資源回收量[公噸]": "39189",
+        "廚餘回收再利用量[公噸]": "5274",
+        "巨大垃圾回收再利用量[公噸]": "753"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-03",
+      "year": 2016,
+      "month": 3,
+      "periodRaw": "105年 3月",
+      "metrics": {
+        "garbageTons": 21739,
+        "dailyGarbageTons": 701,
+        "recyclingTons": 37585,
+        "foodWasteTons": 5472,
+        "bulkyWasteTons": 998
+      },
+      "sourceFields": {
+        "統計期": "105年 3月",
+        "一般垃圾/全月清運量[公噸]": "21739",
+        "一般垃圾/每日清運量[公噸]": "701",
+        "資源回收量[公噸]": "37585",
+        "廚餘回收再利用量[公噸]": "5472",
+        "巨大垃圾回收再利用量[公噸]": "998"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-04",
+      "year": 2016,
+      "month": 4,
+      "periodRaw": "105年 4月",
+      "metrics": {
+        "garbageTons": 20997,
+        "dailyGarbageTons": 700,
+        "recyclingTons": 37080,
+        "foodWasteTons": 5670,
+        "bulkyWasteTons": 1081
+      },
+      "sourceFields": {
+        "統計期": "105年 4月",
+        "一般垃圾/全月清運量[公噸]": "20997",
+        "一般垃圾/每日清運量[公噸]": "700",
+        "資源回收量[公噸]": "37080",
+        "廚餘回收再利用量[公噸]": "5670",
+        "巨大垃圾回收再利用量[公噸]": "1081"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-05",
+      "year": 2016,
+      "month": 5,
+      "periodRaw": "105年 5月",
+      "metrics": {
+        "garbageTons": 20714,
+        "dailyGarbageTons": 668,
+        "recyclingTons": 39459,
+        "foodWasteTons": 6168,
+        "bulkyWasteTons": 1137
+      },
+      "sourceFields": {
+        "統計期": "105年 5月",
+        "一般垃圾/全月清運量[公噸]": "20714",
+        "一般垃圾/每日清運量[公噸]": "668",
+        "資源回收量[公噸]": "39459",
+        "廚餘回收再利用量[公噸]": "6168",
+        "巨大垃圾回收再利用量[公噸]": "1137"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-06",
+      "year": 2016,
+      "month": 6,
+      "periodRaw": "105年 6月",
+      "metrics": {
+        "garbageTons": 20653,
+        "dailyGarbageTons": 688,
+        "recyclingTons": 38959,
+        "foodWasteTons": 6389,
+        "bulkyWasteTons": 972
+      },
+      "sourceFields": {
+        "統計期": "105年 6月",
+        "一般垃圾/全月清運量[公噸]": "20653",
+        "一般垃圾/每日清運量[公噸]": "688",
+        "資源回收量[公噸]": "38959",
+        "廚餘回收再利用量[公噸]": "6389",
+        "巨大垃圾回收再利用量[公噸]": "972"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-07",
+      "year": 2016,
+      "month": 7,
+      "periodRaw": "105年 7月",
+      "metrics": {
+        "garbageTons": 18283,
+        "dailyGarbageTons": 590,
+        "recyclingTons": 38042,
+        "foodWasteTons": 6133,
+        "bulkyWasteTons": 1020
+      },
+      "sourceFields": {
+        "統計期": "105年 7月",
+        "一般垃圾/全月清運量[公噸]": "18283",
+        "一般垃圾/每日清運量[公噸]": "590",
+        "資源回收量[公噸]": "38042",
+        "廚餘回收再利用量[公噸]": "6133",
+        "巨大垃圾回收再利用量[公噸]": "1020"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-08",
+      "year": 2016,
+      "month": 8,
+      "periodRaw": "105年 8月",
+      "metrics": {
+        "garbageTons": 17696,
+        "dailyGarbageTons": 571,
+        "recyclingTons": 37056,
+        "foodWasteTons": 5820,
+        "bulkyWasteTons": 1302
+      },
+      "sourceFields": {
+        "統計期": "105年 8月",
+        "一般垃圾/全月清運量[公噸]": "17696",
+        "一般垃圾/每日清運量[公噸]": "571",
+        "資源回收量[公噸]": "37056",
+        "廚餘回收再利用量[公噸]": "5820",
+        "巨大垃圾回收再利用量[公噸]": "1302"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-09",
+      "year": 2016,
+      "month": 9,
+      "periodRaw": "105年 9月",
+      "metrics": {
+        "garbageTons": 19367,
+        "dailyGarbageTons": 646,
+        "recyclingTons": 37416,
+        "foodWasteTons": 5711,
+        "bulkyWasteTons": 1391
+      },
+      "sourceFields": {
+        "統計期": "105年 9月",
+        "一般垃圾/全月清運量[公噸]": "19367",
+        "一般垃圾/每日清運量[公噸]": "646",
+        "資源回收量[公噸]": "37416",
+        "廚餘回收再利用量[公噸]": "5711",
+        "巨大垃圾回收再利用量[公噸]": "1391"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-10",
+      "year": 2016,
+      "month": 10,
+      "periodRaw": "105年 10月",
+      "metrics": {
+        "garbageTons": 19768,
+        "dailyGarbageTons": 638,
+        "recyclingTons": 37899,
+        "foodWasteTons": 5294,
+        "bulkyWasteTons": 1467
+      },
+      "sourceFields": {
+        "統計期": "105年 10月",
+        "一般垃圾/全月清運量[公噸]": "19768",
+        "一般垃圾/每日清運量[公噸]": "638",
+        "資源回收量[公噸]": "37899",
+        "廚餘回收再利用量[公噸]": "5294",
+        "巨大垃圾回收再利用量[公噸]": "1467"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-11",
+      "year": 2016,
+      "month": 11,
+      "periodRaw": "105年 11月",
+      "metrics": {
+        "garbageTons": 18355,
+        "dailyGarbageTons": 612,
+        "recyclingTons": 36311,
+        "foodWasteTons": 4839,
+        "bulkyWasteTons": 1124
+      },
+      "sourceFields": {
+        "統計期": "105年 11月",
+        "一般垃圾/全月清運量[公噸]": "18355",
+        "一般垃圾/每日清運量[公噸]": "612",
+        "資源回收量[公噸]": "36311",
+        "廚餘回收再利用量[公噸]": "4839",
+        "巨大垃圾回收再利用量[公噸]": "1124"
+      }
+    },
+    {
+      "id": "monthly-waste-2016-12",
+      "year": 2016,
+      "month": 12,
+      "periodRaw": "105年 12月",
+      "metrics": {
+        "garbageTons": 20909,
+        "dailyGarbageTons": 674,
+        "recyclingTons": 36752,
+        "foodWasteTons": 5665,
+        "bulkyWasteTons": 1255
+      },
+      "sourceFields": {
+        "統計期": "105年 12月",
+        "一般垃圾/全月清運量[公噸]": "20909",
+        "一般垃圾/每日清運量[公噸]": "674",
+        "資源回收量[公噸]": "36752",
+        "廚餘回收再利用量[公噸]": "5665",
+        "巨大垃圾回收再利用量[公噸]": "1255"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-01",
+      "year": 2017,
+      "month": 1,
+      "periodRaw": "106年 1月",
+      "metrics": {
+        "garbageTons": 22465,
+        "dailyGarbageTons": 725,
+        "recyclingTons": 42824,
+        "foodWasteTons": 5617,
+        "bulkyWasteTons": 1245
+      },
+      "sourceFields": {
+        "統計期": "106年 1月",
+        "一般垃圾/全月清運量[公噸]": "22465",
+        "一般垃圾/每日清運量[公噸]": "725",
+        "資源回收量[公噸]": "42824",
+        "廚餘回收再利用量[公噸]": "5617",
+        "巨大垃圾回收再利用量[公噸]": "1245"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-02",
+      "year": 2017,
+      "month": 2,
+      "periodRaw": "106年 2月",
+      "metrics": {
+        "garbageTons": 18712,
+        "dailyGarbageTons": 668,
+        "recyclingTons": 36812,
+        "foodWasteTons": 5234,
+        "bulkyWasteTons": 859
+      },
+      "sourceFields": {
+        "統計期": "106年 2月",
+        "一般垃圾/全月清運量[公噸]": "18712",
+        "一般垃圾/每日清運量[公噸]": "668",
+        "資源回收量[公噸]": "36812",
+        "廚餘回收再利用量[公噸]": "5234",
+        "巨大垃圾回收再利用量[公噸]": "859"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-03",
+      "year": 2017,
+      "month": 3,
+      "periodRaw": "106年 3月",
+      "metrics": {
+        "garbageTons": 20023,
+        "dailyGarbageTons": 646,
+        "recyclingTons": 38107,
+        "foodWasteTons": 5434,
+        "bulkyWasteTons": 1191
+      },
+      "sourceFields": {
+        "統計期": "106年 3月",
+        "一般垃圾/全月清運量[公噸]": "20023",
+        "一般垃圾/每日清運量[公噸]": "646",
+        "資源回收量[公噸]": "38107",
+        "廚餘回收再利用量[公噸]": "5434",
+        "巨大垃圾回收再利用量[公噸]": "1191"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-04",
+      "year": 2017,
+      "month": 4,
+      "periodRaw": "106年 4月",
+      "metrics": {
+        "garbageTons": 19110,
+        "dailyGarbageTons": 637,
+        "recyclingTons": 36631,
+        "foodWasteTons": 5463,
+        "bulkyWasteTons": 953
+      },
+      "sourceFields": {
+        "統計期": "106年 4月",
+        "一般垃圾/全月清運量[公噸]": "19110",
+        "一般垃圾/每日清運量[公噸]": "637",
+        "資源回收量[公噸]": "36631",
+        "廚餘回收再利用量[公噸]": "5463",
+        "巨大垃圾回收再利用量[公噸]": "953"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-05",
+      "year": 2017,
+      "month": 5,
+      "periodRaw": "106年 5月",
+      "metrics": {
+        "garbageTons": 20839,
+        "dailyGarbageTons": 672,
+        "recyclingTons": 43366,
+        "foodWasteTons": 6013,
+        "bulkyWasteTons": 1171
+      },
+      "sourceFields": {
+        "統計期": "106年 5月",
+        "一般垃圾/全月清運量[公噸]": "20839",
+        "一般垃圾/每日清運量[公噸]": "672",
+        "資源回收量[公噸]": "43366",
+        "廚餘回收再利用量[公噸]": "6013",
+        "巨大垃圾回收再利用量[公噸]": "1171"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-06",
+      "year": 2017,
+      "month": 6,
+      "periodRaw": "106年 6月",
+      "metrics": {
+        "garbageTons": 14478,
+        "dailyGarbageTons": 483,
+        "recyclingTons": 37877,
+        "foodWasteTons": 6141,
+        "bulkyWasteTons": 1237
+      },
+      "sourceFields": {
+        "統計期": "106年 6月",
+        "一般垃圾/全月清運量[公噸]": "14478",
+        "一般垃圾/每日清運量[公噸]": "483",
+        "資源回收量[公噸]": "37877",
+        "廚餘回收再利用量[公噸]": "6141",
+        "巨大垃圾回收再利用量[公噸]": "1237"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-07",
+      "year": 2017,
+      "month": 7,
+      "periodRaw": "106年 7月",
+      "metrics": {
+        "garbageTons": 13654,
+        "dailyGarbageTons": 440,
+        "recyclingTons": 37448,
+        "foodWasteTons": 5850,
+        "bulkyWasteTons": 1232
+      },
+      "sourceFields": {
+        "統計期": "106年 7月",
+        "一般垃圾/全月清運量[公噸]": "13654",
+        "一般垃圾/每日清運量[公噸]": "440",
+        "資源回收量[公噸]": "37448",
+        "廚餘回收再利用量[公噸]": "5850",
+        "巨大垃圾回收再利用量[公噸]": "1232"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-08",
+      "year": 2017,
+      "month": 8,
+      "periodRaw": "106年 8月",
+      "metrics": {
+        "garbageTons": 14056,
+        "dailyGarbageTons": 453,
+        "recyclingTons": 37991,
+        "foodWasteTons": 5485,
+        "bulkyWasteTons": 1311
+      },
+      "sourceFields": {
+        "統計期": "106年 8月",
+        "一般垃圾/全月清運量[公噸]": "14056",
+        "一般垃圾/每日清運量[公噸]": "453",
+        "資源回收量[公噸]": "37991",
+        "廚餘回收再利用量[公噸]": "5485",
+        "巨大垃圾回收再利用量[公噸]": "1311"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-09",
+      "year": 2017,
+      "month": 9,
+      "periodRaw": "106年 9月",
+      "metrics": {
+        "garbageTons": 17226,
+        "dailyGarbageTons": 574,
+        "recyclingTons": 40390,
+        "foodWasteTons": 5478,
+        "bulkyWasteTons": 1173
+      },
+      "sourceFields": {
+        "統計期": "106年 9月",
+        "一般垃圾/全月清運量[公噸]": "17226",
+        "一般垃圾/每日清運量[公噸]": "574",
+        "資源回收量[公噸]": "40390",
+        "廚餘回收再利用量[公噸]": "5478",
+        "巨大垃圾回收再利用量[公噸]": "1173"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-10",
+      "year": 2017,
+      "month": 10,
+      "periodRaw": "106年 10月",
+      "metrics": {
+        "garbageTons": 16011,
+        "dailyGarbageTons": 516,
+        "recyclingTons": 40396,
+        "foodWasteTons": 5502,
+        "bulkyWasteTons": 1162
+      },
+      "sourceFields": {
+        "統計期": "106年 10月",
+        "一般垃圾/全月清運量[公噸]": "16011",
+        "一般垃圾/每日清運量[公噸]": "516",
+        "資源回收量[公噸]": "40396",
+        "廚餘回收再利用量[公噸]": "5502",
+        "巨大垃圾回收再利用量[公噸]": "1162"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-11",
+      "year": 2017,
+      "month": 11,
+      "periodRaw": "106年 11月",
+      "metrics": {
+        "garbageTons": 15042,
+        "dailyGarbageTons": 501,
+        "recyclingTons": 37923,
+        "foodWasteTons": 5342,
+        "bulkyWasteTons": 1314
+      },
+      "sourceFields": {
+        "統計期": "106年 11月",
+        "一般垃圾/全月清運量[公噸]": "15042",
+        "一般垃圾/每日清運量[公噸]": "501",
+        "資源回收量[公噸]": "37923",
+        "廚餘回收再利用量[公噸]": "5342",
+        "巨大垃圾回收再利用量[公噸]": "1314"
+      }
+    },
+    {
+      "id": "monthly-waste-2017-12",
+      "year": 2017,
+      "month": 12,
+      "periodRaw": "106年 12月",
+      "metrics": {
+        "garbageTons": 14315,
+        "dailyGarbageTons": 462,
+        "recyclingTons": 38534,
+        "foodWasteTons": 5204,
+        "bulkyWasteTons": 1184
+      },
+      "sourceFields": {
+        "統計期": "106年 12月",
+        "一般垃圾/全月清運量[公噸]": "14315",
+        "一般垃圾/每日清運量[公噸]": "462",
+        "資源回收量[公噸]": "38534",
+        "廚餘回收再利用量[公噸]": "5204",
+        "巨大垃圾回收再利用量[公噸]": "1184"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-01",
+      "year": 2018,
+      "month": 1,
+      "periodRaw": "107年 1月",
+      "metrics": {
+        "garbageTons": 17710,
+        "dailyGarbageTons": 571,
+        "recyclingTons": 41363,
+        "foodWasteTons": 5452,
+        "bulkyWasteTons": 1220
+      },
+      "sourceFields": {
+        "統計期": "107年 1月",
+        "一般垃圾/全月清運量[公噸]": "17710",
+        "一般垃圾/每日清運量[公噸]": "571",
+        "資源回收量[公噸]": "41363",
+        "廚餘回收再利用量[公噸]": "5452",
+        "巨大垃圾回收再利用量[公噸]": "1220"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-02",
+      "year": 2018,
+      "month": 2,
+      "periodRaw": "107年 2月",
+      "metrics": {
+        "garbageTons": 15723,
+        "dailyGarbageTons": 562,
+        "recyclingTons": 39146,
+        "foodWasteTons": 5075,
+        "bulkyWasteTons": 1020
+      },
+      "sourceFields": {
+        "統計期": "107年 2月",
+        "一般垃圾/全月清運量[公噸]": "15723",
+        "一般垃圾/每日清運量[公噸]": "562",
+        "資源回收量[公噸]": "39146",
+        "廚餘回收再利用量[公噸]": "5075",
+        "巨大垃圾回收再利用量[公噸]": "1020"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-03",
+      "year": 2018,
+      "month": 3,
+      "periodRaw": "107年 3月",
+      "metrics": {
+        "garbageTons": 16094,
+        "dailyGarbageTons": 519,
+        "recyclingTons": 38609,
+        "foodWasteTons": 5899,
+        "bulkyWasteTons": 903
+      },
+      "sourceFields": {
+        "統計期": "107年 3月",
+        "一般垃圾/全月清運量[公噸]": "16094",
+        "一般垃圾/每日清運量[公噸]": "519",
+        "資源回收量[公噸]": "38609",
+        "廚餘回收再利用量[公噸]": "5899",
+        "巨大垃圾回收再利用量[公噸]": "903"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-04",
+      "year": 2018,
+      "month": 4,
+      "periodRaw": "107年 4月",
+      "metrics": {
+        "garbageTons": 18870,
+        "dailyGarbageTons": 629,
+        "recyclingTons": 42109,
+        "foodWasteTons": 5581,
+        "bulkyWasteTons": 932
+      },
+      "sourceFields": {
+        "統計期": "107年 4月",
+        "一般垃圾/全月清運量[公噸]": "18870",
+        "一般垃圾/每日清運量[公噸]": "629",
+        "資源回收量[公噸]": "42109",
+        "廚餘回收再利用量[公噸]": "5581",
+        "巨大垃圾回收再利用量[公噸]": "932"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-05",
+      "year": 2018,
+      "month": 5,
+      "periodRaw": "107年 5月",
+      "metrics": {
+        "garbageTons": 18709,
+        "dailyGarbageTons": 604,
+        "recyclingTons": 44428,
+        "foodWasteTons": 6524,
+        "bulkyWasteTons": 997
+      },
+      "sourceFields": {
+        "統計期": "107年 5月",
+        "一般垃圾/全月清運量[公噸]": "18709",
+        "一般垃圾/每日清運量[公噸]": "604",
+        "資源回收量[公噸]": "44428",
+        "廚餘回收再利用量[公噸]": "6524",
+        "巨大垃圾回收再利用量[公噸]": "997"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-06",
+      "year": 2018,
+      "month": 6,
+      "periodRaw": "107年 6月",
+      "metrics": {
+        "garbageTons": 15905,
+        "dailyGarbageTons": 530,
+        "recyclingTons": 40379,
+        "foodWasteTons": 6560,
+        "bulkyWasteTons": 932
+      },
+      "sourceFields": {
+        "統計期": "107年 6月",
+        "一般垃圾/全月清運量[公噸]": "15905",
+        "一般垃圾/每日清運量[公噸]": "530",
+        "資源回收量[公噸]": "40379",
+        "廚餘回收再利用量[公噸]": "6560",
+        "巨大垃圾回收再利用量[公噸]": "932"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-07",
+      "year": 2018,
+      "month": 7,
+      "periodRaw": "107年 7月",
+      "metrics": {
+        "garbageTons": 16100,
+        "dailyGarbageTons": 519,
+        "recyclingTons": 39752,
+        "foodWasteTons": 6169,
+        "bulkyWasteTons": 1040
+      },
+      "sourceFields": {
+        "統計期": "107年 7月",
+        "一般垃圾/全月清運量[公噸]": "16100",
+        "一般垃圾/每日清運量[公噸]": "519",
+        "資源回收量[公噸]": "39752",
+        "廚餘回收再利用量[公噸]": "6169",
+        "巨大垃圾回收再利用量[公噸]": "1040"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-08",
+      "year": 2018,
+      "month": 8,
+      "periodRaw": "107年 8月",
+      "metrics": {
+        "garbageTons": 16778,
+        "dailyGarbageTons": 541,
+        "recyclingTons": 33510,
+        "foodWasteTons": 5690,
+        "bulkyWasteTons": 999
+      },
+      "sourceFields": {
+        "統計期": "107年 8月",
+        "一般垃圾/全月清運量[公噸]": "16778",
+        "一般垃圾/每日清運量[公噸]": "541",
+        "資源回收量[公噸]": "33510",
+        "廚餘回收再利用量[公噸]": "5690",
+        "巨大垃圾回收再利用量[公噸]": "999"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-09",
+      "year": 2018,
+      "month": 9,
+      "periodRaw": "107年 9月",
+      "metrics": {
+        "garbageTons": 16608,
+        "dailyGarbageTons": 554,
+        "recyclingTons": 32589,
+        "foodWasteTons": 5243,
+        "bulkyWasteTons": 1032
+      },
+      "sourceFields": {
+        "統計期": "107年 9月",
+        "一般垃圾/全月清運量[公噸]": "16608",
+        "一般垃圾/每日清運量[公噸]": "554",
+        "資源回收量[公噸]": "32589",
+        "廚餘回收再利用量[公噸]": "5243",
+        "巨大垃圾回收再利用量[公噸]": "1032"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-10",
+      "year": 2018,
+      "month": 10,
+      "periodRaw": "107年 10月",
+      "metrics": {
+        "garbageTons": 17098,
+        "dailyGarbageTons": 552,
+        "recyclingTons": 35909,
+        "foodWasteTons": 5459,
+        "bulkyWasteTons": 1137
+      },
+      "sourceFields": {
+        "統計期": "107年 10月",
+        "一般垃圾/全月清運量[公噸]": "17098",
+        "一般垃圾/每日清運量[公噸]": "552",
+        "資源回收量[公噸]": "35909",
+        "廚餘回收再利用量[公噸]": "5459",
+        "巨大垃圾回收再利用量[公噸]": "1137"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-11",
+      "year": 2018,
+      "month": 11,
+      "periodRaw": "107年 11月",
+      "metrics": {
+        "garbageTons": 18559,
+        "dailyGarbageTons": 619,
+        "recyclingTons": 36246,
+        "foodWasteTons": 5580,
+        "bulkyWasteTons": 815
+      },
+      "sourceFields": {
+        "統計期": "107年 11月",
+        "一般垃圾/全月清運量[公噸]": "18559",
+        "一般垃圾/每日清運量[公噸]": "619",
+        "資源回收量[公噸]": "36246",
+        "廚餘回收再利用量[公噸]": "5580",
+        "巨大垃圾回收再利用量[公噸]": "815"
+      }
+    },
+    {
+      "id": "monthly-waste-2018-12",
+      "year": 2018,
+      "month": 12,
+      "periodRaw": "107年 12月",
+      "metrics": {
+        "garbageTons": 22417,
+        "dailyGarbageTons": 723,
+        "recyclingTons": 34995,
+        "foodWasteTons": 5605,
+        "bulkyWasteTons": 806
+      },
+      "sourceFields": {
+        "統計期": "107年 12月",
+        "一般垃圾/全月清運量[公噸]": "22417",
+        "一般垃圾/每日清運量[公噸]": "723",
+        "資源回收量[公噸]": "34995",
+        "廚餘回收再利用量[公噸]": "5605",
+        "巨大垃圾回收再利用量[公噸]": "806"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-01",
+      "year": 2019,
+      "month": 1,
+      "periodRaw": "108年 1月",
+      "metrics": {
+        "garbageTons": 18628,
+        "dailyGarbageTons": 601,
+        "recyclingTons": 38016,
+        "foodWasteTons": 5683,
+        "bulkyWasteTons": 1373
+      },
+      "sourceFields": {
+        "統計期": "108年 1月",
+        "一般垃圾/全月清運量[公噸]": "18628",
+        "一般垃圾/每日清運量[公噸]": "601",
+        "資源回收量[公噸]": "38016",
+        "廚餘回收再利用量[公噸]": "5683",
+        "巨大垃圾回收再利用量[公噸]": "1373"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-02",
+      "year": 2019,
+      "month": 2,
+      "periodRaw": "108年 2月",
+      "metrics": {
+        "garbageTons": 18190,
+        "dailyGarbageTons": 650,
+        "recyclingTons": 37238,
+        "foodWasteTons": 4839,
+        "bulkyWasteTons": 780
+      },
+      "sourceFields": {
+        "統計期": "108年 2月",
+        "一般垃圾/全月清運量[公噸]": "18190",
+        "一般垃圾/每日清運量[公噸]": "650",
+        "資源回收量[公噸]": "37238",
+        "廚餘回收再利用量[公噸]": "4839",
+        "巨大垃圾回收再利用量[公噸]": "780"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-03",
+      "year": 2019,
+      "month": 3,
+      "periodRaw": "108年 3月",
+      "metrics": {
+        "garbageTons": 18186,
+        "dailyGarbageTons": 587,
+        "recyclingTons": 38416,
+        "foodWasteTons": 5387,
+        "bulkyWasteTons": 835
+      },
+      "sourceFields": {
+        "統計期": "108年 3月",
+        "一般垃圾/全月清運量[公噸]": "18186",
+        "一般垃圾/每日清運量[公噸]": "587",
+        "資源回收量[公噸]": "38416",
+        "廚餘回收再利用量[公噸]": "5387",
+        "巨大垃圾回收再利用量[公噸]": "835"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-04",
+      "year": 2019,
+      "month": 4,
+      "periodRaw": "108年 4月",
+      "metrics": {
+        "garbageTons": 19824,
+        "dailyGarbageTons": 661,
+        "recyclingTons": 40488,
+        "foodWasteTons": 5636,
+        "bulkyWasteTons": 955
+      },
+      "sourceFields": {
+        "統計期": "108年 4月",
+        "一般垃圾/全月清運量[公噸]": "19824",
+        "一般垃圾/每日清運量[公噸]": "661",
+        "資源回收量[公噸]": "40488",
+        "廚餘回收再利用量[公噸]": "5636",
+        "巨大垃圾回收再利用量[公噸]": "955"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-05",
+      "year": 2019,
+      "month": 5,
+      "periodRaw": "108年 5月",
+      "metrics": {
+        "garbageTons": 20516,
+        "dailyGarbageTons": 662,
+        "recyclingTons": 42398,
+        "foodWasteTons": 5734,
+        "bulkyWasteTons": 907
+      },
+      "sourceFields": {
+        "統計期": "108年 5月",
+        "一般垃圾/全月清運量[公噸]": "20516",
+        "一般垃圾/每日清運量[公噸]": "662",
+        "資源回收量[公噸]": "42398",
+        "廚餘回收再利用量[公噸]": "5734",
+        "巨大垃圾回收再利用量[公噸]": "907"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-06",
+      "year": 2019,
+      "month": 6,
+      "periodRaw": "108年 6月",
+      "metrics": {
+        "garbageTons": 21198,
+        "dailyGarbageTons": 707,
+        "recyclingTons": 40095,
+        "foodWasteTons": 5242,
+        "bulkyWasteTons": 922
+      },
+      "sourceFields": {
+        "統計期": "108年 6月",
+        "一般垃圾/全月清運量[公噸]": "21198",
+        "一般垃圾/每日清運量[公噸]": "707",
+        "資源回收量[公噸]": "40095",
+        "廚餘回收再利用量[公噸]": "5242",
+        "巨大垃圾回收再利用量[公噸]": "922"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-07",
+      "year": 2019,
+      "month": 7,
+      "periodRaw": "108年 7月",
+      "metrics": {
+        "garbageTons": 21618,
+        "dailyGarbageTons": 697,
+        "recyclingTons": 40641,
+        "foodWasteTons": 5294,
+        "bulkyWasteTons": 1177
+      },
+      "sourceFields": {
+        "統計期": "108年 7月",
+        "一般垃圾/全月清運量[公噸]": "21618",
+        "一般垃圾/每日清運量[公噸]": "697",
+        "資源回收量[公噸]": "40641",
+        "廚餘回收再利用量[公噸]": "5294",
+        "巨大垃圾回收再利用量[公噸]": "1177"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-08",
+      "year": 2019,
+      "month": 8,
+      "periodRaw": "108年 8月",
+      "metrics": {
+        "garbageTons": 21676,
+        "dailyGarbageTons": 699,
+        "recyclingTons": 41056,
+        "foodWasteTons": 5259,
+        "bulkyWasteTons": 723
+      },
+      "sourceFields": {
+        "統計期": "108年 8月",
+        "一般垃圾/全月清運量[公噸]": "21676",
+        "一般垃圾/每日清運量[公噸]": "699",
+        "資源回收量[公噸]": "41056",
+        "廚餘回收再利用量[公噸]": "5259",
+        "巨大垃圾回收再利用量[公噸]": "723"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-09",
+      "year": 2019,
+      "month": 9,
+      "periodRaw": "108年 9月",
+      "metrics": {
+        "garbageTons": 21455,
+        "dailyGarbageTons": 715,
+        "recyclingTons": 40042,
+        "foodWasteTons": 4385,
+        "bulkyWasteTons": 695
+      },
+      "sourceFields": {
+        "統計期": "108年 9月",
+        "一般垃圾/全月清運量[公噸]": "21455",
+        "一般垃圾/每日清運量[公噸]": "715",
+        "資源回收量[公噸]": "40042",
+        "廚餘回收再利用量[公噸]": "4385",
+        "巨大垃圾回收再利用量[公噸]": "695"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-10",
+      "year": 2019,
+      "month": 10,
+      "periodRaw": "108年 10月",
+      "metrics": {
+        "garbageTons": 21821,
+        "dailyGarbageTons": 704,
+        "recyclingTons": 40584,
+        "foodWasteTons": 4943,
+        "bulkyWasteTons": 777
+      },
+      "sourceFields": {
+        "統計期": "108年 10月",
+        "一般垃圾/全月清運量[公噸]": "21821",
+        "一般垃圾/每日清運量[公噸]": "704",
+        "資源回收量[公噸]": "40584",
+        "廚餘回收再利用量[公噸]": "4943",
+        "巨大垃圾回收再利用量[公噸]": "777"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-11",
+      "year": 2019,
+      "month": 11,
+      "periodRaw": "108年 11月",
+      "metrics": {
+        "garbageTons": 21603,
+        "dailyGarbageTons": 720,
+        "recyclingTons": 40079,
+        "foodWasteTons": 4656,
+        "bulkyWasteTons": 673
+      },
+      "sourceFields": {
+        "統計期": "108年 11月",
+        "一般垃圾/全月清運量[公噸]": "21603",
+        "一般垃圾/每日清運量[公噸]": "720",
+        "資源回收量[公噸]": "40079",
+        "廚餘回收再利用量[公噸]": "4656",
+        "巨大垃圾回收再利用量[公噸]": "673"
+      }
+    },
+    {
+      "id": "monthly-waste-2019-12",
+      "year": 2019,
+      "month": 12,
+      "periodRaw": "108年 12月",
+      "metrics": {
+        "garbageTons": 21747,
+        "dailyGarbageTons": 702,
+        "recyclingTons": 39849,
+        "foodWasteTons": 4792,
+        "bulkyWasteTons": 921
+      },
+      "sourceFields": {
+        "統計期": "108年 12月",
+        "一般垃圾/全月清運量[公噸]": "21747",
+        "一般垃圾/每日清運量[公噸]": "702",
+        "資源回收量[公噸]": "39849",
+        "廚餘回收再利用量[公噸]": "4792",
+        "巨大垃圾回收再利用量[公噸]": "921"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-01",
+      "year": 2020,
+      "month": 1,
+      "periodRaw": "109年 1月",
+      "metrics": {
+        "garbageTons": 24603,
+        "dailyGarbageTons": 794,
+        "recyclingTons": 42813,
+        "foodWasteTons": 4869,
+        "bulkyWasteTons": 1148
+      },
+      "sourceFields": {
+        "統計期": "109年 1月",
+        "一般垃圾/全月清運量[公噸]": "24603",
+        "一般垃圾/每日清運量[公噸]": "794",
+        "資源回收量[公噸]": "42813",
+        "廚餘回收再利用量[公噸]": "4869",
+        "巨大垃圾回收再利用量[公噸]": "1148"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-02",
+      "year": 2020,
+      "month": 2,
+      "periodRaw": "109年 2月",
+      "metrics": {
+        "garbageTons": 21231,
+        "dailyGarbageTons": 732,
+        "recyclingTons": 38361,
+        "foodWasteTons": 4706,
+        "bulkyWasteTons": 1023
+      },
+      "sourceFields": {
+        "統計期": "109年 2月",
+        "一般垃圾/全月清運量[公噸]": "21231",
+        "一般垃圾/每日清運量[公噸]": "732",
+        "資源回收量[公噸]": "38361",
+        "廚餘回收再利用量[公噸]": "4706",
+        "巨大垃圾回收再利用量[公噸]": "1023"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-03",
+      "year": 2020,
+      "month": 3,
+      "periodRaw": "109年 3月",
+      "metrics": {
+        "garbageTons": 21203,
+        "dailyGarbageTons": 684,
+        "recyclingTons": 39280,
+        "foodWasteTons": 5026,
+        "bulkyWasteTons": 1172
+      },
+      "sourceFields": {
+        "統計期": "109年 3月",
+        "一般垃圾/全月清運量[公噸]": "21203",
+        "一般垃圾/每日清運量[公噸]": "684",
+        "資源回收量[公噸]": "39280",
+        "廚餘回收再利用量[公噸]": "5026",
+        "巨大垃圾回收再利用量[公噸]": "1172"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-04",
+      "year": 2020,
+      "month": 4,
+      "periodRaw": "109年 4月",
+      "metrics": {
+        "garbageTons": 18103,
+        "dailyGarbageTons": 603,
+        "recyclingTons": 40971,
+        "foodWasteTons": 4959,
+        "bulkyWasteTons": 1116
+      },
+      "sourceFields": {
+        "統計期": "109年 4月",
+        "一般垃圾/全月清運量[公噸]": "18103",
+        "一般垃圾/每日清運量[公噸]": "603",
+        "資源回收量[公噸]": "40971",
+        "廚餘回收再利用量[公噸]": "4959",
+        "巨大垃圾回收再利用量[公噸]": "1116"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-05",
+      "year": 2020,
+      "month": 5,
+      "periodRaw": "109年 5月",
+      "metrics": {
+        "garbageTons": 18606,
+        "dailyGarbageTons": 600,
+        "recyclingTons": 43813,
+        "foodWasteTons": 5533,
+        "bulkyWasteTons": 1254
+      },
+      "sourceFields": {
+        "統計期": "109年 5月",
+        "一般垃圾/全月清運量[公噸]": "18606",
+        "一般垃圾/每日清運量[公噸]": "600",
+        "資源回收量[公噸]": "43813",
+        "廚餘回收再利用量[公噸]": "5533",
+        "巨大垃圾回收再利用量[公噸]": "1254"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-06",
+      "year": 2020,
+      "month": 6,
+      "periodRaw": "109年 6月",
+      "metrics": {
+        "garbageTons": 18699,
+        "dailyGarbageTons": 623,
+        "recyclingTons": 46645,
+        "foodWasteTons": 5370,
+        "bulkyWasteTons": 1357
+      },
+      "sourceFields": {
+        "統計期": "109年 6月",
+        "一般垃圾/全月清運量[公噸]": "18699",
+        "一般垃圾/每日清運量[公噸]": "623",
+        "資源回收量[公噸]": "46645",
+        "廚餘回收再利用量[公噸]": "5370",
+        "巨大垃圾回收再利用量[公噸]": "1357"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-07",
+      "year": 2020,
+      "month": 7,
+      "periodRaw": "109年 7月",
+      "metrics": {
+        "garbageTons": 18622,
+        "dailyGarbageTons": 601,
+        "recyclingTons": 47290,
+        "foodWasteTons": 5302,
+        "bulkyWasteTons": 1394
+      },
+      "sourceFields": {
+        "統計期": "109年 7月",
+        "一般垃圾/全月清運量[公噸]": "18622",
+        "一般垃圾/每日清運量[公噸]": "601",
+        "資源回收量[公噸]": "47290",
+        "廚餘回收再利用量[公噸]": "5302",
+        "巨大垃圾回收再利用量[公噸]": "1394"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-08",
+      "year": 2020,
+      "month": 8,
+      "periodRaw": "109年 8月",
+      "metrics": {
+        "garbageTons": 18792,
+        "dailyGarbageTons": 606,
+        "recyclingTons": 43634,
+        "foodWasteTons": 5131,
+        "bulkyWasteTons": 1209
+      },
+      "sourceFields": {
+        "統計期": "109年 8月",
+        "一般垃圾/全月清運量[公噸]": "18792",
+        "一般垃圾/每日清運量[公噸]": "606",
+        "資源回收量[公噸]": "43634",
+        "廚餘回收再利用量[公噸]": "5131",
+        "巨大垃圾回收再利用量[公噸]": "1209"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-09",
+      "year": 2020,
+      "month": 9,
+      "periodRaw": "109年 9月",
+      "metrics": {
+        "garbageTons": 17041,
+        "dailyGarbageTons": 568,
+        "recyclingTons": 39490,
+        "foodWasteTons": 4848,
+        "bulkyWasteTons": 963
+      },
+      "sourceFields": {
+        "統計期": "109年 9月",
+        "一般垃圾/全月清運量[公噸]": "17041",
+        "一般垃圾/每日清運量[公噸]": "568",
+        "資源回收量[公噸]": "39490",
+        "廚餘回收再利用量[公噸]": "4848",
+        "巨大垃圾回收再利用量[公噸]": "963"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-10",
+      "year": 2020,
+      "month": 10,
+      "periodRaw": "109年 10月",
+      "metrics": {
+        "garbageTons": 15842,
+        "dailyGarbageTons": 511,
+        "recyclingTons": 37297,
+        "foodWasteTons": 5185,
+        "bulkyWasteTons": 915
+      },
+      "sourceFields": {
+        "統計期": "109年 10月",
+        "一般垃圾/全月清運量[公噸]": "15842",
+        "一般垃圾/每日清運量[公噸]": "511",
+        "資源回收量[公噸]": "37297",
+        "廚餘回收再利用量[公噸]": "5185",
+        "巨大垃圾回收再利用量[公噸]": "915"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-11",
+      "year": 2020,
+      "month": 11,
+      "periodRaw": "109年 11月",
+      "metrics": {
+        "garbageTons": 15391,
+        "dailyGarbageTons": 513,
+        "recyclingTons": 35846,
+        "foodWasteTons": 5019,
+        "bulkyWasteTons": 886
+      },
+      "sourceFields": {
+        "統計期": "109年 11月",
+        "一般垃圾/全月清運量[公噸]": "15391",
+        "一般垃圾/每日清運量[公噸]": "513",
+        "資源回收量[公噸]": "35846",
+        "廚餘回收再利用量[公噸]": "5019",
+        "巨大垃圾回收再利用量[公噸]": "886"
+      }
+    },
+    {
+      "id": "monthly-waste-2020-12",
+      "year": 2020,
+      "month": 12,
+      "periodRaw": "109年 12月",
+      "metrics": {
+        "garbageTons": 17342,
+        "dailyGarbageTons": 559,
+        "recyclingTons": 39837,
+        "foodWasteTons": 5081,
+        "bulkyWasteTons": 1184
+      },
+      "sourceFields": {
+        "統計期": "109年 12月",
+        "一般垃圾/全月清運量[公噸]": "17342",
+        "一般垃圾/每日清運量[公噸]": "559",
+        "資源回收量[公噸]": "39837",
+        "廚餘回收再利用量[公噸]": "5081",
+        "巨大垃圾回收再利用量[公噸]": "1184"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-01",
+      "year": 2021,
+      "month": 1,
+      "periodRaw": "110年 1月",
+      "metrics": {
+        "garbageTons": 18589,
+        "dailyGarbageTons": 600,
+        "recyclingTons": 41421,
+        "foodWasteTons": 4624,
+        "bulkyWasteTons": 1115
+      },
+      "sourceFields": {
+        "統計期": "110年 1月",
+        "一般垃圾/全月清運量[公噸]": "18589",
+        "一般垃圾/每日清運量[公噸]": "600",
+        "資源回收量[公噸]": "41421",
+        "廚餘回收再利用量[公噸]": "4624",
+        "巨大垃圾回收再利用量[公噸]": "1115"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-02",
+      "year": 2021,
+      "month": 2,
+      "periodRaw": "110年 2月",
+      "metrics": {
+        "garbageTons": 20047,
+        "dailyGarbageTons": 716,
+        "recyclingTons": 44025,
+        "foodWasteTons": 4635,
+        "bulkyWasteTons": 970
+      },
+      "sourceFields": {
+        "統計期": "110年 2月",
+        "一般垃圾/全月清運量[公噸]": "20047",
+        "一般垃圾/每日清運量[公噸]": "716",
+        "資源回收量[公噸]": "44025",
+        "廚餘回收再利用量[公噸]": "4635",
+        "巨大垃圾回收再利用量[公噸]": "970"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-03",
+      "year": 2021,
+      "month": 3,
+      "periodRaw": "110年 3月",
+      "metrics": {
+        "garbageTons": 17154,
+        "dailyGarbageTons": 553,
+        "recyclingTons": 40165,
+        "foodWasteTons": 5125,
+        "bulkyWasteTons": 1150
+      },
+      "sourceFields": {
+        "統計期": "110年 3月",
+        "一般垃圾/全月清運量[公噸]": "17154",
+        "一般垃圾/每日清運量[公噸]": "553",
+        "資源回收量[公噸]": "40165",
+        "廚餘回收再利用量[公噸]": "5125",
+        "巨大垃圾回收再利用量[公噸]": "1150"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-04",
+      "year": 2021,
+      "month": 4,
+      "periodRaw": "110年 4月",
+      "metrics": {
+        "garbageTons": 17002,
+        "dailyGarbageTons": 567,
+        "recyclingTons": 39349,
+        "foodWasteTons": 5296,
+        "bulkyWasteTons": 807
+      },
+      "sourceFields": {
+        "統計期": "110年 4月",
+        "一般垃圾/全月清運量[公噸]": "17002",
+        "一般垃圾/每日清運量[公噸]": "567",
+        "資源回收量[公噸]": "39349",
+        "廚餘回收再利用量[公噸]": "5296",
+        "巨大垃圾回收再利用量[公噸]": "807"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-05",
+      "year": 2021,
+      "month": 5,
+      "periodRaw": "110年 5月",
+      "metrics": {
+        "garbageTons": 17526,
+        "dailyGarbageTons": 565,
+        "recyclingTons": 42038,
+        "foodWasteTons": 5922,
+        "bulkyWasteTons": 815
+      },
+      "sourceFields": {
+        "統計期": "110年 5月",
+        "一般垃圾/全月清運量[公噸]": "17526",
+        "一般垃圾/每日清運量[公噸]": "565",
+        "資源回收量[公噸]": "42038",
+        "廚餘回收再利用量[公噸]": "5922",
+        "巨大垃圾回收再利用量[公噸]": "815"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-06",
+      "year": 2021,
+      "month": 6,
+      "periodRaw": "110年 6月",
+      "metrics": {
+        "garbageTons": 17341,
+        "dailyGarbageTons": 578,
+        "recyclingTons": 42087,
+        "foodWasteTons": 5163,
+        "bulkyWasteTons": 815
+      },
+      "sourceFields": {
+        "統計期": "110年 6月",
+        "一般垃圾/全月清運量[公噸]": "17341",
+        "一般垃圾/每日清運量[公噸]": "578",
+        "資源回收量[公噸]": "42087",
+        "廚餘回收再利用量[公噸]": "5163",
+        "巨大垃圾回收再利用量[公噸]": "815"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-07",
+      "year": 2021,
+      "month": 7,
+      "periodRaw": "110年 7月",
+      "metrics": {
+        "garbageTons": 17153,
+        "dailyGarbageTons": 553,
+        "recyclingTons": 43651,
+        "foodWasteTons": 5211,
+        "bulkyWasteTons": 1264
+      },
+      "sourceFields": {
+        "統計期": "110年 7月",
+        "一般垃圾/全月清運量[公噸]": "17153",
+        "一般垃圾/每日清運量[公噸]": "553",
+        "資源回收量[公噸]": "43651",
+        "廚餘回收再利用量[公噸]": "5211",
+        "巨大垃圾回收再利用量[公噸]": "1264"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-08",
+      "year": 2021,
+      "month": 8,
+      "periodRaw": "110年 8月",
+      "metrics": {
+        "garbageTons": 17763,
+        "dailyGarbageTons": 573,
+        "recyclingTons": 42835,
+        "foodWasteTons": 4550,
+        "bulkyWasteTons": 1101
+      },
+      "sourceFields": {
+        "統計期": "110年 8月",
+        "一般垃圾/全月清運量[公噸]": "17763",
+        "一般垃圾/每日清運量[公噸]": "573",
+        "資源回收量[公噸]": "42835",
+        "廚餘回收再利用量[公噸]": "4550",
+        "巨大垃圾回收再利用量[公噸]": "1101"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-09",
+      "year": 2021,
+      "month": 9,
+      "periodRaw": "110年 9月",
+      "metrics": {
+        "garbageTons": 16999,
+        "dailyGarbageTons": 567,
+        "recyclingTons": 41983,
+        "foodWasteTons": 4191,
+        "bulkyWasteTons": 1124
+      },
+      "sourceFields": {
+        "統計期": "110年 9月",
+        "一般垃圾/全月清運量[公噸]": "16999",
+        "一般垃圾/每日清運量[公噸]": "567",
+        "資源回收量[公噸]": "41983",
+        "廚餘回收再利用量[公噸]": "4191",
+        "巨大垃圾回收再利用量[公噸]": "1124"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-10",
+      "year": 2021,
+      "month": 10,
+      "periodRaw": "110年 10月",
+      "metrics": {
+        "garbageTons": 15309,
+        "dailyGarbageTons": 494,
+        "recyclingTons": 38371,
+        "foodWasteTons": 4327,
+        "bulkyWasteTons": 859
+      },
+      "sourceFields": {
+        "統計期": "110年 10月",
+        "一般垃圾/全月清運量[公噸]": "15309",
+        "一般垃圾/每日清運量[公噸]": "494",
+        "資源回收量[公噸]": "38371",
+        "廚餘回收再利用量[公噸]": "4327",
+        "巨大垃圾回收再利用量[公噸]": "859"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-11",
+      "year": 2021,
+      "month": 11,
+      "periodRaw": "110年 11月",
+      "metrics": {
+        "garbageTons": 16250,
+        "dailyGarbageTons": 542,
+        "recyclingTons": 37954,
+        "foodWasteTons": 4262,
+        "bulkyWasteTons": 899
+      },
+      "sourceFields": {
+        "統計期": "110年 11月",
+        "一般垃圾/全月清運量[公噸]": "16250",
+        "一般垃圾/每日清運量[公噸]": "542",
+        "資源回收量[公噸]": "37954",
+        "廚餘回收再利用量[公噸]": "4262",
+        "巨大垃圾回收再利用量[公噸]": "899"
+      }
+    },
+    {
+      "id": "monthly-waste-2021-12",
+      "year": 2021,
+      "month": 12,
+      "periodRaw": "110年 12月",
+      "metrics": {
+        "garbageTons": 17320,
+        "dailyGarbageTons": 559,
+        "recyclingTons": 39524,
+        "foodWasteTons": 4231,
+        "bulkyWasteTons": 1024
+      },
+      "sourceFields": {
+        "統計期": "110年 12月",
+        "一般垃圾/全月清運量[公噸]": "17320",
+        "一般垃圾/每日清運量[公噸]": "559",
+        "資源回收量[公噸]": "39524",
+        "廚餘回收再利用量[公噸]": "4231",
+        "巨大垃圾回收再利用量[公噸]": "1024"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-01",
+      "year": 2022,
+      "month": 1,
+      "periodRaw": "111年 1月",
+      "metrics": {
+        "garbageTons": 22004,
+        "dailyGarbageTons": 710,
+        "recyclingTons": 46239,
+        "foodWasteTons": 4649,
+        "bulkyWasteTons": 1282
+      },
+      "sourceFields": {
+        "統計期": "111年 1月",
+        "一般垃圾/全月清運量[公噸]": "22004",
+        "一般垃圾/每日清運量[公噸]": "710",
+        "資源回收量[公噸]": "46239",
+        "廚餘回收再利用量[公噸]": "4649",
+        "巨大垃圾回收再利用量[公噸]": "1282"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-02",
+      "year": 2022,
+      "month": 2,
+      "periodRaw": "111年 2月",
+      "metrics": {
+        "garbageTons": 16109,
+        "dailyGarbageTons": 575,
+        "recyclingTons": 39272,
+        "foodWasteTons": 3657,
+        "bulkyWasteTons": 651
+      },
+      "sourceFields": {
+        "統計期": "111年 2月",
+        "一般垃圾/全月清運量[公噸]": "16109",
+        "一般垃圾/每日清運量[公噸]": "575",
+        "資源回收量[公噸]": "39272",
+        "廚餘回收再利用量[公噸]": "3657",
+        "巨大垃圾回收再利用量[公噸]": "651"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-03",
+      "year": 2022,
+      "month": 3,
+      "periodRaw": "111年 3月",
+      "metrics": {
+        "garbageTons": 18941,
+        "dailyGarbageTons": 611,
+        "recyclingTons": 44017,
+        "foodWasteTons": 4332,
+        "bulkyWasteTons": 1168
+      },
+      "sourceFields": {
+        "統計期": "111年 3月",
+        "一般垃圾/全月清運量[公噸]": "18941",
+        "一般垃圾/每日清運量[公噸]": "611",
+        "資源回收量[公噸]": "44017",
+        "廚餘回收再利用量[公噸]": "4332",
+        "巨大垃圾回收再利用量[公噸]": "1168"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-04",
+      "year": 2022,
+      "month": 4,
+      "periodRaw": "111年 4月",
+      "metrics": {
+        "garbageTons": 18783,
+        "dailyGarbageTons": 626,
+        "recyclingTons": 45451,
+        "foodWasteTons": 4337,
+        "bulkyWasteTons": 1000
+      },
+      "sourceFields": {
+        "統計期": "111年 4月",
+        "一般垃圾/全月清運量[公噸]": "18783",
+        "一般垃圾/每日清運量[公噸]": "626",
+        "資源回收量[公噸]": "45451",
+        "廚餘回收再利用量[公噸]": "4337",
+        "巨大垃圾回收再利用量[公噸]": "1000"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-05",
+      "year": 2022,
+      "month": 5,
+      "periodRaw": "111年 5月",
+      "metrics": {
+        "garbageTons": 19057,
+        "dailyGarbageTons": 615,
+        "recyclingTons": 43073,
+        "foodWasteTons": 4593,
+        "bulkyWasteTons": 902
+      },
+      "sourceFields": {
+        "統計期": "111年 5月",
+        "一般垃圾/全月清運量[公噸]": "19057",
+        "一般垃圾/每日清運量[公噸]": "615",
+        "資源回收量[公噸]": "43073",
+        "廚餘回收再利用量[公噸]": "4593",
+        "巨大垃圾回收再利用量[公噸]": "902"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-06",
+      "year": 2022,
+      "month": 6,
+      "periodRaw": "111年 6月",
+      "metrics": {
+        "garbageTons": 15364,
+        "dailyGarbageTons": 512,
+        "recyclingTons": 40192,
+        "foodWasteTons": 4416,
+        "bulkyWasteTons": 1093
+      },
+      "sourceFields": {
+        "統計期": "111年 6月",
+        "一般垃圾/全月清運量[公噸]": "15364",
+        "一般垃圾/每日清運量[公噸]": "512",
+        "資源回收量[公噸]": "40192",
+        "廚餘回收再利用量[公噸]": "4416",
+        "巨大垃圾回收再利用量[公噸]": "1093"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-07",
+      "year": 2022,
+      "month": 7,
+      "periodRaw": "111年 7月",
+      "metrics": {
+        "garbageTons": 15029,
+        "dailyGarbageTons": 485,
+        "recyclingTons": 39669,
+        "foodWasteTons": 4470,
+        "bulkyWasteTons": 1062
+      },
+      "sourceFields": {
+        "統計期": "111年 7月",
+        "一般垃圾/全月清運量[公噸]": "15029",
+        "一般垃圾/每日清運量[公噸]": "485",
+        "資源回收量[公噸]": "39669",
+        "廚餘回收再利用量[公噸]": "4470",
+        "巨大垃圾回收再利用量[公噸]": "1062"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-08",
+      "year": 2022,
+      "month": 8,
+      "periodRaw": "111年 8月",
+      "metrics": {
+        "garbageTons": 14383,
+        "dailyGarbageTons": 464,
+        "recyclingTons": 39314,
+        "foodWasteTons": 4450,
+        "bulkyWasteTons": 1010
+      },
+      "sourceFields": {
+        "統計期": "111年 8月",
+        "一般垃圾/全月清運量[公噸]": "14383",
+        "一般垃圾/每日清運量[公噸]": "464",
+        "資源回收量[公噸]": "39314",
+        "廚餘回收再利用量[公噸]": "4450",
+        "巨大垃圾回收再利用量[公噸]": "1010"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-09",
+      "year": 2022,
+      "month": 9,
+      "periodRaw": "111年 9月",
+      "metrics": {
+        "garbageTons": 14571,
+        "dailyGarbageTons": 486,
+        "recyclingTons": 39942,
+        "foodWasteTons": 4229,
+        "bulkyWasteTons": 840
+      },
+      "sourceFields": {
+        "統計期": "111年 9月",
+        "一般垃圾/全月清運量[公噸]": "14571",
+        "一般垃圾/每日清運量[公噸]": "486",
+        "資源回收量[公噸]": "39942",
+        "廚餘回收再利用量[公噸]": "4229",
+        "巨大垃圾回收再利用量[公噸]": "840"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-10",
+      "year": 2022,
+      "month": 10,
+      "periodRaw": "111年 10月",
+      "metrics": {
+        "garbageTons": 17426,
+        "dailyGarbageTons": 562,
+        "recyclingTons": 46234,
+        "foodWasteTons": 4112,
+        "bulkyWasteTons": 901
+      },
+      "sourceFields": {
+        "統計期": "111年 10月",
+        "一般垃圾/全月清運量[公噸]": "17426",
+        "一般垃圾/每日清運量[公噸]": "562",
+        "資源回收量[公噸]": "46234",
+        "廚餘回收再利用量[公噸]": "4112",
+        "巨大垃圾回收再利用量[公噸]": "901"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-11",
+      "year": 2022,
+      "month": 11,
+      "periodRaw": "111年 11月",
+      "metrics": {
+        "garbageTons": 17234,
+        "dailyGarbageTons": 574,
+        "recyclingTons": 42718,
+        "foodWasteTons": 4009,
+        "bulkyWasteTons": 949
+      },
+      "sourceFields": {
+        "統計期": "111年 11月",
+        "一般垃圾/全月清運量[公噸]": "17234",
+        "一般垃圾/每日清運量[公噸]": "574",
+        "資源回收量[公噸]": "42718",
+        "廚餘回收再利用量[公噸]": "4009",
+        "巨大垃圾回收再利用量[公噸]": "949"
+      }
+    },
+    {
+      "id": "monthly-waste-2022-12",
+      "year": 2022,
+      "month": 12,
+      "periodRaw": "111年 12月",
+      "metrics": {
+        "garbageTons": 19854,
+        "dailyGarbageTons": 640,
+        "recyclingTons": 41983,
+        "foodWasteTons": 4161,
+        "bulkyWasteTons": 1126
+      },
+      "sourceFields": {
+        "統計期": "111年 12月",
+        "一般垃圾/全月清運量[公噸]": "19854",
+        "一般垃圾/每日清運量[公噸]": "640",
+        "資源回收量[公噸]": "41983",
+        "廚餘回收再利用量[公噸]": "4161",
+        "巨大垃圾回收再利用量[公噸]": "1126"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-01",
+      "year": 2023,
+      "month": 1,
+      "periodRaw": "112年 1月",
+      "metrics": {
+        "garbageTons": 31304,
+        "dailyGarbageTons": 1010,
+        "recyclingTons": 48124,
+        "foodWasteTons": 3994,
+        "bulkyWasteTons": 1006
+      },
+      "sourceFields": {
+        "統計期": "112年 1月",
+        "一般垃圾/全月清運量[公噸]": "31304",
+        "一般垃圾/每日清運量[公噸]": "1010",
+        "資源回收量[公噸]": "48124",
+        "廚餘回收再利用量[公噸]": "3994",
+        "巨大垃圾回收再利用量[公噸]": "1006"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-02",
+      "year": 2023,
+      "month": 2,
+      "periodRaw": "112年 2月",
+      "metrics": {
+        "garbageTons": 24942,
+        "dailyGarbageTons": 891,
+        "recyclingTons": 38374,
+        "foodWasteTons": 3705,
+        "bulkyWasteTons": 872
+      },
+      "sourceFields": {
+        "統計期": "112年 2月",
+        "一般垃圾/全月清運量[公噸]": "24942",
+        "一般垃圾/每日清運量[公噸]": "891",
+        "資源回收量[公噸]": "38374",
+        "廚餘回收再利用量[公噸]": "3705",
+        "巨大垃圾回收再利用量[公噸]": "872"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-03",
+      "year": 2023,
+      "month": 3,
+      "periodRaw": "112年 3月",
+      "metrics": {
+        "garbageTons": 26378,
+        "dailyGarbageTons": 851,
+        "recyclingTons": 46325,
+        "foodWasteTons": 4029,
+        "bulkyWasteTons": 1081
+      },
+      "sourceFields": {
+        "統計期": "112年 3月",
+        "一般垃圾/全月清運量[公噸]": "26378",
+        "一般垃圾/每日清運量[公噸]": "851",
+        "資源回收量[公噸]": "46325",
+        "廚餘回收再利用量[公噸]": "4029",
+        "巨大垃圾回收再利用量[公噸]": "1081"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-04",
+      "year": 2023,
+      "month": 4,
+      "periodRaw": "112年 4月",
+      "metrics": {
+        "garbageTons": 20515,
+        "dailyGarbageTons": 684,
+        "recyclingTons": 38783,
+        "foodWasteTons": 4048,
+        "bulkyWasteTons": 819
+      },
+      "sourceFields": {
+        "統計期": "112年 4月",
+        "一般垃圾/全月清運量[公噸]": "20515",
+        "一般垃圾/每日清運量[公噸]": "684",
+        "資源回收量[公噸]": "38783",
+        "廚餘回收再利用量[公噸]": "4048",
+        "巨大垃圾回收再利用量[公噸]": "819"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-05",
+      "year": 2023,
+      "month": 5,
+      "periodRaw": "112年 5月",
+      "metrics": {
+        "garbageTons": 25604,
+        "dailyGarbageTons": 826,
+        "recyclingTons": 51114,
+        "foodWasteTons": 4321,
+        "bulkyWasteTons": 1005
+      },
+      "sourceFields": {
+        "統計期": "112年 5月",
+        "一般垃圾/全月清運量[公噸]": "25604",
+        "一般垃圾/每日清運量[公噸]": "826",
+        "資源回收量[公噸]": "51114",
+        "廚餘回收再利用量[公噸]": "4321",
+        "巨大垃圾回收再利用量[公噸]": "1005"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-06",
+      "year": 2023,
+      "month": 6,
+      "periodRaw": "112年 6月",
+      "metrics": {
+        "garbageTons": 23900,
+        "dailyGarbageTons": 797,
+        "recyclingTons": 61279,
+        "foodWasteTons": 4507,
+        "bulkyWasteTons": 1054
+      },
+      "sourceFields": {
+        "統計期": "112年 6月",
+        "一般垃圾/全月清運量[公噸]": "23900",
+        "一般垃圾/每日清運量[公噸]": "797",
+        "資源回收量[公噸]": "61279",
+        "廚餘回收再利用量[公噸]": "4507",
+        "巨大垃圾回收再利用量[公噸]": "1054"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-07",
+      "year": 2023,
+      "month": 7,
+      "periodRaw": "112年 7月",
+      "metrics": {
+        "garbageTons": 23102,
+        "dailyGarbageTons": 745,
+        "recyclingTons": 51429,
+        "foodWasteTons": 4362,
+        "bulkyWasteTons": 1081
+      },
+      "sourceFields": {
+        "統計期": "112年 7月",
+        "一般垃圾/全月清運量[公噸]": "23102",
+        "一般垃圾/每日清運量[公噸]": "745",
+        "資源回收量[公噸]": "51429",
+        "廚餘回收再利用量[公噸]": "4362",
+        "巨大垃圾回收再利用量[公噸]": "1081"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-08",
+      "year": 2023,
+      "month": 8,
+      "periodRaw": "112年 8月",
+      "metrics": {
+        "garbageTons": 23378,
+        "dailyGarbageTons": 754,
+        "recyclingTons": 53382,
+        "foodWasteTons": 4052,
+        "bulkyWasteTons": 1057
+      },
+      "sourceFields": {
+        "統計期": "112年 8月",
+        "一般垃圾/全月清運量[公噸]": "23378",
+        "一般垃圾/每日清運量[公噸]": "754",
+        "資源回收量[公噸]": "53382",
+        "廚餘回收再利用量[公噸]": "4052",
+        "巨大垃圾回收再利用量[公噸]": "1057"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-09",
+      "year": 2023,
+      "month": 9,
+      "periodRaw": "112年 9月",
+      "metrics": {
+        "garbageTons": 23070,
+        "dailyGarbageTons": 769,
+        "recyclingTons": 64680,
+        "foodWasteTons": 3720,
+        "bulkyWasteTons": 850
+      },
+      "sourceFields": {
+        "統計期": "112年 9月",
+        "一般垃圾/全月清運量[公噸]": "23070",
+        "一般垃圾/每日清運量[公噸]": "769",
+        "資源回收量[公噸]": "64680",
+        "廚餘回收再利用量[公噸]": "3720",
+        "巨大垃圾回收再利用量[公噸]": "850"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-10",
+      "year": 2023,
+      "month": 10,
+      "periodRaw": "112年 10月",
+      "metrics": {
+        "garbageTons": 24120,
+        "dailyGarbageTons": 778,
+        "recyclingTons": 64690,
+        "foodWasteTons": 3735,
+        "bulkyWasteTons": 899
+      },
+      "sourceFields": {
+        "統計期": "112年 10月",
+        "一般垃圾/全月清運量[公噸]": "24120",
+        "一般垃圾/每日清運量[公噸]": "778",
+        "資源回收量[公噸]": "64690",
+        "廚餘回收再利用量[公噸]": "3735",
+        "巨大垃圾回收再利用量[公噸]": "899"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-11",
+      "year": 2023,
+      "month": 11,
+      "periodRaw": "112年 11月",
+      "metrics": {
+        "garbageTons": 21938,
+        "dailyGarbageTons": 731,
+        "recyclingTons": 64757,
+        "foodWasteTons": 3571,
+        "bulkyWasteTons": 905
+      },
+      "sourceFields": {
+        "統計期": "112年 11月",
+        "一般垃圾/全月清運量[公噸]": "21938",
+        "一般垃圾/每日清運量[公噸]": "731",
+        "資源回收量[公噸]": "64757",
+        "廚餘回收再利用量[公噸]": "3571",
+        "巨大垃圾回收再利用量[公噸]": "905"
+      }
+    },
+    {
+      "id": "monthly-waste-2023-12",
+      "year": 2023,
+      "month": 12,
+      "periodRaw": "112年 12月",
+      "metrics": {
+        "garbageTons": 26022,
+        "dailyGarbageTons": 839,
+        "recyclingTons": 64771,
+        "foodWasteTons": 3701,
+        "bulkyWasteTons": 922
+      },
+      "sourceFields": {
+        "統計期": "112年 12月",
+        "一般垃圾/全月清運量[公噸]": "26022",
+        "一般垃圾/每日清運量[公噸]": "839",
+        "資源回收量[公噸]": "64771",
+        "廚餘回收再利用量[公噸]": "3701",
+        "巨大垃圾回收再利用量[公噸]": "922"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-01",
+      "year": 2024,
+      "month": 1,
+      "periodRaw": "113年 1月",
+      "metrics": {
+        "garbageTons": 28197,
+        "dailyGarbageTons": 910,
+        "recyclingTons": 61695,
+        "foodWasteTons": 3793,
+        "bulkyWasteTons": 1079
+      },
+      "sourceFields": {
+        "統計期": "113年 1月",
+        "一般垃圾/全月清運量[公噸]": "28197",
+        "一般垃圾/每日清運量[公噸]": "910",
+        "資源回收量[公噸]": "61695",
+        "廚餘回收再利用量[公噸]": "3793",
+        "巨大垃圾回收再利用量[公噸]": "1079"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-02",
+      "year": 2024,
+      "month": 2,
+      "periodRaw": "113年 2月",
+      "metrics": {
+        "garbageTons": 31454,
+        "dailyGarbageTons": 1085,
+        "recyclingTons": 64346,
+        "foodWasteTons": 3804,
+        "bulkyWasteTons": 785
+      },
+      "sourceFields": {
+        "統計期": "113年 2月",
+        "一般垃圾/全月清運量[公噸]": "31454",
+        "一般垃圾/每日清運量[公噸]": "1085",
+        "資源回收量[公噸]": "64346",
+        "廚餘回收再利用量[公噸]": "3804",
+        "巨大垃圾回收再利用量[公噸]": "785"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-03",
+      "year": 2024,
+      "month": 3,
+      "periodRaw": "113年 3月",
+      "metrics": {
+        "garbageTons": 27547,
+        "dailyGarbageTons": 889,
+        "recyclingTons": 60891,
+        "foodWasteTons": 3744,
+        "bulkyWasteTons": 939
+      },
+      "sourceFields": {
+        "統計期": "113年 3月",
+        "一般垃圾/全月清運量[公噸]": "27547",
+        "一般垃圾/每日清運量[公噸]": "889",
+        "資源回收量[公噸]": "60891",
+        "廚餘回收再利用量[公噸]": "3744",
+        "巨大垃圾回收再利用量[公噸]": "939"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-04",
+      "year": 2024,
+      "month": 4,
+      "periodRaw": "113年 4月",
+      "metrics": {
+        "garbageTons": 29050,
+        "dailyGarbageTons": 968,
+        "recyclingTons": 65144,
+        "foodWasteTons": 4080,
+        "bulkyWasteTons": 1159
+      },
+      "sourceFields": {
+        "統計期": "113年 4月",
+        "一般垃圾/全月清運量[公噸]": "29050",
+        "一般垃圾/每日清運量[公噸]": "968",
+        "資源回收量[公噸]": "65144",
+        "廚餘回收再利用量[公噸]": "4080",
+        "巨大垃圾回收再利用量[公噸]": "1159"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-05",
+      "year": 2024,
+      "month": 5,
+      "periodRaw": "113年 5月",
+      "metrics": {
+        "garbageTons": 26787,
+        "dailyGarbageTons": 864,
+        "recyclingTons": 60688,
+        "foodWasteTons": 4165,
+        "bulkyWasteTons": 1070
+      },
+      "sourceFields": {
+        "統計期": "113年 5月",
+        "一般垃圾/全月清運量[公噸]": "26787",
+        "一般垃圾/每日清運量[公噸]": "864",
+        "資源回收量[公噸]": "60688",
+        "廚餘回收再利用量[公噸]": "4165",
+        "巨大垃圾回收再利用量[公噸]": "1070"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-06",
+      "year": 2024,
+      "month": 6,
+      "periodRaw": "113年 6月",
+      "metrics": {
+        "garbageTons": 22945,
+        "dailyGarbageTons": 765,
+        "recyclingTons": 56101,
+        "foodWasteTons": 4132,
+        "bulkyWasteTons": 971
+      },
+      "sourceFields": {
+        "統計期": "113年 6月",
+        "一般垃圾/全月清運量[公噸]": "22945",
+        "一般垃圾/每日清運量[公噸]": "765",
+        "資源回收量[公噸]": "56101",
+        "廚餘回收再利用量[公噸]": "4132",
+        "巨大垃圾回收再利用量[公噸]": "971"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-07",
+      "year": 2024,
+      "month": 7,
+      "periodRaw": "113年 7月",
+      "metrics": {
+        "garbageTons": 23889,
+        "dailyGarbageTons": 771,
+        "recyclingTons": 55278,
+        "foodWasteTons": 3947,
+        "bulkyWasteTons": 1128
+      },
+      "sourceFields": {
+        "統計期": "113年 7月",
+        "一般垃圾/全月清運量[公噸]": "23889",
+        "一般垃圾/每日清運量[公噸]": "771",
+        "資源回收量[公噸]": "55278",
+        "廚餘回收再利用量[公噸]": "3947",
+        "巨大垃圾回收再利用量[公噸]": "1128"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-08",
+      "year": 2024,
+      "month": 8,
+      "periodRaw": "113年 8月",
+      "metrics": {
+        "garbageTons": 32606,
+        "dailyGarbageTons": 1052,
+        "recyclingTons": 69404,
+        "foodWasteTons": 3735,
+        "bulkyWasteTons": 1094
+      },
+      "sourceFields": {
+        "統計期": "113年 8月",
+        "一般垃圾/全月清運量[公噸]": "32606",
+        "一般垃圾/每日清運量[公噸]": "1052",
+        "資源回收量[公噸]": "69404",
+        "廚餘回收再利用量[公噸]": "3735",
+        "巨大垃圾回收再利用量[公噸]": "1094"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-09",
+      "year": 2024,
+      "month": 9,
+      "periodRaw": "113年 9月",
+      "metrics": {
+        "garbageTons": 19916,
+        "dailyGarbageTons": 664,
+        "recyclingTons": 51132,
+        "foodWasteTons": 3453,
+        "bulkyWasteTons": 992
+      },
+      "sourceFields": {
+        "統計期": "113年 9月",
+        "一般垃圾/全月清運量[公噸]": "19916",
+        "一般垃圾/每日清運量[公噸]": "664",
+        "資源回收量[公噸]": "51132",
+        "廚餘回收再利用量[公噸]": "3453",
+        "巨大垃圾回收再利用量[公噸]": "992"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-10",
+      "year": 2024,
+      "month": 10,
+      "periodRaw": "113年 10月",
+      "metrics": {
+        "garbageTons": 22140,
+        "dailyGarbageTons": 714,
+        "recyclingTons": 49514,
+        "foodWasteTons": 3395,
+        "bulkyWasteTons": 944
+      },
+      "sourceFields": {
+        "統計期": "113年 10月",
+        "一般垃圾/全月清運量[公噸]": "22140",
+        "一般垃圾/每日清運量[公噸]": "714",
+        "資源回收量[公噸]": "49514",
+        "廚餘回收再利用量[公噸]": "3395",
+        "巨大垃圾回收再利用量[公噸]": "944"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-11",
+      "year": 2024,
+      "month": 11,
+      "periodRaw": "113年 11月",
+      "metrics": {
+        "garbageTons": 29756,
+        "dailyGarbageTons": 992,
+        "recyclingTons": 64536,
+        "foodWasteTons": 3471,
+        "bulkyWasteTons": 1016
+      },
+      "sourceFields": {
+        "統計期": "113年 11月",
+        "一般垃圾/全月清運量[公噸]": "29756",
+        "一般垃圾/每日清運量[公噸]": "992",
+        "資源回收量[公噸]": "64536",
+        "廚餘回收再利用量[公噸]": "3471",
+        "巨大垃圾回收再利用量[公噸]": "1016"
+      }
+    },
+    {
+      "id": "monthly-waste-2024-12",
+      "year": 2024,
+      "month": 12,
+      "periodRaw": "113年 12月",
+      "metrics": {
+        "garbageTons": 25056,
+        "dailyGarbageTons": 808,
+        "recyclingTons": 56919,
+        "foodWasteTons": 3362,
+        "bulkyWasteTons": 1119
+      },
+      "sourceFields": {
+        "統計期": "113年 12月",
+        "一般垃圾/全月清運量[公噸]": "25056",
+        "一般垃圾/每日清運量[公噸]": "808",
+        "資源回收量[公噸]": "56919",
+        "廚餘回收再利用量[公噸]": "3362",
+        "巨大垃圾回收再利用量[公噸]": "1119"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-01",
+      "year": 2025,
+      "month": 1,
+      "periodRaw": "114年 1月",
+      "metrics": {
+        "garbageTons": 29240,
+        "dailyGarbageTons": 943,
+        "recyclingTons": 65755,
+        "foodWasteTons": 3383,
+        "bulkyWasteTons": 1005
+      },
+      "sourceFields": {
+        "統計期": "114年 1月",
+        "一般垃圾/全月清運量[公噸]": "29240",
+        "一般垃圾/每日清運量[公噸]": "943",
+        "資源回收量[公噸]": "65755",
+        "廚餘回收再利用量[公噸]": "3383",
+        "巨大垃圾回收再利用量[公噸]": "1005"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-02",
+      "year": 2025,
+      "month": 2,
+      "periodRaw": "114年 2月",
+      "metrics": {
+        "garbageTons": 25479,
+        "dailyGarbageTons": 910,
+        "recyclingTons": 58085,
+        "foodWasteTons": 3425,
+        "bulkyWasteTons": 733
+      },
+      "sourceFields": {
+        "統計期": "114年 2月",
+        "一般垃圾/全月清運量[公噸]": "25479",
+        "一般垃圾/每日清運量[公噸]": "910",
+        "資源回收量[公噸]": "58085",
+        "廚餘回收再利用量[公噸]": "3425",
+        "巨大垃圾回收再利用量[公噸]": "733"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-03",
+      "year": 2025,
+      "month": 3,
+      "periodRaw": "114年 3月",
+      "metrics": {
+        "garbageTons": 26322,
+        "dailyGarbageTons": 849,
+        "recyclingTons": 60229,
+        "foodWasteTons": 3536,
+        "bulkyWasteTons": 917
+      },
+      "sourceFields": {
+        "統計期": "114年 3月",
+        "一般垃圾/全月清運量[公噸]": "26322",
+        "一般垃圾/每日清運量[公噸]": "849",
+        "資源回收量[公噸]": "60229",
+        "廚餘回收再利用量[公噸]": "3536",
+        "巨大垃圾回收再利用量[公噸]": "917"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-04",
+      "year": 2025,
+      "month": 4,
+      "periodRaw": "114年 4月",
+      "metrics": {
+        "garbageTons": 23603,
+        "dailyGarbageTons": 787,
+        "recyclingTons": 55116,
+        "foodWasteTons": 3411,
+        "bulkyWasteTons": 866
+      },
+      "sourceFields": {
+        "統計期": "114年 4月",
+        "一般垃圾/全月清運量[公噸]": "23603",
+        "一般垃圾/每日清運量[公噸]": "787",
+        "資源回收量[公噸]": "55116",
+        "廚餘回收再利用量[公噸]": "3411",
+        "巨大垃圾回收再利用量[公噸]": "866"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-05",
+      "year": 2025,
+      "month": 5,
+      "periodRaw": "114年 5月",
+      "metrics": {
+        "garbageTons": 26322,
+        "dailyGarbageTons": 849,
+        "recyclingTons": 60997,
+        "foodWasteTons": 3881,
+        "bulkyWasteTons": 847
+      },
+      "sourceFields": {
+        "統計期": "114年 5月",
+        "一般垃圾/全月清運量[公噸]": "26322",
+        "一般垃圾/每日清運量[公噸]": "849",
+        "資源回收量[公噸]": "60997",
+        "廚餘回收再利用量[公噸]": "3881",
+        "巨大垃圾回收再利用量[公噸]": "847"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-06",
+      "year": 2025,
+      "month": 6,
+      "periodRaw": "114年 6月",
+      "metrics": {
+        "garbageTons": 22083,
+        "dailyGarbageTons": 736,
+        "recyclingTons": 54064,
+        "foodWasteTons": 3777,
+        "bulkyWasteTons": 864
+      },
+      "sourceFields": {
+        "統計期": "114年 6月",
+        "一般垃圾/全月清運量[公噸]": "22083",
+        "一般垃圾/每日清運量[公噸]": "736",
+        "資源回收量[公噸]": "54064",
+        "廚餘回收再利用量[公噸]": "3777",
+        "巨大垃圾回收再利用量[公噸]": "864"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-07",
+      "year": 2025,
+      "month": 7,
+      "periodRaw": "114年 7月",
+      "metrics": {
+        "garbageTons": 23555,
+        "dailyGarbageTons": 760,
+        "recyclingTons": 55168,
+        "foodWasteTons": 3851,
+        "bulkyWasteTons": 968
+      },
+      "sourceFields": {
+        "統計期": "114年 7月",
+        "一般垃圾/全月清運量[公噸]": "23555",
+        "一般垃圾/每日清運量[公噸]": "760",
+        "資源回收量[公噸]": "55168",
+        "廚餘回收再利用量[公噸]": "3851",
+        "巨大垃圾回收再利用量[公噸]": "968"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-08",
+      "year": 2025,
+      "month": 8,
+      "periodRaw": "114年 8月",
+      "metrics": {
+        "garbageTons": 20011,
+        "dailyGarbageTons": 646,
+        "recyclingTons": 48988,
+        "foodWasteTons": 3340,
+        "bulkyWasteTons": 868
+      },
+      "sourceFields": {
+        "統計期": "114年 8月",
+        "一般垃圾/全月清運量[公噸]": "20011",
+        "一般垃圾/每日清運量[公噸]": "646",
+        "資源回收量[公噸]": "48988",
+        "廚餘回收再利用量[公噸]": "3340",
+        "巨大垃圾回收再利用量[公噸]": "868"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-09",
+      "year": 2025,
+      "month": 9,
+      "periodRaw": "114年 9月",
+      "metrics": {
+        "garbageTons": 22236,
+        "dailyGarbageTons": 741,
+        "recyclingTons": 50812,
+        "foodWasteTons": 3408,
+        "bulkyWasteTons": 667
+      },
+      "sourceFields": {
+        "統計期": "114年 9月",
+        "一般垃圾/全月清運量[公噸]": "22236",
+        "一般垃圾/每日清運量[公噸]": "741",
+        "資源回收量[公噸]": "50812",
+        "廚餘回收再利用量[公噸]": "3408",
+        "巨大垃圾回收再利用量[公噸]": "667"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-10",
+      "year": 2025,
+      "month": 10,
+      "periodRaw": "114年 10月",
+      "metrics": {
+        "garbageTons": 23818,
+        "dailyGarbageTons": 768,
+        "recyclingTons": 58685,
+        "foodWasteTons": 3407,
+        "bulkyWasteTons": 770
+      },
+      "sourceFields": {
+        "統計期": "114年 10月",
+        "一般垃圾/全月清運量[公噸]": "23818",
+        "一般垃圾/每日清運量[公噸]": "768",
+        "資源回收量[公噸]": "58685",
+        "廚餘回收再利用量[公噸]": "3407",
+        "巨大垃圾回收再利用量[公噸]": "770"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-11",
+      "year": 2025,
+      "month": 11,
+      "periodRaw": "114年 11月",
+      "metrics": {
+        "garbageTons": 22631,
+        "dailyGarbageTons": 754,
+        "recyclingTons": 67062,
+        "foodWasteTons": 3205,
+        "bulkyWasteTons": 910
+      },
+      "sourceFields": {
+        "統計期": "114年 11月",
+        "一般垃圾/全月清運量[公噸]": "22631",
+        "一般垃圾/每日清運量[公噸]": "754",
+        "資源回收量[公噸]": "67062",
+        "廚餘回收再利用量[公噸]": "3205",
+        "巨大垃圾回收再利用量[公噸]": "910"
+      }
+    },
+    {
+      "id": "monthly-waste-2025-12",
+      "year": 2025,
+      "month": 12,
+      "periodRaw": "114年 12月",
+      "metrics": {
+        "garbageTons": 25432,
+        "dailyGarbageTons": 820,
+        "recyclingTons": 72602,
+        "foodWasteTons": 3289,
+        "bulkyWasteTons": 1072
+      },
+      "sourceFields": {
+        "統計期": "114年 12月",
+        "一般垃圾/全月清運量[公噸]": "25432",
+        "一般垃圾/每日清運量[公噸]": "820",
+        "資源回收量[公噸]": "72602",
+        "廚餘回收再利用量[公噸]": "3289",
+        "巨大垃圾回收再利用量[公噸]": "1072"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-01",
+      "year": 2026,
+      "month": 1,
+      "periodRaw": "115年 1月",
+      "metrics": {
+        "garbageTons": 24942,
+        "dailyGarbageTons": 805,
+        "recyclingTons": 62671,
+        "foodWasteTons": 4321,
+        "bulkyWasteTons": 1171
+      },
+      "sourceFields": {
+        "統計期": "115年 1月",
+        "一般垃圾/全月清運量[公噸]": "24942",
+        "一般垃圾/每日清運量[公噸]": "805",
+        "資源回收量[公噸]": "62671",
+        "廚餘回收再利用量[公噸]": "4321",
+        "巨大垃圾回收再利用量[公噸]": "1171"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-02",
+      "year": 2026,
+      "month": 2,
+      "periodRaw": "115年 2月",
+      "metrics": {
+        "garbageTons": 29625,
+        "dailyGarbageTons": 1058,
+        "recyclingTons": 67999,
+        "foodWasteTons": 3099,
+        "bulkyWasteTons": 749
+      },
+      "sourceFields": {
+        "統計期": "115年 2月",
+        "一般垃圾/全月清運量[公噸]": "29625",
+        "一般垃圾/每日清運量[公噸]": "1058",
+        "資源回收量[公噸]": "67999",
+        "廚餘回收再利用量[公噸]": "3099",
+        "巨大垃圾回收再利用量[公噸]": "749"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-03",
+      "year": 2026,
+      "month": 3,
+      "periodRaw": "115年 3月",
+      "metrics": {
+        "garbageTons": 30060,
+        "dailyGarbageTons": 970,
+        "recyclingTons": 71343,
+        "foodWasteTons": 3475,
+        "bulkyWasteTons": 889
+      },
+      "sourceFields": {
+        "統計期": "115年 3月",
+        "一般垃圾/全月清運量[公噸]": "30060",
+        "一般垃圾/每日清運量[公噸]": "970",
+        "資源回收量[公噸]": "71343",
+        "廚餘回收再利用量[公噸]": "3475",
+        "巨大垃圾回收再利用量[公噸]": "889"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-04",
+      "year": 2026,
+      "month": 4,
+      "periodRaw": "115年 4月",
+      "metrics": {
+        "garbageTons": 24981,
+        "dailyGarbageTons": 833,
+        "recyclingTons": 63969,
+        "foodWasteTons": 3423,
+        "bulkyWasteTons": 849
+      },
+      "sourceFields": {
+        "統計期": "115年 4月",
+        "一般垃圾/全月清運量[公噸]": "24981",
+        "一般垃圾/每日清運量[公噸]": "833",
+        "資源回收量[公噸]": "63969",
+        "廚餘回收再利用量[公噸]": "3423",
+        "巨大垃圾回收再利用量[公噸]": "849"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-05",
+      "year": 2026,
+      "month": 5,
+      "periodRaw": "115年 5月",
+      "metrics": {
+        "garbageTons": 25751,
+        "dailyGarbageTons": 831,
+        "recyclingTons": 67671,
+        "foodWasteTons": 3693,
+        "bulkyWasteTons": 861
+      },
+      "sourceFields": {
+        "統計期": "115年 5月",
+        "一般垃圾/全月清運量[公噸]": "25751",
+        "一般垃圾/每日清運量[公噸]": "831",
+        "資源回收量[公噸]": "67671",
+        "廚餘回收再利用量[公噸]": "3693",
+        "巨大垃圾回收再利用量[公噸]": "861"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-06",
+      "year": 2026,
+      "month": 6,
+      "periodRaw": "115年 6月",
+      "metrics": {
+        "garbageTons": 23791,
+        "dailyGarbageTons": 793,
+        "recyclingTons": 67220,
+        "foodWasteTons": 3779,
+        "bulkyWasteTons": 970
+      },
+      "sourceFields": {
+        "統計期": "115年 6月",
+        "一般垃圾/全月清運量[公噸]": "23791",
+        "一般垃圾/每日清運量[公噸]": "793",
+        "資源回收量[公噸]": "67220",
+        "廚餘回收再利用量[公噸]": "3779",
+        "巨大垃圾回收再利用量[公噸]": "970"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-07",
+      "year": 2026,
+      "month": 7,
+      "periodRaw": "115年 7月",
+      "metrics": {
+        "garbageTons": 24021,
+        "dailyGarbageTons": 775,
+        "recyclingTons": 59152,
+        "foodWasteTons": 3408,
+        "bulkyWasteTons": 1002
+      },
+      "sourceFields": {
+        "統計期": "115年 7月",
+        "一般垃圾/全月清運量[公噸]": "24021",
+        "一般垃圾/每日清運量[公噸]": "775",
+        "資源回收量[公噸]": "59152",
+        "廚餘回收再利用量[公噸]": "3408",
+        "巨大垃圾回收再利用量[公噸]": "1002"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-08",
+      "year": 2026,
+      "month": 8,
+      "periodRaw": "115年 8月",
+      "metrics": {
+        "garbageTons": 23578,
+        "dailyGarbageTons": 761,
+        "recyclingTons": 54702,
+        "foodWasteTons": 3300,
+        "bulkyWasteTons": 782
+      },
+      "sourceFields": {
+        "統計期": "115年 8月",
+        "一般垃圾/全月清運量[公噸]": "23578",
+        "一般垃圾/每日清運量[公噸]": "761",
+        "資源回收量[公噸]": "54702",
+        "廚餘回收再利用量[公噸]": "3300",
+        "巨大垃圾回收再利用量[公噸]": "782"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-09",
+      "year": 2026,
+      "month": 9,
+      "periodRaw": "115年 9月",
+      "metrics": {
+        "garbageTons": 21446,
+        "dailyGarbageTons": 715,
+        "recyclingTons": 53632,
+        "foodWasteTons": 2998,
+        "bulkyWasteTons": 882
+      },
+      "sourceFields": {
+        "統計期": "115年 9月",
+        "一般垃圾/全月清運量[公噸]": "21446",
+        "一般垃圾/每日清運量[公噸]": "715",
+        "資源回收量[公噸]": "53632",
+        "廚餘回收再利用量[公噸]": "2998",
+        "巨大垃圾回收再利用量[公噸]": "882"
+      }
+    },
+    {
+      "id": "monthly-waste-2026-10",
+      "year": 2026,
+      "month": 10,
+      "periodRaw": "115年 10月",
+      "metrics": {
+        "garbageTons": 24308,
+        "dailyGarbageTons": 784,
+        "recyclingTons": 60615,
+        "foodWasteTons": 3221,
+        "bulkyWasteTons": 725
+      },
+      "sourceFields": {
+        "統計期": "115年 10月",
+        "一般垃圾/全月清運量[公噸]": "24308",
+        "一般垃圾/每日清運量[公噸]": "784",
+        "資源回收量[公噸]": "60615",
+        "廚餘回收再利用量[公噸]": "3221",
+        "巨大垃圾回收再利用量[公噸]": "725"
+      }
+    }
+  ],
+  "quality": {
+    "sourceRows": 346,
+    "records": 346,
+    "duplicateRows": 0,
+    "invalidCoordinateRows": 0,
+    "missingRequiredRows": 0,
+    "relatedExistingRows": 0,
+    "conflictingRows": 0,
+    "missingMetricValues": 0
+  }
+}

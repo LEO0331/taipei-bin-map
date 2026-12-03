@@ -1,8 +1,15 @@
 # Session Handoff
 
-Last reviewed: **2026-11-11 Asia/Taipei**. Historical milestones remain in [progress.md](progress.md).
+Last reviewed: **2026-12-02 Asia/Taipei**. Historical milestones remain in [progress.md](progress.md).
 
-## Current work — research-source retirement and Issues #27/#28
+## Current work — four-source amenity expansion (feat-052)
+
+- User authorized all four researched additions: Wednesday/Sunday food-waste points, outdoor sports, recycling classification and monthly citywide waste volumes. New routes are `#/food-waste-collection`, `#/outdoor-sports`, `#/recycling-guide`, and `#/monthly-waste`; service navigation and Civic Explorer expose all four. Existing district Recycling Analytics links to the separate citywide page.
+- Official source snapshots were retrieved on December 2, 2026 with hashes, encodings and separate file/metadata dates. Converted counts are 8 / 422 / 11 / 346. Run `npm run data:fetch:amenity-expansion` and `npm run data:convert:amenity-expansion`; see [source and refresh notes](docs/amenity-expansion.md).
+- Existing 22 map layers, facility records, policy inputs/methods and shade evidence are unchanged. Exact-address/venue relations retain coordinate conflicts without automatic replacement; monthly totals and daily averages remain separate from district data. No source already used in another dashboard is added.
+- Final verification passed: 601 unit/component tests, TypeScript/production build, all 262 desktop/mobile E2E and eight production offline checks. The 22 new focused browser checks and rendered desktop/mobile layouts were also verified. Initial host-sensitive timeouts and final passing single-worker verification are recorded in progress.md. User subsequently authorized committing and pushing this expansion on the current branch. No PR, merge or deployment requested.
+
+## Previous work — research-source retirement and Issues #27/#28
 
 - Proposed Mode B v2 retires Taipei Travel and its weight; frozen non-tourism inputs, the approved bin/bus baseline and numerical results are retained.
 - Both changed source payloads were verified and held. The vendor CSV has malformed/out-of-range coordinates and changes candidate rankings. The bin revision still matches the prior audit exactly. No vendor or bin revision is adopted.

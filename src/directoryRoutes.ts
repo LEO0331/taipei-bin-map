@@ -3,6 +3,7 @@ export const directoryRoutes = [
   'industrial-waste-reuse-operators', 'public-school-sports-venues',
   'cooling-comfort-spots', 'swimming-pools', 'certified-bathhouses',
   'recycling-analytics', 'bin-policy', 'shade-equity',
+  'food-waste-collection', 'outdoor-sports', 'recycling-guide', 'monthly-waste',
 ] as const;
 
 export type DirectoryRoute = typeof directoryRoutes[number] | '';
